@@ -1,5 +1,5 @@
 /* EdgeControl SW */
-const CACHE='edgecontrol-v4';
+const CACHE='edgecontrol-v5';
 /* Casca do app: garante que a primeira abertura offline já tenha o painel e
    os módulos locais (Supabase e gráficos), sem depender de CDN. */
 const CORE=[

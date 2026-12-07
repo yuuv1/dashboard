@@ -41,7 +41,7 @@ for (const page of ['index.html', 'edgecontrol-glass-v2.html']) {
 }
 
 const sw = read('sw.js');
-assert.match(sw, /const CACHE='edgecontrol-v4'/, 'versão do cache do service worker');
+assert.match(sw, /const CACHE='edgecontrol-v5'/, 'versão do cache do service worker');
 assert.match(sw, /self\.addEventListener\('install'/, 'service worker faz pré-cache na instalação');
 const core = sw.match(/const CORE=\[([\s\S]*?)\];/);
 assert.ok(core, 'service worker declara a lista CORE');

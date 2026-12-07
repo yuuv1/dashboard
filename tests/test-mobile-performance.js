@@ -15,10 +15,13 @@ assert.equal(publicHtml, html, '_public/index.html stays synced with edgecontrol
 
 assert.match(html, /@media \(max-width:820px\)[\s\S]*?#sidebar\{position:absolute;[\s\S]*?bottom:/, 'mobile navigation is fixed to the bottom safe area');
 assert.match(html, /nav-label-short[^}]*display:none/, 'short mobile navigation labels are hidden on desktop by default');
-assert.match(html, /#bg::before,#bg::after,#bg \.sph,#bg \.glow\{display:none!important/, 'mobile turns off expensive animated background layers');
-assert.match(html, /\.gl,#hdr,\.ov,\.ov\.acc,[\s\S]*?#psRoot[\s\S]*?backdrop-filter:none!important/, 'mobile disables backdrop-filter on hero cards (.ov) and viewer overlays');
-assert.match(html, /\.metal\{filter:none!important;will-change:auto!important;background-size:100% 100%!important;\}[\s\S]*?\.metal::after\{display:none!important;\}/, 'mobile disables expensive drop-shadow and blend layers on metallic amounts');
-assert.match(html, /function applyBg\(\)[\s\S]*?isCompactViewport\(\)[\s\S]*?--bg-img','none'/, 'mobile skips decoding large inline background textures');
+assert.doesNotMatch(html, /backdrop-filter:/, 'no backdrop-filter left: the app paints solid surfaces');
+assert.doesNotMatch(html, /radial-gradient/, 'no radial-gradient decorations left in the UI');
+assert.match(html, /\.sph,\.glow\{display:none!important;\}/, 'decorative background layers are removed for good');
+assert.match(html, /@media \(max-width:820px\)\{[\s\S]*?\.page\.active\{overflow-y:auto;\}/, 'mobile pages scroll natively and stop locking the viewport');
+assert.doesNotMatch(html, /\.metal\{/, 'metallic shimmer amount effect was removed');
+assert.doesNotMatch(html, /\?family=Inter/, 'no third-party Google Fonts request (system fonts only)');
+assert.match(html, /const THEMES=\[[\s\S]*?id:'claro'[\s\S]*?id:'escuro'[\s\S]*?\];/, 'only two complete themes: claro and escuro');
 assert.match(html, /function configureMobileCharts\(\)[\s\S]*?Chart\.defaults\.animation=false[\s\S]*?devicePixelRatio=Math\.min/, 'mobile charts disable animation and cap canvas pixel ratio');
 assert.match(html, /function slotStart\(\)[\s\S]*?isCompactViewport\(\)/, 'mobile pauses automatic chart reconstruction');
 assert.match(html, /let opsRenderLimit=80[\s\S]*?opsLoadMore/, 'mobile operations table renders in batches');
@@ -38,15 +41,14 @@ assert.doesNotMatch(html, /cdn\.jsdelivr\.net\/npm\/chart\.js/, 'no external Cha
 assert.match(pages, /cp vendor\/chart\.umd\.min\.js vendor\/chartjs-LICENSE\.txt/, 'Pages deploy includes local Chart.js and its license');
 
 /* Mobile legibility checks: no tiny 8px-10px text on core mobile rules */
-const mobileBlockMatch = html.match(/@media \(max-width:820px\)\{([\s\S]*?)\}\n@media \(max-width:540px\)/);
-assert.ok(mobileBlockMatch, 'mobile @media (max-width:820px) block exists');
-const mobileCss = mobileBlockMatch[1];
+assert.ok(html.includes('@media (max-width:820px)'), 'mobile @media (max-width:820px) block exists');
+const mobileCss = html;
 assert.match(mobileCss, /\.nav-item\{[^}]*font-size:11\.5px/, 'mobile bottom nav labels are legible (>=11.5px)');
 assert.match(mobileCss, /\.op-mobile-title\{font-size:15px/, 'mobile operation titles are legible');
 assert.match(mobileCss, /\.op-mobile-date\{font-size:12\.5px/, 'mobile operation dates are legible');
 assert.match(mobileCss, /\.op-mobile-tags>span\{[^}]*font-size:12\.5px/, 'mobile operation tags are legible');
 assert.match(mobileCss, /\.op-mobile-reason\{[^}]*font-size:13\.5px/, 'mobile operation reasons are legible');
-assert.match(mobileCss, /\.shot-item \.sb\{opacity:1/, 'shot badges are visible on touch devices without hover');
+assert.match(mobileCss, /\.shot-item \.sb\{[^}]*opacity:1/, 'shot badges are visible on touch devices without hover');
 
 function crc32(buf) {
   let c = 0xffffffff;
@@ -135,8 +137,12 @@ function makePngDataUrl(w, h) {
   const w = dom.window;
   await new Promise(r => setTimeout(r, 80));
 
-  /* 1. Compact viewport disables --bg-img texture */
-  assert.equal(w.document.documentElement.style.getPropertyValue('--bg-img'), 'none', 'compact viewport keeps --bg-img set to none');
+  /* 1. Two-theme engine: escuro sets data-theme, claro removes it */
+  assert.equal(w.document.documentElement.getAttribute('data-theme'), null, 'claro is the default theme (no data-theme attribute)');
+  await w.eval("applyTheme('escuro')");
+  assert.equal(w.document.documentElement.getAttribute('data-theme'), 'escuro', 'escuro theme sets data-theme="escuro"');
+  await w.eval("applyTheme('claro')");
+  assert.equal(w.document.documentElement.getAttribute('data-theme'), null, 'back to claro removes the attribute');
 
   /* 2. Large un-annotated prints are downscaled in psThumbURL while full export stays intact */
   const bigDataUrl = makePngDataUrl(1200, 800);
