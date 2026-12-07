@@ -17,7 +17,7 @@ assert.match(html, /@media \(max-width:820px\)[\s\S]*?#sidebar\{position:absolut
 assert.match(html, /nav-label-short[^}]*display:none/, 'short mobile navigation labels are hidden on desktop by default');
 assert.doesNotMatch(html, /backdrop-filter:/, 'no backdrop-filter left: the app paints solid surfaces');
 assert.doesNotMatch(html, /radial-gradient/, 'no radial-gradient decorations left in the UI');
-assert.match(html, /\.sph,\.glow\{display:none!important;\}/, 'decorative background layers are removed for good');
+assert.doesNotMatch(html, /\.sph|\bglow\b/, 'decorative background layers are gone from the stylesheet');
 assert.match(html, /@media \(max-width:820px\)\{[\s\S]*?\.page\.active\{overflow-y:auto;\}/, 'mobile pages scroll natively and stop locking the viewport');
 assert.doesNotMatch(html, /\.metal\{/, 'metallic shimmer amount effect was removed');
 assert.doesNotMatch(html, /\?family=Inter/, 'no third-party Google Fonts request (system fonts only)');

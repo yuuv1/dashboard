@@ -31,9 +31,6 @@
   --accent-ink:#ffffff;
   --bg:#f4f5f9;
   --surf:#ffffff;
-  --glass:rgba(255,255,255,.70);
-  --glass-2:rgba(255,255,255,.86);
-  --glass-3:rgba(255,255,255,.96);
   --card:#ffffff;
   --navy:#ffffff;
   --border:#e5e7f0;
@@ -62,9 +59,6 @@
   --accent-ink:#0b1220;
   --bg:#0b0f19;
   --surf:#141a28;
-  --glass:rgba(20,26,40,.72);
-  --glass-2:rgba(20,26,40,.88);
-  --glass-3:rgba(23,30,45,.97);
   --card:#141a28;
   --navy:#161d2d;
   --border:#232b3d;
@@ -87,13 +81,11 @@
 html,body{width:100vw;height:100vh;overflow:hidden;font-family:system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
   background:var(--bg);color:var(--white);font-size:13px;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
 #bg{position:fixed;inset:0;z-index:0;background:var(--bg);}
-.sph,.glow{display:none!important;}
 ::-webkit-scrollbar{width:6px;height:6px;}
 ::-webkit-scrollbar-track{background:transparent;}
 ::-webkit-scrollbar-thumb{background:var(--border);border-radius:3px;}
 ::-webkit-scrollbar-thumb:hover{background:var(--dim);}
 #app{position:relative;z-index:1;display:flex;width:100vw;height:100vh;overflow:hidden;padding:12px;gap:12px;}
-.gl{background:var(--surf);border:1px solid var(--border);box-shadow:var(--sh);}
 
 /* ══ SIDEBAR — menu simples, sem vidro e sem brilho ══ */
 #sidebar{width:var(--sw);min-width:var(--sw);height:100%;border-radius:16px;display:flex;flex-direction:column;overflow:hidden;flex-shrink:0;
@@ -6353,7 +6345,7 @@ function showInstallHelp(){
 
     <div style="font-weight:700;margin-bottom:5px;">🖥️ Opção 2 — servidor manual</div>
     <div style="color:var(--lgray);margin-bottom:5px;">No terminal, dentro da pasta:</div>
-    <div style="background:var(--glass-2);border:1px solid var(--border);border-radius:9px;padding:9px 11px;font-family:monospace;font-size:11.5px;margin-bottom:4px;">python3 -m http.server 8080</div>
+    <div style="background:var(--hair);border:1px solid var(--border);border-radius:9px;padding:9px 11px;font-family:monospace;font-size:11.5px;margin-bottom:4px;">python3 -m http.server 8080</div>
     <div style="color:var(--lgray);margin-bottom:14px;">Depois acesse <strong>http://localhost:8080</strong>.</div>
 
     <div style="font-weight:700;margin-bottom:5px;">☁️ Opção 3 — publicar grátis</div>
