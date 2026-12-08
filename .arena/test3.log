@@ -1,0 +1,1384 @@
+
+> edgecontrol@2.0.0 test
+> node tests/test-core.js && node tests/test-dom.js && node tests/test-print-css.js && node tests/test-themes.js && node tests/test-import.js && node tests/test-merge.js && node tests/test-print-studio.js && node tests/test-email.js && node tests/test-email-worker.js && node tests/test-semanal.js && node tests/test-sw.js && node tests/test-pwa-manifest.js && node tests/test-supabase-schema.js && node tests/test-supabase-app.js && node tests/test-supabase-pairing.js && node tests/test-seed.js && node tests/test-sync-two-devices.js && node tests/test-mobile-performance.js && node tests/test-dinheiro.js
+
+✅ n de operações 37
+✅ wins 24
+✅ losses 12
+✅ empates 1
+✅ ganhos brutos 483.27000000000004
+✅ perdas brutas 293.38
+✅ resultado líquido (empate é neutro) 189.89
+✅ win rate = wins/(wins+losses) 66.66666666666666
+✅ profit factor 1.6472493012475289
+✅ giro = soma de todas as entradas 776.6500000000001
+✅ melhor operação é um WIN 
+✅ pior operação é um LOSS 
+✅ capital final = inicial + resultado 492.57
+✅ maior sequência de wins 6
+✅ maior sequência de losses 2
+✅ operações que seguiram o plano 37
+✅ operações fora do plano 0
+✅ ativos distintos (6 pares + "sem ativo") 7
+✅ ativo com melhor resultado vem primeiro (confirmado no backup: 102,62) 
+✅ ativos ordenados do melhor para o pior resultado 
+✅ backup antigo sem operacionais não inventa grupos 0
+✅ bestType/worstType apontam para as pontas 
+✅ dias operados 24
+✅ acumulado do último dia = capital final 492.57000000000005
+✅ rpAdd cruza o mês (31/01 + 1 = 01/02) 
+✅ rpDays 24/07 → 03/09 = 42 
+✅ insights gerados: 12 
+✅ todo insight tem ícone, título e texto 
+✅ nenhum insight com NaN/undefined 
+✅ agosto: nº de operações 24
+✅ agosto: capital no início do período 259.1
+✅ agosto: capital no fim do período 371.58000000000004
+✅ agosto: resultado positivo 112.48
+✅ sem operações: n = 0 0
+✅ sem operações: win rate 0 0
+✅ sem operações: profit factor 0 0
+✅ sem operações: capital não muda 1000
+✅ sem operações: nenhum insight 
+✅ sem perdas: profit factor infinito 
+✅ sem perdas: capital final 130 130
+✅ operações do mesmo dia agrupadas em 1 dia 1
+✅ dia com 2 wins 2
+✅ só empate: resultado 0 0
+✅ só empate: capital não muda 100
+✅ só empate: win rate 0 0
+✅ só empate: ainda gera resumo 
+✅ métricas agrupam pelo ativo novo e pelo type legado 2
+✅ métricas criam grupos para os 2 operacionais 2
+✅ operacional repetido contabiliza as 2 operações 2
+✅ plano vazio fica não informado (não vira "sim") 3
+✅ leitor de ativo aceita type legado com par 
+✅ direção nova é lida separadamente 
+✅ array de operacionais preserva múltipla seleção 2
+✅ métricas com campos opcionais vazios não geram NaN/undefined 
+✅ filtro resultado = WIN 24
+✅ filtro plano = não (nenhuma) 0
+✅ filtro ativo legado = EUR/USD 8
+✅ filtro usa o novo campo asset 2
+✅ preset "mês passado" devolve datas 2026-11-01 → 2026-11-30
+✅ mês passado tem >= 28 dias 
+✅ prev como métricas puras gera comparação 
+✅ prev no formato do rptModel {label,n,M} gera comparação 
+✅ texto da comparação sem NaN/undefined 
+✅ rótulo do período anterior aparece no título 
+✅ período anterior sem operações não gera comparação 
+✅ equity: 37 ops + ponto inicial 38
+✅ equity: termina no capital final 492.57
+✅ maior drawdown da curva (72,96) 72.96
+✅ drawdown percentual calculado 
+✅ drawdown nunca negativo 
+✅ capital nunca acima do pico 
+✅ histograma: todas as 24 vitórias contadas 24
+✅ histograma: todas as 12 derrotas contadas 12
+✅ histograma: 8 faixas = 9 bordas 9
+✅ histograma: médias de ganho e de perda 
+✅ histograma: perda média maior que o ganho médio (payoff < 1) 
+✅ heatmap: 5 horas distintas (8h–12h) 5
+✅ heatmap: começa às 8h 8
+✅ heatmap: as 37 operações alocadas 37
+✅ heatmap: quarta às 9h tem 5 operações 5
+✅ heatmap: quinta às 9h é a célula mais cheia (6) 6
+✅ heatmap: 15 células com operação (de 35 possíveis) 
+✅ média móvel de 10 ops em 37 operações = 28 pontos 28
+✅ média móvel: win rate entre 0 e 100 
+✅ janela maior que o histórico não gera pontos 0
+✅ sem operações: média móvel vazia 0
+✅ calendário: primeira semana começa na segunda-feira 
+✅ calendário: todas as semanas com 7 dias 
+✅ calendário: soma dos dias = resultado do período 189.89
+✅ calendário sem operações 0
+✅ dia a dia: 24 dias 24
+✅ dia a dia: âncora do 1º dia = capital inicial 302.68
+✅ dia a dia: meta = 12% da âncora do dia 36.32
+✅ dia a dia: stop = 8% da âncora do dia 24.21
+✅ 1º dia (29,38) não bateu a meta de 36,32 
+✅ 4 dias bateram a meta no histórico 4
+✅ nenhum dia bateu o stop no histórico 0
+✅ 11 dias com uma única entrada 11
+✅ 12 dias tiveram 2ª entrada depois de ganhar a 1ª 12
+✅ 13 dias tiveram mais de uma entrada 13
+✅ 16 dias começaram com vitória 16
+✅ dias com 2 entradas rendem mais, na média, que dias de 1 entrada 
+✅ dia a dia: âncora de cada dia = capital acumulado até o dia anterior (meta nunca foge) 
+✅ dia a dia: somando os nets chega ao capital final 492.57
+✅ R múltiplo: todas as operações com risco definido 37
+✅ R médio por operação (0,19) 0.19
+✅ R múltiplo: vitórias com R positivo 
+✅ R múltiplo: derrotas com R negativo 
+✅ R múltiplo: nenhuma operação estourou o stop do dia 
+✅ faixas: 4 degraus de valor 4
+✅ faixas: as 37 operações distribuídas 37
+✅ faixas: win rate coerente 
+✅ faixas: última faixa cobre a maior entrada 
+✅ faixas: sem operações, nada de divisão por zero 0
+
+🎉 NÚCLEO OK — TODOS OS TESTES PASSARAM
+EdgeControl build: 2026-09-18.3-ticker
+✅ app inicializou (estado S existe) 
+✅ página Relatório existe no DOM 
+✅ load(): type antigo com par migra para asset 
+✅ load(): par antigo não vira direção 
+✅ load(): CALL/PUT antigo migra para direção 
+✅ load(): seis ativos do histórico vêm semeados 
+✅ migração cria lista de operacionais vazia 
+✅ importador aceita BOM, texto e cerca ```json da IA 
+✅ migração aceita "checks" legado como lista/seleção de operacionais 
+✅ nova operação preenche data e hora atuais 
+✅ salva WIN só com valor + resultado 
+✅ todos os demais campos ficam opcionais e vazios 
+✅ WIN mínimo soma o valor ao capital 
+✅ modal fecha depois do cadastro mínimo 
+✅ detalhes mostram travessão para campos opcionais vazios 
+✅ salva LOSS só com valor + resultado 
+✅ LOSS mínimo subtrai o valor do capital 
+✅ editar WIN de R$ 25 para R$ 40 acrescenta somente R$ 15 ao capital 
+✅ Dashboard reflete o capital corrigido após a edição 
+✅ capital da edição persiste no armazenamento 
+✅ trocar WIN de R$ 40 por LOSS de R$ 15 desconta R$ 55 do capital 
+✅ segunda edição também recompõe o capital corretamente 
+✅ excluir operação reverte seu impacto no capital 
+✅ operação guarda o novo ativo 
+✅ ativo novo entra no catálogo 
+✅ catálogo de ativos persiste no ec7 
+✅ ativo continua no catálogo depois de recarregar o ec7 
+✅ ativo reaparece para selecionar no formulário 
+✅ ativo reaparece no filtro de operações 
+✅ ativo reaparece no filtro do relatório 
+✅ criação rápida já marca os 2 operacionais 
+✅ operação salva array com 2 operacionais 
+✅ os 2 operacionais voltam marcados na edição 
+✅ filtro da lista encontra operações pelo ativo real 
+✅ Configurações lista os operacionais 
+✅ renomear atualiza o catálogo e as operações 
+✅ apagar remove o operacional da lista 
+✅ gráfico de performance agrupa ativos reais e operações sem ativo 
+✅ gráfico de performance agrupa por operacional 
+✅ gráfico de direção vazio não quebra quando direção é opcional 
+✅ relatório cria gráficos de ativo e operacional 
+✅ gráficos do relatório recebem ativos e operacionais 
+✅ relatório inclui operações com campos preenchidos e vazios 
+✅ relatório mostra contexto e travessão nos campos vazios 
+✅ relatório com ativos/operacionais preenchidos e vazios não quebra 
+✅ #rscroll não usa flex (flex esticava a folha e impedia rolar o relatório) 
+✅ .rpage centraliza com margin auto (altura natural -> rolagem funciona) 
+✅ página do relatório tem seletor de Leitura (PC / celular) 
+✅ leitura "celular" atualiza o estado e persiste no backup 
+✅ leitura celular aplica data-rread no relatório (vale para tela e PDF) 
+✅ barra do relatório tem botão para alternar o modo de leitura 
+✅ alternar na barra volta para o modo padrão (PC) 
+✅ chronoOps ordena por data/hora independentemente da ordem de inserção 
+✅ ids com aspas vindos de backup são escapados no onclick da tabela (sem injeção) 
+✅ lista de operações sai da mais recente para a mais antiga (ordem cronológica) 
+✅ jsStr produz literal JS escapado para HTML 
+✅ modal de operação tem o campo de estado emocional com criação rápida 
+✅ configurações expõem alerta de losses seguidos e limite de mão 
+✅ Analytics tem gráfico por emoção e cartão de leitura didática 
+✅ configurações têm a gestão do catálogo de emoções 
+✅ emoção marcada no modal é salva junto com a operação 
+✅ circuit breaker aparece no dashboard ao atingir o limite de losses seguidos 
+✅ Analytics exibe a leitura didática dos números 
+✅ ficha da operação no relatório mostra o estado emocional 
+✅ a faixa de resultados (ticker) existe no topo da tela 
+✅ configurações têm o interruptor e a velocidade da faixa 
+✅ ticker exibe blocos com as operações registradas 
+✅ ticker fica oculto quando desligado nas configurações 
+✅ velocidade da faixa é persistida e refletida no controle 
+✅ backup corrigido da IA importa as 50 operações, ativos e operacionais 
+✅ backup corrigido fecha no capital real de R$ 640,31 
+✅ operações cadastradas em 12/09 ficam na data real de execução, 11/09 
+✅ WINs do extrato usam o lucro líquido, não o valor da entrada 
+✅ capital do backup confere com a soma financeira das 50 operações 
+✅ backup corrigido separa ativo e direção nas novas operações 
+✅ backup com imagens contém os 10 JPEGs embutidos 
+✅ imagens embutidas preservam todos os bytes dos arquivos originais 
+✅ cinco operações recebem análise e execução/resultado 
+✅ importação reconstrói os vínculos perdidos do backup __ec:3 
+✅ limpeza de inicialização não apaga prints com vínculo no IndexedDB 
+✅ exportData inclui os 10 prints do IndexedDB no JSON 
+✅ exportData recupera os vínculos que estavam apenas no IndexedDB 
+✅ exportData preserva o vínculo de cada print com sua operação 
+✅ importador persiste os 10 arquivos originais no IndexedDB 
+✅ prints importados mantêm uma fonte de visualização compatível 
+✅ vínculos entre prints e operações sobrevivem à importação 
+✅ detalhe da operação exibe as duas miniaturas importadas 
+✅ visualizador abre o print sem depender de URL blob 
+✅ PDF com imagens cria uma ficha por operação 
+✅ PDF com imagens mantém os 10 prints 
+✅ dados das fichas ficam compactos, sem caixas repetidas 
+✅ modo visível usa duas colunas de prints 
+✅ modo grande mantém uma coluna de prints 
+✅ backup antigo com operation.img migra para IndexedDB e shots 
+✅ relatório reaparece com o print migrado do formato antigo 
+Print não incluído no backup broken-print Error: imagem sem dados
+    at exportData (https://edgecontrol.local/:1600:82)
+    at async /home/user/dashboard/tests/test-dom.js:456:3
+✅ exportação informa claramente prints que não puderam ser lidos 
+✅ backup de exemplo carregado (37 operações) 
+✅ backup inteiro passou pela migração de ativo 
+✅ navegação abre a página Relatório 
+✅ chips de período montados 8
+✅ 5 temas de relatório (inclui Automático) 5
+✅ 8 seções para marcar 
+✅ período padrão é "Este mês" 
+✅ prévia do mês corrente (5 operações) 01/09/2026 → 18/09/2026 · 18 dia(s) · 5 operação(ões
+✅ prévia sem null/NaN 
+✅ chip "Tudo" cobre as 37 operações 24/07/2026 → 03/09/2026 · 42 dia(s) · 37 operação(õe
+✅ chip "Tudo" começa na 1ª operação registrada 
+✅ campo "De" sincronizado com o preset 2026-07-24
+✅ overlay do relatório aberto 
+✅ body travado com .rpt-open (FAB/PWA não flutuam por cima) 
+✅ documento montado 
+✅ título visível indica a data inicial e final do relatório 
+✅ título do documento define um nome de PDF com início e fim 
+✅ 8 seções montadas 8
+✅ relatório tem os canvas dos gráficos avançados 
+✅ relatório: nota do drawdown 
+✅ relatório: nota da sequência de entradas 11 dia(s) com 1 entrada: média -R$ 9,33 · 13 dia(s) com 2 
+✅ relatório: nota da dispersão 
+✅ relatório: nota das faixas de valor 
+✅ relatório: calendário de resultados montado 49
+✅ relatório: calendário marca os 24 dias operados 24
+✅ relatório: os 4 gráficos em canvas desenhados eq,daily,wr,dd,seq,scat,buck,type,wd,hour
+✅ relatório: drawdown na cor de loss do tema do relatório 
+✅ relatório: faixas coloridas por sinal 
+✅ meta do dia = 12% do capital inicial do dia (R$ 60) R$ 60,00
+✅ stop do dia = 8% do capital inicial do dia (R$ 40) R$ 40,00
+✅ meta continua R$ 60 depois do ganho (não pula para R$ 67,20) R$ 60,00
+✅ app reconhece a meta batida 🎯 TARGET ATINGIDO! Parabéns, você alcan
+✅ progresso da meta em 100% 100%
+✅ rótulo mostra o capital do início do dia capital no início do dia: R$ 500,00
+✅ stop segue R$ 40 com perda no dia R$ 40,00
+✅ meta segue R$ 60 com perda no dia 
+✅ sem operação hoje: meta = 12% do capital atual R$ 93,24
+✅ os 7 canvas dos gráficos avançados existem 
+✅ gráficos avançados renderizados anDD,anHIST,anHEAT,anROLL,anSEQ,anSCAT,anBUCK (7/7)
+✅ calendário com as células dos dias 49
+✅ calendário marca os 24 dias operados 24
+✅ nota do drawdown explica a maior queda Maior queda: 22.0% do pico. Faixas largas e longas no 
+✅ nota do histograma compara ganho e perda 
+✅ nota da sequência compara dias de 1 e 2 entradas 11 dia(s) com 1 entrada: média -R$ 9,33. 13 dia(s) com 2+: m
+✅ nota da dispersão traz a correlação 24 dias operados. Cada ponto é um dia. Correlação: r = 0.56.
+✅ nota das faixas aponta a melhor 
+✅ histograma: ganhos na cor de win e perdas na de loss 
+✅ drawdown pintado na cor de loss (quente) 
+✅ histograma: ganhos na cor de win e perdas na de loss 
+✅ drawdown pintado na cor de loss (quente) 
+✅ dispersão: um ponto por dia, colorido por sinal 24
+✅ faixas: 4 barras coloridas por sinal 
+✅ média móvel: win rate e profit factor em eixos separados 
+✅ painel Analytics sem operações não lança erro 
+✅ calendário avisa quando não há operações Sem operações registradas.
+✅ os 3 blocos do Dashboard têm área, bolinhas e 📌 
+✅ cada bloco começa no gráfico padrão {"main":"cap","assert":"wr","plan":"plan"}
+✅ os gráficos dos blocos foram desenhados anCap,anW,anCP,anO,anDir,anEM,anP,gc_cap,gc_wr,gc_plan
+✅ o bloco principal tem 4 gráficos no rodízio 4
+✅ a bolinha do gráfico atual fica marcada 
+✅ legenda do bloco traz os números (Wins 24) Wins 24 Losses 12
+✅ estado do rodízio existe (auto, intervalo e fade) {"pinned":[],"hidden":[],"auto":true,"autoSec":20,"fadeSec":0.8,"fixed":{}}
+✅ o rodízio gira os três blocos de uma vez {"main":"weekly","assert":"cp","plan":"pn"}
+✅ o gráfico que saiu é destruído (sem vazar canvas) 
+✅ o título do bloco acompanha o gráfico 🗼 Win/Loss por Semana
+✅ 📌 fixa o gráfico atual do bloco {"main":"weekly"}
+✅ o 📌 fica aceso quando o bloco está fixo 
+✅ bloco fixo não gira e os outros continuam girando {"main":"weekly","assert":"wr","plan":"plan"}
+✅ clicar no 📌 de novo devolve o bloco ao rodízio 
+✅ clicar numa bolinha escolhe e desenha aquele gráfico monthly
+✅ escolher na bolinha tira o bloco do fixo 
+✅ 7d marca o botão e filtra os blocos 0 op(s) nos últimos 7 dias
+✅ Tudo devolve todas as operações para os blocos 
+✅ 🔁 Auto aparece ligado 
+✅ 🔁 Auto pausa o rodízio btn-s xs
+✅ 🔁 Auto liga o rodízio de novo 
+✅ Configurações: toggle do ciclo marcado 
+✅ Configurações: mostra intervalo e suavidade 20 s / 0.8 s
+✅ mudar o intervalo salva e reflete 10 s
+✅ mudar a suavidade salva e reflete 
+✅ o fade do CSS segue a configuração 1.50s
+✅ sem operações o bloco mostra o aviso Sem operações neste período.
+✅ grade de temas em 3 seções Claros | Escuros discretos | Escuros vibrantes
+✅ seções Claro / Escuro discreto / Escuro vibrante 
+✅ 15 temas na grade 15
+✅ tema Graphite aplicado 
+✅ atributo data-theme no <html> 
+✅ classificação claro/escuro correta 
+✅ tema atual marcado na grade 
+✅ relatório "Automático" + painel escuro → tema escuro escuro
+✅ trocar o painel para claro muda o relatório automático claro
+✅ tema fixo do relatório ignora o painel 
+✅ todo invólucro de tabela contém uma tabela 
+✅ tabelas de operações e dia a dia com classe de colunas 
+✅ período sem anterior: 2 tabelas com invólucro 2
+✅ comparação avisa quando não há período anterior 
+✅ tabela de operações com 37 linhas 
+✅ tabela dia a dia com 24 linhas 
+✅ resultado do período aparece (R$ 189,89) 
+✅ capital final aparece (492,57) 
+✅ profit factor aparece (1,65) 
+✅ nenhum NaN/undefined no documento 
+✅ comparação com classe de colunas quando há período anterior 
+✅ mês passado: 3 tabelas com invólucro rolável 3
+✅ comparação traz a coluna de variação 
+✅ mês passado: 24 operações na tabela 
+✅ mês passado: só os dias operados na tabela dia a dia 16
+✅ período completo: 24 dias na tabela dia a dia 
+✅ tema escuro aplicado 
+✅ nomes dos temas na barra (escondidos só no celular) 
+✅ tema papel aplicado 
+✅ tema salvo no estado 
+✅ filtro WIN registrado 
+✅ contador reflete o filtro 24/07/2026 → 03/09/2026 · 24 operação(ões)
+✅ seção desmarcada sai do documento 
+✅ glossário removido 
+✅ 37 fichas de operação 37
+✅ toda ficha tem cabeçalho com data e resultado 
+✅ aviso quando não há prints 
+✅ preset mês passado renderiza 
+✅ trocar o período atualiza o título visível e o nome do PDF 
+✅ período personalizado também informa início e fim em ordem cronológica 
+✅ sem foto: avatar local em data URI 
+✅ window.print() chamado 1
+✅ overlay fechado 
+✅ body destravado ao fechar 
+✅ fechar o relatório restaura o título normal do app 
+✅ tema do relatório persistido entre aberturas papel
+✅ Escape fecha o relatório 
+✅ Ctrl+P abre o relatório 
+✅ Ctrl+P dispara a impressão do relatório 2
+✅ relatório sem operações renderiza 
+✅ sem operações: nada de NaN/undefined 
+✅ sem operações: mantém seções 
+✅ preferências do relatório no localStorage 
+✅ nenhum erro de JS 
+
+🎉 INTEGRAÇÃO OK — TODOS OS TESTES PASSARAM
+✅ bloco @media print existe 
+✅ folha sem padding de rodapé (não empurra página em branco no fim) 
+✅ prints em página inteira fluem em bloco 
+✅ PDF no modo celular imprime KPIs 2 por linha (letras grandes) 
+✅ regra @page presente 
+✅ folha em A4 
+✅ margem da @page de 6mm (faixa do cabeçalho do navegador) margin:6mm
+✅ corpo do relatório com respiro interno 0 7mm!important
+✅ respiro do corpo tem componente horizontal 0 7mm!important
+✅ capa com respiro interno 12mm 7mm 10mm!important
+✅ capa não fica colada nas laterais 12mm 7mm 10mm!important
+✅ ninguém zerou o padding do corpo (regressão) 
+✅ folha com largura automática 
+✅ tabelas com largura de coluna fixa 
+✅ texto das tabelas quebra linha (não é cortado) 
+✅ palavras longas quebram dentro da célula 
+✅ invólucro das tabelas liberado no papel 
+✅ números ficam inteiros na linha 
+✅ .rkpis vira flex no papel 
+✅ .rgrid2 vira flex no papel 
+✅ .rshots vira flex no papel 
+✅ fichas em fluxo de bloco (item de flex não fragmenta entre páginas) 
+✅ gráficos em 2 colunas com largura calculada 
+✅ prints em 2 colunas com largura calculada 
+✅ fichas ocupam uma linha para dar área aos prints 
+✅ KPIs em 4 colunas com largura calculada 
+✅ cards, prints e notas não quebram no meio 
+✅ ficha de operação PODE atravessar páginas (mais alta que a folha não é cortada nem deixa meia página em branco) 
+✅ ficha só-texto continua compacta (não quebra) 
+✅ cabeçalho da ficha nunca fica órfão no fim da página 
+✅ metadados/rótulo de prints acompanham o conteúdo seguinte 
+✅ cartão com tabela atravessa páginas (thead repete, linhas inteiras) 
+✅ título de seção não fica órfão 
+✅ cabeçalho da tabela repete por página 
+✅ linha de total aparece uma vez só 
+✅ gráficos com altura automática no papel 
+✅ print mini cabe 2 fichas por página (78mm) 
+✅ print ampliado: ficha inteira cabe numa folha (100mm) 
+✅ cores do tema saem no PDF mesmo sem "gráficos de fundo" 
+✅ app/html de fora sai da folha 
+✅ relatório fechado não imprime folha velha 
+✅ FAB/barra de instalação escondidos com o relatório aberto 
+
+🎉 IMPRESSÃO OK — CONTRATO DO PDF RESPEITADO
+── inventário ──
+   temas no JS : 15 default, buttermilk, berry, denim, graphite, gunmetal, basalt, obsidian, crimson, arctic, emerald, neon, lemon, peach, space
+   blocos no CSS: 14
+
+✅ todo tema do app tem bloco no CSS 
+✅ todo bloco de CSS corresponde a um tema do app 
+✅ há pelo menos 3 temas escuros 
+✅ temas chumbo (graphite/gunmetal/basalt) registrados 
+✅ lemon: define todos os 43 tokens de tema 
+✅ buttermilk: define todos os 43 tokens de tema 
+✅ berry: define todos os 43 tokens de tema 
+✅ peach: define todos os 43 tokens de tema 
+✅ space: define todos os 43 tokens de tema 
+✅ denim: define todos os 43 tokens de tema 
+✅ emerald: define todos os 43 tokens de tema 
+✅ neon: define todos os 43 tokens de tema 
+✅ arctic: define todos os 43 tokens de tema 
+✅ obsidian: define todos os 43 tokens de tema 
+✅ graphite: define todos os 43 tokens de tema 
+✅ gunmetal: define todos os 43 tokens de tema 
+✅ basalt: define todos os 43 tokens de tema 
+✅ crimson: define todos os 43 tokens de tema 
+✅ default: texto sobre modal ≥ 4.5:1 16.62
+✅ default: texto sobre fundo ≥ 7:1 13.22
+✅ default: texto secundário ≥ 4.5:1 4.61
+✅ default: acento visível sobre o fundo ≥ 3:1 4.91
+✅ lemon: texto sobre modal ≥ 4.5:1 7.02
+✅ lemon: texto sobre fundo ≥ 7:1 9.08
+✅ lemon: texto secundário ≥ 4.5:1 6.22
+✅ lemon: acento visível sobre o fundo ≥ 3:1 8.81
+✅ buttermilk: texto sobre modal ≥ 4.5:1 15.36
+✅ buttermilk: texto sobre fundo ≥ 7:1 14.18
+✅ buttermilk: texto secundário ≥ 4.5:1 6.12
+✅ buttermilk: acento visível sobre o fundo ≥ 3:1 10.06
+✅ berry: texto sobre modal ≥ 4.5:1 16.85
+✅ berry: texto sobre fundo ≥ 7:1 15.18
+✅ berry: texto secundário ≥ 4.5:1 7.10
+✅ berry: acento visível sobre o fundo ≥ 3:1 7.54
+✅ peach: texto sobre modal ≥ 4.5:1 15.01
+✅ peach: texto sobre fundo ≥ 7:1 16.71
+✅ peach: texto secundário ≥ 4.5:1 9.25
+✅ peach: acento visível sobre o fundo ≥ 3:1 6.56
+✅ space: texto sobre modal ≥ 4.5:1 11.84
+✅ space: texto sobre fundo ≥ 7:1 13.66
+✅ space: texto secundário ≥ 4.5:1 8.03
+✅ space: acento visível sobre o fundo ≥ 3:1 9.22
+✅ denim: texto sobre modal ≥ 4.5:1 14.69
+✅ denim: texto sobre fundo ≥ 7:1 12.47
+✅ denim: texto secundário ≥ 4.5:1 5.59
+✅ denim: acento visível sobre o fundo ≥ 3:1 4.84
+✅ emerald: texto sobre modal ≥ 4.5:1 14.92
+✅ emerald: texto sobre fundo ≥ 7:1 16.83
+✅ emerald: texto secundário ≥ 4.5:1 10.13
+✅ emerald: acento visível sobre o fundo ≥ 3:1 11.59
+✅ neon: texto sobre modal ≥ 4.5:1 15.33
+✅ neon: texto sobre fundo ≥ 7:1 16.62
+✅ neon: texto secundário ≥ 4.5:1 9.09
+✅ neon: acento visível sobre o fundo ≥ 3:1 5.87
+✅ arctic: texto sobre modal ≥ 4.5:1 15.23
+✅ arctic: texto sobre fundo ≥ 7:1 16.75
+✅ arctic: texto secundário ≥ 4.5:1 10.07
+✅ arctic: acento visível sobre o fundo ≥ 3:1 10.79
+✅ obsidian: texto sobre modal ≥ 4.5:1 16.45
+✅ obsidian: texto sobre fundo ≥ 7:1 17.91
+✅ obsidian: texto secundário ≥ 4.5:1 9.77
+✅ obsidian: acento visível sobre o fundo ≥ 3:1 10.72
+✅ graphite: texto sobre modal ≥ 4.5:1 12.91
+✅ graphite: texto sobre fundo ≥ 7:1 14.59
+✅ graphite: texto secundário ≥ 4.5:1 7.78
+✅ graphite: acento visível sobre o fundo ≥ 3:1 5.36
+✅ gunmetal: texto sobre modal ≥ 4.5:1 13.07
+✅ gunmetal: texto sobre fundo ≥ 7:1 14.66
+✅ gunmetal: texto secundário ≥ 4.5:1 7.53
+✅ gunmetal: acento visível sobre o fundo ≥ 3:1 5.55
+✅ basalt: texto sobre modal ≥ 4.5:1 14.04
+✅ basalt: texto sobre fundo ≥ 7:1 15.37
+✅ basalt: texto secundário ≥ 4.5:1 7.94
+✅ basalt: acento visível sobre o fundo ≥ 3:1 6.34
+✅ crimson: texto sobre modal ≥ 4.5:1 16.62
+✅ crimson: texto sobre fundo ≥ 7:1 17.90
+✅ crimson: texto secundário ≥ 4.5:1 9.64
+✅ crimson: acento visível sobre o fundo ≥ 3:1 5.76
+✅ temas escuros identificados 11
+✅ nenhum tema escuro com superfície clara (modais acinzentados) 
+✅    lemon      bg escuro · surf 0.090 · ink/modal 7.02:1 
+✅    peach      bg escuro · surf 0.014 · ink/modal 15.01:1 
+✅    space      bg escuro · surf 0.029 · ink/modal 11.84:1 
+✅    emerald    bg escuro · surf 0.015 · ink/modal 14.92:1 
+✅    neon       bg escuro · surf 0.009 · ink/modal 15.33:1 
+✅    arctic     bg escuro · surf 0.013 · ink/modal 15.23:1 
+✅    obsidian   bg escuro · surf 0.007 · ink/modal 16.45:1 
+✅    graphite   bg escuro · surf 0.018 · ink/modal 12.91:1 
+✅    gunmetal   bg escuro · surf 0.016 · ink/modal 13.07:1 
+✅    basalt     bg escuro · surf 0.012 · ink/modal 14.04:1 
+✅    crimson    bg escuro · surf 0.006 · ink/modal 16.62:1 
+✅ lemon: selo positivo legível no card hero ≥ 4.5:1 5.32
+✅ lemon: selo negativo legível no card hero ≥ 4.5:1 4.80
+✅ lemon: rótulo do hero legível ≥ 4.5:1 11.07
+✅ lemon: texto secundário do hero ≥ 3:1 6.10
+✅ buttermilk: selo positivo legível no card hero ≥ 4.5:1 5.67
+✅ buttermilk: selo negativo legível no card hero ≥ 4.5:1 4.94
+✅ buttermilk: rótulo do hero legível ≥ 4.5:1 9.70
+✅ buttermilk: texto secundário do hero ≥ 3:1 6.26
+✅ berry: selo positivo legível no card hero ≥ 4.5:1 6.91
+✅ berry: selo negativo legível no card hero ≥ 4.5:1 7.58
+✅ berry: rótulo do hero legível ≥ 4.5:1 7.30
+✅ berry: texto secundário do hero ≥ 3:1 4.90
+✅ peach: selo positivo legível no card hero ≥ 4.5:1 8.18
+✅ peach: selo negativo legível no card hero ≥ 4.5:1 7.16
+✅ peach: rótulo do hero legível ≥ 4.5:1 17.35
+✅ peach: texto secundário do hero ≥ 3:1 7.24
+✅ space: selo positivo legível no card hero ≥ 4.5:1 7.00
+✅ space: selo negativo legível no card hero ≥ 4.5:1 6.19
+✅ space: rótulo do hero legível ≥ 4.5:1 14.75
+✅ space: texto secundário do hero ≥ 3:1 7.08
+✅ denim: selo positivo legível no card hero ≥ 4.5:1 6.85
+✅ denim: selo negativo legível no card hero ≥ 4.5:1 7.40
+✅ denim: rótulo do hero legível ≥ 4.5:1 4.70
+✅ denim: texto secundário do hero ≥ 3:1 3.45
+✅ emerald: selo positivo legível no card hero ≥ 4.5:1 8.14
+✅ emerald: selo negativo legível no card hero ≥ 4.5:1 6.91
+✅ emerald: rótulo do hero legível ≥ 4.5:1 16.64
+✅ emerald: texto secundário do hero ≥ 3:1 7.66
+✅ neon: selo positivo legível no card hero ≥ 4.5:1 8.66
+✅ neon: selo negativo legível no card hero ≥ 4.5:1 7.28
+✅ neon: rótulo do hero legível ≥ 4.5:1 17.40
+✅ neon: texto secundário do hero ≥ 3:1 6.42
+✅ arctic: selo positivo legível no card hero ≥ 4.5:1 7.89
+✅ arctic: selo negativo legível no card hero ≥ 4.5:1 7.16
+✅ arctic: rótulo do hero legível ≥ 4.5:1 16.47
+✅ arctic: texto secundário do hero ≥ 3:1 7.63
+✅ obsidian: selo positivo legível no card hero ≥ 4.5:1 9.73
+✅ obsidian: selo negativo legível no card hero ≥ 4.5:1 8.28
+✅ obsidian: rótulo do hero legível ≥ 4.5:1 18.16
+✅ obsidian: texto secundário do hero ≥ 3:1 6.43
+✅ graphite: selo positivo legível no card hero ≥ 4.5:1 7.47
+✅ graphite: selo negativo legível no card hero ≥ 4.5:1 6.67
+✅ graphite: rótulo do hero legível ≥ 4.5:1 15.94
+✅ graphite: texto secundário do hero ≥ 3:1 5.64
+✅ gunmetal: selo positivo legível no card hero ≥ 4.5:1 7.29
+✅ gunmetal: selo negativo legível no card hero ≥ 4.5:1 6.94
+✅ gunmetal: rótulo do hero legível ≥ 4.5:1 16.33
+✅ gunmetal: texto secundário do hero ≥ 3:1 5.30
+✅ basalt: selo positivo legível no card hero ≥ 4.5:1 7.36
+✅ basalt: selo negativo legível no card hero ≥ 4.5:1 6.70
+✅ basalt: rótulo do hero legível ≥ 4.5:1 16.71
+✅ basalt: texto secundário do hero ≥ 3:1 6.32
+✅ crimson: selo positivo legível no card hero ≥ 4.5:1 9.93
+✅ crimson: selo negativo legível no card hero ≥ 4.5:1 9.09
+✅ crimson: rótulo do hero legível ≥ 4.5:1 18.14
+✅ crimson: texto secundário do hero ≥ 3:1 5.84
+✅ default: dicas (--dim) ≥ 3:1 sobre o fundo 3.36
+✅ lemon: dicas (--dim) ≥ 3:1 sobre o fundo 4.21
+✅ buttermilk: dicas (--dim) ≥ 3:1 sobre o fundo 3.90
+✅ berry: dicas (--dim) ≥ 3:1 sobre o fundo 4.34
+✅ peach: dicas (--dim) ≥ 3:1 sobre o fundo 5.53
+✅ space: dicas (--dim) ≥ 3:1 sobre o fundo 4.59
+✅ denim: dicas (--dim) ≥ 3:1 sobre o fundo 3.87
+✅ emerald: dicas (--dim) ≥ 3:1 sobre o fundo 5.87
+✅ neon: dicas (--dim) ≥ 3:1 sobre o fundo 5.11
+✅ arctic: dicas (--dim) ≥ 3:1 sobre o fundo 5.99
+✅ obsidian: dicas (--dim) ≥ 3:1 sobre o fundo 5.71
+✅ graphite: dicas (--dim) ≥ 3:1 sobre o fundo 4.83
+✅ gunmetal: dicas (--dim) ≥ 3:1 sobre o fundo 4.59
+✅ basalt: dicas (--dim) ≥ 3:1 sobre o fundo 4.85
+✅ crimson: dicas (--dim) ≥ 3:1 sobre o fundo 5.59
+✅ lemon: --green (win) em cor fria #5BD48A h=143° s=58% 
+✅ lemon: --teal (win) em cor fria #6CD9A0 h=149° s=59% 
+✅ lemon: --pos-fg (win) em cor fria #8AE6AE h=143° s=65% 
+✅ lemon: --pos-bg (win) em cor fria #5bd48a h=143° s=58% 
+✅ lemon: --red (loss) em cor quente #FF7A7A h=0° s=100% 
+✅ lemon: --neg-fg (loss) em cor quente #FFAFAF h=0° s=100% 
+✅ lemon: --neg-bg (loss) em cor quente #ff7a7a h=0° s=100% 
+✅ lemon: verde e vermelho bem distantes (143°) 143°
+✅ buttermilk: --green (win) em cor fria #0B6B4F h=163° s=81% 
+✅ buttermilk: --teal (win) em cor fria #2A6E9E h=205° s=58% 
+✅ buttermilk: --pos-fg (win) em cor fria #B6F5DA h=154° s=76% 
+✅ buttermilk: --pos-bg (win) em cor fria #0e845a h=159° s=81% 
+✅ buttermilk: --red (loss) em cor quente #A32B2B h=0° s=58% 
+✅ buttermilk: --neg-fg (loss) em cor quente #FFC8C0 h=8° s=100% 
+✅ buttermilk: --neg-bg (loss) em cor quente #ffa096 h=6° s=100% 
+✅ buttermilk: verde e vermelho bem distantes (163°) 163°
+✅ berry: --green (win) em cor fria #0B6B4F h=163° s=81% 
+✅ berry: --teal (win) em cor fria #2E9B6E h=155° s=54% 
+✅ berry: --pos-fg (win) em cor fria #BDF3D6 h=148° s=69% 
+✅ berry: --pos-bg (win) em cor fria #0c7850 h=158° s=82% 
+✅ berry: --red (loss) em cor quente #961B2B h=352° s=69% 
+✅ berry: --neg-fg (loss) em cor quente #FFC9CF h=353° s=100% 
+✅ berry: --neg-bg (loss) em cor quente #3c0a12 h=350° s=71% 
+✅ berry: verde e vermelho bem distantes (170°) 170°
+✅ peach: --green (win) em cor fria #3ED9A0 h=158° s=67% 
+✅ peach: --teal (win) em cor fria #45D69B h=156° s=64% 
+✅ peach: --pos-fg (win) em cor fria #6FE9BC h=158° s=73% 
+✅ peach: --pos-bg (win) em cor fria #3ed9a0 h=158° s=67% 
+✅ peach: --red (loss) em cor quente #FF6B6B h=0° s=100% 
+✅ peach: --neg-fg (loss) em cor quente #FFA8A8 h=0° s=100% 
+✅ peach: --neg-bg (loss) em cor quente #ff6b6b h=0° s=100% 
+✅ peach: verde e vermelho bem distantes (158°) 158°
+✅ space: --green (win) em cor fria #45D69B h=156° s=64% 
+✅ space: --teal (win) em cor fria #45D69B h=156° s=64% 
+✅ space: --pos-fg (win) em cor fria #7BE9C0 h=158° s=71% 
+✅ space: --pos-bg (win) em cor fria #45d69b h=156° s=64% 
+✅ space: --red (loss) em cor quente #FF7070 h=0° s=100% 
+✅ space: --neg-fg (loss) em cor quente #FFACAC h=0° s=100% 
+✅ space: --neg-bg (loss) em cor quente #ff7070 h=0° s=100% 
+✅ space: verde e vermelho bem distantes (156°) 156°
+✅ denim: --green (win) em cor fria #0B6B4F h=163° s=81% 
+✅ denim: --teal (win) em cor fria #2E9B76 h=160° s=54% 
+✅ denim: --pos-fg (win) em cor fria #B9F0D3 h=148° s=65% 
+✅ denim: --pos-bg (win) em cor fria #084834 h=161° s=80% 
+✅ denim: --red (loss) em cor quente #B02A2A h=0° s=61% 
+✅ denim: --neg-fg (loss) em cor quente #FFC7CE h=353° s=100% 
+✅ denim: --neg-bg (loss) em cor quente #6e1028 h=345° s=75% 
+✅ denim: verde e vermelho bem distantes (163°) 163°
+✅ emerald: --green (win) em cor fria #34E7A7 h=159° s=79% 
+✅ emerald: --teal (win) em cor fria #22C98E h=159° s=71% 
+✅ emerald: --pos-fg (win) em cor fria #7DF3C9 h=159° s=83% 
+✅ emerald: --pos-bg (win) em cor fria #34e7a7 h=159° s=79% 
+✅ emerald: --red (loss) em cor quente #FF6B6B h=0° s=100% 
+✅ emerald: --neg-fg (loss) em cor quente #FFA8A8 h=0° s=100% 
+✅ emerald: --neg-bg (loss) em cor quente #ff6b6b h=0° s=100% 
+✅ emerald: verde e vermelho bem distantes (159°) 159°
+✅ neon: --green (win) em cor fria #3DE8B0 h=160° s=79% 
+✅ neon: --teal (win) em cor fria #3DE8B0 h=160° s=79% 
+✅ neon: --pos-fg (win) em cor fria #7BF0CB h=161° s=80% 
+✅ neon: --pos-bg (win) em cor fria #3de8b0 h=160° s=79% 
+✅ neon: --red (loss) em cor quente #FF5C7A h=349° s=100% 
+✅ neon: --neg-fg (loss) em cor quente #FFA6B6 h=349° s=100% 
+✅ neon: --neg-bg (loss) em cor quente #ff5c7a h=349° s=100% 
+✅ neon: verde e vermelho bem distantes (171°) 171°
+✅ arctic: --green (win) em cor fria #3EE0A8 h=159° s=72% 
+✅ arctic: --teal (win) em cor fria #2FB6D9 h=192° s=69% 
+✅ arctic: --pos-fg (win) em cor fria #7BEEC6 h=159° s=77% 
+✅ arctic: --pos-bg (win) em cor fria #3ee0a8 h=159° s=72% 
+✅ arctic: --red (loss) em cor quente #FF7086 h=351° s=100% 
+✅ arctic: --neg-fg (loss) em cor quente #FFAEBB h=350° s=100% 
+✅ arctic: --neg-bg (loss) em cor quente #ff7086 h=351° s=100% 
+✅ arctic: verde e vermelho bem distantes (168°) 168°
+✅ obsidian: --green (win) em cor fria #4ED9A4 h=157° s=65% 
+✅ obsidian: --teal (win) em cor fria #6BC7A2 h=156° s=45% 
+✅ obsidian: --pos-fg (win) em cor fria #84E8C0 h=156° s=68% 
+✅ obsidian: --pos-bg (win) em cor fria #4ed9a4 h=157° s=65% 
+✅ obsidian: --red (loss) em cor quente #FF6B6B h=0° s=100% 
+✅ obsidian: --neg-fg (loss) em cor quente #FFA8A8 h=0° s=100% 
+✅ obsidian: --neg-bg (loss) em cor quente #ff6b6b h=0° s=100% 
+✅ obsidian: verde e vermelho bem distantes (157°) 157°
+✅ graphite: --green (win) em cor fria #4FA98A h=159° s=36% 
+✅ graphite: --teal (win) em cor fria #6FB08F h=150° s=29% 
+✅ graphite: --pos-fg (win) em cor fria #8FD3B6 h=154° s=44% 
+✅ graphite: --pos-bg (win) em cor fria #4fa98a h=159° s=36% 
+✅ graphite: --red (loss) em cor quente #C4696F h=356° s=44% 
+✅ graphite: --neg-fg (loss) em cor quente #E9A6AB h=356° s=60% 
+✅ graphite: --neg-bg (loss) em cor quente #c4696f h=356° s=44% 
+✅ graphite: verde e vermelho bem distantes (163°) 163°
+✅ gunmetal: --green (win) em cor fria #5FA383 h=152° s=27% 
+✅ gunmetal: --teal (win) em cor fria #7BA98B h=141° s=21% 
+✅ gunmetal: --pos-fg (win) em cor fria #96CBAD h=146° s=34% 
+✅ gunmetal: --pos-bg (win) em cor fria #5fa383 h=152° s=27% 
+✅ gunmetal: --red (loss) em cor quente #C26A66 h=3° s=43% 
+✅ gunmetal: --neg-fg (loss) em cor quente #E5A9A5 h=4° s=55% 
+✅ gunmetal: --neg-bg (loss) em cor quente #c26a66 h=3° s=43% 
+✅ gunmetal: verde e vermelho bem distantes (149°) 149°
+✅ basalt: --green (win) em cor fria #5FA083 h=153° s=25% 
+✅ basalt: --teal (win) em cor fria #6FAE90 h=151° s=28% 
+✅ basalt: --pos-fg (win) em cor fria #93C9AE h=150° s=33% 
+✅ basalt: --pos-bg (win) em cor fria #5fa083 h=153° s=25% 
+✅ basalt: --red (loss) em cor quente #B9706A h=5° s=36% 
+✅ basalt: --neg-fg (loss) em cor quente #DFA5A0 h=5° s=50% 
+✅ basalt: --neg-bg (loss) em cor quente #b9706a h=5° s=36% 
+✅ basalt: verde e vermelho bem distantes (149°) 149°
+✅ crimson: --green (win) em cor fria #3EE08C h=149° s=72% 
+✅ crimson: --teal (win) em cor fria #3EE08C h=149° s=72% 
+✅ crimson: --pos-fg (win) em cor fria #7BEDB4 h=150° s=76% 
+✅ crimson: --pos-bg (win) em cor fria #3ee08c h=149° s=72% 
+✅ crimson: --red (loss) em cor quente #FF9F1C h=35° s=100% 
+✅ crimson: --neg-fg (loss) em cor quente #FFC77A h=35° s=100% 
+✅ crimson: --neg-bg (loss) em cor quente #ff9f1c h=35° s=100% 
+✅ crimson: verde e vermelho bem distantes (114°) 114°
+✅ relatório claro: pos (win) frio #0b8f6a h=163° s=86% 
+✅ relatório claro: neg (loss) quente #d81b4a h=345° s=78% 
+✅ relatório escuro: pos (win) frio #37d39b h=158° s=64% 
+✅ relatório escuro: neg (loss) quente #fb7a94 h=348° s=94% 
+✅ relatório papel: pos (win) frio #146c43 h=152° s=69% 
+✅ relatório papel: neg (loss) quente #a41f2c h=354° s=68% 
+✅ relatório edge: pos (win) frio #0b8f6a h=163° s=86% 
+✅ relatório edge: neg (loss) quente #d81b4a h=345° s=78% 
+✅ todo tema tem esferas e glows próprios 
+✅    lemon: opacidades do fundo definidas 
+✅    buttermilk: opacidades do fundo definidas 
+✅    berry: opacidades do fundo definidas 
+✅    peach: opacidades do fundo definidas 
+✅    space: opacidades do fundo definidas 
+✅    denim: opacidades do fundo definidas 
+✅    emerald: opacidades do fundo definidas 
+✅    neon: opacidades do fundo definidas 
+✅    arctic: opacidades do fundo definidas 
+✅    obsidian: opacidades do fundo definidas 
+✅    graphite: opacidades do fundo definidas 
+✅    gunmetal: opacidades do fundo definidas 
+✅    basalt: opacidades do fundo definidas 
+✅    crimson: opacidades do fundo definidas 
+✅ todo tema aponta para um metal existente 
+✅ todo tema tem 3 cores de amostra 
+✅ todo tema está classificado como claro/escuro 
+✅ CSS das seções da grade de temas 
+✅ grade agrupada (Claros / Escuros discretos / Escuros vibrantes) 
+✅ helper isDarkTheme disponível 
+✅ relatório tem opção "Automático" (segue o painel) 
+✅ relatório resolve o tema efetivo 
+
+🎉 TEMAS OK — AUDITORIA COMPLETA PASSOU
+EdgeControl build: 2026-09-18.3-ticker
+✅ dataURLtoBlob funciona sem fetch() size=34 type=image/gif
+✅ dataURLtoBlob aceita data: URL sem base64 size=10
+✅ dataURLtoBlob rejeita URL que não é data: 
+✅ fixture tem 12 prints encontrados: 12
+EdgeControl build: 2026-09-18.3-ticker
+✅ os 12 prints entraram no IndexedDB chaves: 12
+✅ prints persistidos como dataUrl (exibição não depende de blob:) 
+✅ conteúdo do print íntegro (base64 preservado) 
+✅ operações importadas 51/51
+✅ 6 operações vinculadas aos prints 6
+✅ estado salvo referencia os prints (localStorage) 
+✅ miniaturas no detalhe da operação 2 imgs
+✅ miniaturas via data: URL 
+✅ galeria exibe os 12 prints 12 imgs
+EdgeControl build: 2026-09-18.3-ticker
+✅ após recarregar, os prints continuam lá chaves: 12
+✅ vínculo op↔print persiste após recarregar 6
+EdgeControl build: 2026-09-18.3-ticker
+✅ imagem embutida v1 (op.img) virou print chaves: ["legacy_img_111"]
+✅ operação v1 vinculada ao print e sem img inline 
+EdgeControl build: 2026-09-18.3-ticker
+✅ IMGDB.get de chave inexistente resolve undefined (não o request) veio: undefined
+✅ detalhe da operação avisa prints ausentes <div style="grid-column:1/-1;font-size:10.5px;line-height:1.6;color:var(--lgray);backgroun
+✅ sem miniaturas quebradas (src="null") 
+✅ galeria diferencia "sem prints" de "prints ausentes" <div style="font-size:28px;margin-bottom:6px;">🖼️</div><b>2 print(s) referencia
+EdgeControl build: 2026-09-18.3-ticker
+save() falhou: ReferenceError: localStorage is not defined
+    at save (file:///C:/EdgeControl/edgecontrol-glass.html:524:5)
+    at importData (file:///C:/EdgeControl/edgecontrol-glass.html:1882:5)
+    at async eval (eval at <anonymous> (/home/user/dashboard/tests/test-import.js:97:7), <anonymous>:1:13)
+    at async /home/user/dashboard/tests/test-import.js:229:5
+✅ file://: print importado exibe via data: URL data:image/gif;base64,R0lGODlhAQABAIAAAA
+✅ file://: print novo (só blob) também vira data: URL data:image/gif;base64,R0lGODlhAQABAIAAAA
+✅ file://: miniatura do detalhe renderiza com data: URL data:image/gif;base64,R0lGODlhAQABAIAAAA
+
+Todos os testes de importação passaram ✅
+EdgeControl build: 2026-10-22.5-whatsapp-mobile
+dados padrão: Error: sem rede no teste
+    at w.fetch (/home/user/dashboard/tests/test-merge.js:51:37)
+    at seedDefaultData (https://edgecontrol.local/:7016:21)
+    at Document.init (https://edgecontrol.local/:6966:9)
+    at Document.callTheUserObjectsOperation (/home/user/dashboard/node_modules/jsdom/lib/jsdom/living/generated/EventListener.js:26:30)
+    at innerInvokeEventListeners (/home/user/dashboard/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:350:25)
+    at invokeEventListeners (/home/user/dashboard/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:286:3)
+    at DocumentImpl._dispatch (/home/user/dashboard/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:233:9)
+    at fireAnEvent (/home/user/dashboard/node_modules/jsdom/lib/jsdom/living/helpers/events.js:18:36)
+    at dispatchEvent (/home/user/dashboard/node_modules/jsdom/lib/jsdom/living/nodes/Document-impl.js:520:9)
+    at /home/user/dashboard/node_modules/jsdom/lib/jsdom/living/nodes/Document-impl.js:525:11
+✅ app v2 carregou no jsdom 
+
+── 1. API de mesclagem ──
+✅ mergeBackupState() existe 
+✅ mergeKey()/mergeSame() existem 
+✅ mesmo id + mesmo conteúdo = igual 
+✅ mesmo id + conteúdo diferente = conflito 
+✅ impressão digital igual para duplicadas sem id 
+
+── 2. somar backup (trabalho → casa) ──
+✅ casa começa com 2 operações 
+✅ somou: 2 + 2 novas = 4 4
+✅ conflito: manteve a versão de casa 
+✅ conflito: valor de casa intacto 
+✅ operação nova do trabalho entrou 
+✅ operação sem id ganhou id novo e entrou 
+✅ configuração de casa venceu (capital 111, não 999) 
+✅ catálogo de ativos somou o novo 
+✅ catálogo de operacionais somou o novo 
+✅ aviso conta as novas e o total ⚠️Somado: +2 nova(s) (4 no total); 1 já existia(m); 1 conflito(s) mantido(s) com
+✅ aviso menciona o conflito mantido ⚠️Somado: +2 nova(s) (4 no total); 1 já existia(m); 1 conflito(s) mantido(s) como estavam. 1 print(s)
+✅ confirmação promete não apagar Somar 4 operações do arquivo com as 2 que já estão aqui?
+
+Na
+✅ modo volta ao seguro depois de somar 
+✅ print novo do backup entrou no IndexedDB 
+✅ vínculo op↔print da operação somada 
+
+── 3. segunda soma do mesmo arquivo ──
+✅ nada duplicou na segunda soma 4
+✅ aviso mostra +0 novas ⚠️Somado: +0 nova(s) (4 no total); 3 já existia(m); 1 conflito(s) mantido(s) com
+
+── 4. importar substituindo tudo ──
+✅ substituir troca tudo pelo arquivo 
+✅ substituir avisa que apaga Importar 1 operações e 0 prints?
+
+Os dados atuais serão substituídos.
+
+── 5. cartão Backup de Dados ──
+✅ botão Somar backup existe 
+✅ botão substituir deixa claro que apaga 
+✅ cartão explica a rotina trabalho → casa 
+
+🎉 SOMA OK — TODOS OS TESTES PASSARAM
+
+── 1. núcleo puro do estúdio ──
+✅ stuValidate(null) → lista vazia 0
+✅ stuValidate(string) → lista vazia 0
+✅ descarta lixo e tipo desconhecido 0
+✅ descarta texto vazio 0
+✅ descarta desenho sem pontos 0
+✅ descarta forma sem área 0
+✅ forma válida sobrevive 
+✅ cor inválida cai no vermelho padrão 
+✅ espessura não-numérica cai no padrão 3
+✅ opacidade acima de 1 é limitada 1
+✅ espessura absurda é limitada 600
+✅ pontos não-numéricos são descartados no desenho livre 3
+✅ caixa do desenho livre vem dos pontos (x1) 0.1000 ≈ 0.1000
+✅ caixa do desenho livre vem dos pontos (x2) 0.9000 ≈ 0.9000
+✅ número do marcador é inteiro 2
+✅ raio do marcador é limitado 600
+✅ mesmo centro relativo em 1600px e 800px 0.5000 ≈ 0.5000
+✅ mesmo centro vertical relativo 0.5000 ≈ 0.5000
+✅ caixa normalizada do desenho livre (x) 0.1000 ≈ 0.1000
+✅ caixa normalizada do desenho livre (fundo) 0.8000 ≈ 0.8000
+✅ a camada guarda a caixa normalizada dos pontos 0.1000 ≈ 0.1000
+✅ a camada guarda a caixa normalizada (y2) 0.8000 ≈ 0.8000
+✅ stuNormBox inverte para x mínimo 0.2000 ≈ 0.2000
+✅ largura sempre positiva 
+✅ distância ponto→segmento 1.0000 ≈ 1.0000
+✅ distância fora do segmento usa a ponta 5.8310 ≈ 5.8310
+✅ caixa do marcador = 2× raio 40
+✅ caixa do marcador é centrada no ponto 480.0000 ≈ 480.0000
+✅ texto sem medição real ainda tem caixa (estimativa) 75×42
+✅ clique na borda do retângulo seleciona 
+✅ clique no meio do retângulo vazio não seleciona 
+✅ clique longe não seleciona 
+✅ retângulo preenchido seleciona pelo miolo 
+✅ clique sobre a seta diagonal 
+✅ clique fora da seta diagonal 
+✅ clique na borda da elipse 
+✅ clique no centro da elipse vazada 
+✅ clique no traço do desenho livre 
+✅ clique fora do desenho livre 
+✅ clique no marcador numerado 
+✅ clique fora do marcador numerado 
+✅ forma de 2 pontos tem 2 alças 2
+✅ alça do canto inicial 
+✅ alça do canto final 
+✅ sem alça no meio 
+✅ desenho livre só se move (sem alças) 0
+✅ texto tem origem + alça de tamanho 2
+✅ sem recorte → null 
+✅ recorte de tela inteira é válido 
+✅ recorte fino demais é descartado 
+✅ recorte é cortado na borda direita 0.09999999999999998
+✅ tela inteira conta como "sem recorte" 
+✅ 1º recorte: x 0.2500 ≈ 0.2500
+✅ 1º recorte: largura 0.5000 ≈ 0.5000
+✅ recorte sobre recorte volta às coords do original (x) 0.5000 ≈ 0.5000
+✅ recorte sobre recorte: metade da metade 0.2500 ≈ 0.2500
+✅ recorte sobre recorte (y) 0.5000 ≈ 0.5000
+✅ seleção vazia mantém o recorte atual 0.25
+✅ stuComposeCrop também aceita caixa pronta (x,y,w,h) 0.2000 ≈ 0.2000
+✅ seleção invertida é normalizada antes do recorte 0.6000 ≈ 0.6000
+✅ ajuste à tela usa o lado que limita 0.7250 ≈ 0.7250
+✅ palco menor que a folga → zoom mínimo 0.05
+✅ zoom tem teto 8
+✅ zoom tem piso 0.05
+✅ zoom no cursor: x da tela não muda -163.0000 ≈ -163.0000
+✅ zoom no cursor: y da tela não muda -97.0000 ≈ -97.0000
+✅ panToCenter leva o ponto ao centro do palco 0.0000 ≈ 0.0000
+✅ panToCenter (y) 0.0000 ≈ 0.0000
+✅ panorâmica limitada: a imagem não some da tela 496
+✅ panorâmica limitada (negativo) -496
+✅ imagem grande: limite é metade dela 2000
+✅ panorâmica dentro do limite não muda 30
+✅ espessuras em ordem crescente 
+✅ espessura dobra com a altura do print 12
+✅ fonte padrão dentro da faixa do controle 
+✅ primeiro marcador = 1 1
+✅ marcador seguinte = maior + 1 8
+✅ linha reta vira 2 pontos (registro leve) 2
+✅ zigue-zague mantém todos os pontos 5
+✅ eps 0 não simplifica 5
+✅ rótulo da seta 
+✅ rótulo do marcador 
+✅ rótulo do texto traz o conteúdo 
+✅ rótulo longo é truncado 
+✅ stuStats conta camadas 3
+✅ stats agrupa por tipo 2
+✅ stats soma caracteres de texto 3
+
+── 2. v1 intacta / v2 completa ──
+✅ v1 continua com o visor simples (#shotViewer) 
+✅ v1 NÃO recebeu nada do estúdio 
+✅ v1 mantém o build antigo 
+✅ v2 tem build próprio (diferente da v1) 2026-10-22.5-whatsapp-mobile
+✅ build da v2 no padrão AAAA-MM-DD.n-slug 2026-10-22.5-whatsapp-mobile
+✅ v2 tem o palco do estúdio (#psRoot) 
+✅ v2 não tem mais o visor antigo 
+✅ v2 tem #psStage 
+✅ v2 tem #psTools 
+✅ v2 tem #psFilm 
+✅ v2 tem #psSide 
+✅ v2 tem #psCv 
+✅ v2 tem #psCropBar 
+✅ v2 tem #psTextEdit 
+✅ v2 tem #psHelpPanel 
+✅ ferramenta "rect" presente 
+✅ ferramenta "ellipse" presente 
+✅ ferramenta "arrow" presente 
+✅ ferramenta "line" presente 
+✅ ferramenta "pencil" presente 
+✅ ferramenta "hl" presente 
+✅ ferramenta "text" presente 
+✅ ferramenta "blur" presente 
+✅ ferramenta "counter" presente 
+✅ ferramenta "crop" presente 
+✅ ferramenta "eraser" presente 
+✅ ferramenta "hand" presente 
+✅ ferramenta "select" presente 
+✅ API openShotViewer() preservada (mesmos chamados da v1) 
+✅ API closeShotViewer() preservada 
+✅ API svPrev() preservada 
+✅ API svNext() preservada 
+✅ API svDownload() preservada 
+✅ API svDelete() preservada 
+✅ PDF do relatório usa a imagem anotada 
+✅ backup exporta as camadas 
+✅ backup restaura as camadas 
+✅ zip dos prints achata os anotados 
+✅ cartão único de print (formulário/detalhe/galeria) 
+✅ miniaturas mostram as anotações 
+✅ atalho do estúdio nas Configurações 
+✅ existe a ação psSaveAnalysis() 
+✅ botão 💾 Salvar análise na barra do estúdio 
+✅ o botão dispara a ação 
+✅ atalho Ctrl+Shift+S para salvar a análise 
+✅ a análise nasce como registro separado ligado ao original 
+✅ nome do arquivo da análise 
+✅ re-salvar atualiza a própria análise (não empilha cópias) 
+✅ storeShot() guarda a categoria do print 
+✅ filtro de análises na galeria 
+✅ filtro aplicado na listagem 
+✅ selo ANÁLISE no cartão de print 
+✅ backup exporta a categoria 
+✅ backup restaura a categoria 
+✅ rótulo do botão acompanha o contexto (salvar/atualizar) 
+✅ o script da v2 compila sem erro de sintaxe 
+✅ nenhuma função duplicada (nada da v1 foi sobrescrito) 0
+
+── 3. integração (jsdom) ──
+✅ fixture com prints 12 imagens
+✅ prints importados no IndexedDB 12
+✅ todo print nasce sem camadas 
+✅ todo print nasce sem recorte 
+✅ openShotViewer disponível 
+✅ estúdio abre com .show 
+✅ um cartão separado por print na tira 12
+✅ 13 ferramentas no trilho 13
+✅ contador de prints 
+✅ zoom calculado ao abrir 
+✅ a imagem foi desenhada no canvas do palco 
+✅ arrastar com a seta cria 1 camada 1
+✅ camada do tipo seta 
+✅ coordenadas normalizadas (0..1) 
+✅ a seta vai do começo ao fim do arrasto 
+✅ estilo (espessura/cor) gravado na camada 
+✅ ponta da seta desenhada 
+✅ ferramenta de texto abre o editor inline 
+✅ seta + retângulo + 2 marcadores + desfoque + texto 6
+✅ marcadores numerados em sequência 
+✅ texto guardado na camada 
+✅ texto desenhado no canvas 
+✅ clicar no meio da seta seleciona a camada 
+✅ arrastar move a anotação selecionada 
+✅ desfazer volta o movimento (mesma contagem) 6
+✅ desfazer remove a última camada criada 5
+✅ refazer traz a camada de volta 6
+✅ histórico funciona sem estourar 
+✅ refazer tudo restaura as camadas 6
+✅ camadas gravadas no registro do print 6
+✅ 🔒 o arquivo original do print NÃO foi alterado 
+✅ data da anotação registrada 
+✅ psHasLayers detecta camadas 
+✅ barra de recorte aparece ao selecionar 
+✅ dimensão do recorte em px 828 × 469 px
+✅ recorte aplicado (parcial) {"x":0.24137931034482757,"y":0.23946360153256704,"w":0.5172413793103448,"h":0.5210727969348659}
+✅ recorte persistido no registro 
+✅ 🔒 recortar também não altera o arquivo original 
+✅ recorte é reversível (quadro inteiro) 
+✅ as camadas sobrevivem ao vai-e-volta do recorte 6
+✅ 👁 esconde as camadas 
+✅ 👁 mostra de novo 
+✅ zoom em passos (botão +) 1.4500 ≈ 1.4500
+✅ 1:1 volta ao tamanho real 1
+✅ rótulo de zoom acompanha 
+✅ roda do mouse dá zoom no ponto do cursor 2.4000 ≈ 2.4000
+✅ roda para o outro lado diminui o zoom 1
+✅ → avança para o próximo print 1
+✅ cada print abre isolado (id trocou) 
+✅ o print seguinte abre sem herdar as camadas do anterior 0
+✅ ← volta ao print anterior 
+✅ e as camadas dele continuam salvas 6
+✅ Esc/fechar esconde o estúdio 
+✅ galeria continua listando todos os prints 12
+✅ print anotado ganha destaque na galeria 1 cartão(ões)
+✅ selo ✎ com o nº de anotações na miniatura 
+✅ miniatura anuncia a edição 
+✅ todos os cartões abrem o estúdio 
+✅ filtro mostra só o print anotado 1
+✅ exportData gerou o arquivo 
+✅ o print anotado está no backup 
+✅ backup carrega as camadas 6
+✅ backup carrega a imagem original (não a achatada) 
+✅ print restaurado na segunda janela 
+✅ 🔁 anotações restauradas do backup 6
+✅ tipo da 1ª camada preservado 
+✅ print volta marcado como anotado 
+✅ estúdio reabre com as camadas do backup 6
+✅ camadas do backup são redesenhadas no palco 
+✅ o botão do estúdio é o 💾 Salvar análise 
+✅ 💾 salvar cria UM registro separado 13
+✅ o registro novo é categorizado como ANÁLISE 
+✅ a análise aponta para o print de origem 
+✅ a análise já nasce achatada (sem camadas) 0
+✅ e sem recorte pendente 
+✅ o nome deixa claro que é a análise Screenshot_13_analise.jpg
+✅ a análise guarda a imagem editada 
+✅ com data de salvamento 
+✅ 🔒 o original continua com as camadas intactas 6
+✅ 🔒 os bytes do original continuam os mesmos 
+✅ 🔒 o original NÃO virou análise 
+✅ a análise aparece na galeria 
+✅ e entra na tira como um cartão separado 
+✅ cartão da tira com a classe .analise 
+✅ selo ANÁLISE na tira de prints 
+✅ aberta a análise, o 💾 vira "Atualizar análise" 
+✅ o painel de informações anuncia a categoria 
+✅ a análise vira um cartão separado na galeria 
+✅ com o selo ANÁLISE visível 
+✅ e o convite "Editar análise" 
+✅ o original anotado continua listado à parte 
+✅ o filtro "💾 Análises salvas" isola só as análises 1
+✅ backup da segunda janela gerado 
+✅ o backup carrega kind=analise 
+✅ reabre exatamente a análise salva 
+✅ dá para desenhar de novo por cima da análise 1
+✅ 🔁 salvar de novo NÃO empilha outra cópia 13
+✅ continua sendo a mesma análise 
+✅ as camadas viraram pixels do arquivo dela 0
+✅ o arquivo antigo foi trocado pelo editado 
+✅ blob da análise regravado 
+✅ o estúdio recarrega limpo depois de atualizar 0
+✅ e continua na mesma análise (sem trocar de print) 
+✅ psShotURL devolve imagem para o PDF data:image/png;base64,QU
+✅ psShotURL também resolve print sem camadas 
+✅ excluir remove o print da tira 12
+✅ excluir apaga o registro do IndexedDB 
+✅ lista de operações renderiza 51 linhas
+✅ relatório/PDF continua abrindo 
+✅ PDF continua anexando os 12 prints do backup 12
+✅ as imagens do PDF têm src resolvido (originais ou anotadas) 
+
+🎉 ESTÚDIO DE PRINTS v2 OK — TUDO PASSOU
+EdgeControl build: 2026-10-22.5-whatsapp-mobile
+✅ app inicializou 
+
+── 1. período completo ──
+✅ período vai da 1ª à última operação {"from":"2026-07-24","to":"2026-09-03"}
+✅ última data confere com o backup do fixture 
+✅ todas as operações entram (37) 
+✅ rótulo do período em pt-BR 24/07/2026 a 03/09/2026
+✅ prints vinculados às operações do período 1
+✅ capital inicial do período = capital inicial do app 302.68
+
+── 2. configuração ──
+✅ relay e destino salvos no aparelho 
+✅ chave do app (opcional) salva 
+✅ status do cartão orienta o primeiro envio Configuração salva.Pronto para o primeiro envio — use “Confe
+
+── 3. pacote ──
+✅ sem .zip e dentro do limite: um e-mail 1
+✅ anexo único é o backup .json edgecontrol_backup_2026-12-07.json
+✅ caminho normal mantém os prints no JSON 
+✅ envelope __ec:3 do app 3
+✅ o backup leva TODAS as operações 37
+✅ os prints vão dentro do JSON 3
+✅ print em data URL no pacote 
+✅ vínculo print → operação preservado 
+✅ configurações do app intactas no backup 
+✅ capital inicial e stop do fixture preservados 
+
+── 4. .zip das imagens ──
+✅ com a opção ligada, o .zip acompanha o .json 1
+✅ zip traz LEIA-ME + 3 prints 4
+✅ prints nomeados na pasta prints/ LEIA-ME.txt prints/p-alfa.png prints/p-beta.png prints/p-gama.png
+✅ CRC-32 de cada arquivo confere 
+✅ tamanhos declarados conferem 
+✅ diretório central dentro do arquivo 
+✅ LEIA-ME do zip explica como restaurar 
+
+── 5. divisão em partes ──
+✅ acima do limite o .json sai sem prints 
+✅ imagens divididas em vários .zip 3
+✅ um e-mail para os dados + um por parte de imagens 4 / 3
+✅ o e-mail dos dados vai sozinho (o JSON nunca é cortado no meio) 
+✅ parte 1: dados completos, sem prints 
+✅ partes numeradas p1deN…pNdeN prints_p1de3.zip prints_p2de3.zip prints_p3de3.zip
+✅ as partes somadas cobrem todos os prints, sem repetir 
+✅ nenhum e-mail passa do orçamento (o anexo maior fica sozinho) 
+
+── 6. envio ──
+✅ POST para /send do relay https://ec-email.exemplo.workers.dev/send
+✅ chave do app enviada no cabeçalho 
+✅ destino do corpo é o configurado 
+✅ assunto com período e nº de operações EdgeControl — backup 24/07/2026 a 03/09/2026 · 37 ops · +R$ 189,89
+✅ corpo em HTML traz o período 
+✅ corpo traz o resumo do período 
+✅ corpo explica como restaurar o backup 
+✅ metadados do envio coerentes 
+✅ anexo do envio é o backup 
+✅ versão em texto simples incluída 
+✅ último envio gravado no aparelho 
+✅ status confirma o envio ✅ Enviado para destino@exemplo.com em 07/12/2026, 13:26:08.Último envi
+
+── 7. erros e teste de canal ──
+✅ falha do relay aparece no status ❌ Falha: Brevo HTTP 401Último envio: 07/12/2026, 13:26:08 · 37 ops · 3
+✅ envio que falhou não sobrescreve o último envio bom 
+✅ configuração sobrevive ao erro 
+✅ teste pergunta /health ao relay 
+✅ e-mail de teste enviado 
+✅ teste vai sem anexo (leve) 
+✅ status confirma o teste ✅ Teste enviado para destino@exemplo.com às 13:26:08.Último envio: 07/
+✅ sem relay/destino não chama a rede 
+✅ o app avisa qual configuração falta ["Sem Worker: use “🔗 Enviar pelo GitHub” para disparar o envio."]
+
+── 8. lembrete de semana ──
+✅ avisa quando passa de 7 dias Último envio: 27/11/2026, 13:26:08 · 37 ops · 3 print(s) · 97,7 KB⏰ Já faz 10 dias — bom m
+✅ aviso desligado não aparece 
+✅ status mostra o último envio 
+
+── 9. sem Worker ──
+✅ repositório vem preenchido por padrão yuuv1/dashboard
+✅ formulário mostra o repositório 
+✅ trocar o repositório é salvo 
+✅ o botão abre o job semanal no GitHub https://github.com/yuuv1/dashboard/actions/workflows/backup-semanal.yml
+✅ o status explica o que fazer no GitHub Abrindo https://github.com/yuuv1/dashboard/actions/workflows/backup-semanal.yml — clique e
+✅ sem Worker o status mostra o caminho alternativo Sem Worker configurado — o app não envia sozinho. Use “🔗 Enviar pelo GitHub” ou configure
+✅ o status cita o botão do GitHub 
+✅ o cartão deixa claro que o semanal não precisa de configuração 
+✅ o campo do Worker se declara opcional 
+✅ o cartão explica o Worker em linguagem simples 
+✅ o botão do GitHub existe no cartão 
+✅ o cartão pede o repositório para esse botão 
+✅ nenhum erro de JS durante os testes 
+
+🎉 E-MAIL OK — TODOS OS TESTES PASSARAM
+✅ worker é um módulo ES com export default 
+✅ worker expõe fetch(request, env) 
+
+── /health ──
+✅ health responde 200 com ok:true 
+✅ health diz que o relay está configurado 
+✅ health publica limites {"b":1000000,"burst":12,"janela":60}
+✅ destinos aparecem mascarados ["e…@gmail.com","o…@gmail.com"]
+✅ health avisa quando falta configuração 
+
+── envio ──
+✅ envio devolve ok com o id da Brevo {"ok":true,"id":"brevo-123","bytes":68,"attachments":2}
+✅ relay conta os anexos recebidos 
+✅ chama a API da Brevo https://api.brevo.com/v3/smtp/email
+✅ chave da Brevo vai no cabeçalho api-key 
+✅ remetente configurado no relay 
+✅ destinatário repassado 
+✅ anexos repassados com nome 
+✅ corpo HTML e texto chegam juntos 
+✅ chave do app não vaza para a Brevo 
+
+── travas ──
+✅ destino fora da lista é recusado 
+✅ sem "to" o relay usa o primeiro destino permitido 
+✅ APP_KEY definido exige a chave do app 
+✅ com a chave certa o envio passa 
+✅ anexo acima de MAX_BYTES é barrado payload grande demais (2 MB)
+✅ anexo vazio é barrado 
+✅ e-mail sem corpo é barrado 
+✅ rota desconhecida responde 404 
+✅ preflight CORS liberado para o app 
+
+── erro da Brevo ──
+✅ erro da Brevo vira ok:false com a mensagem {"ok":false,"error":"Key not found"}
+✅ sem chave configurada, o relay avisa em vez de fingir envio 
+
+🎉 RELAY OK — TODOS OS TESTES PASSARAM
+
+── 1. núcleo do relatório ──
+✅ núcleo carregado direto do app 
+✅ núcleo continua puro (sem DOM) 
+✅ núcleo tem as funções do relatório 24116
+✅ app sem o bloco é erro claro núcleo do relatório não encontrado no app
+
+── 2. período (semana corrente, seg→sex) ──
+✅ ref 2026-10-09 → 2026-10-05 a 2026-10-09 (seg→sex) 2026-10-05 a 2026-10-09
+✅ ref 2026-10-05 → 2026-10-05 a 2026-10-09 (seg→sex) 2026-10-05 a 2026-10-09
+✅ ref 2026-10-07 → 2026-10-05 a 2026-10-09 (seg→sex) 2026-10-05 a 2026-10-09
+✅ ref 2026-10-10 → 2026-10-05 a 2026-10-09 (seg→sex) 2026-10-05 a 2026-10-09
+✅ ref 2026-10-11 → 2026-10-05 a 2026-10-09 (seg→sex) 2026-10-05 a 2026-10-09
+✅ ref 2026-09-04 → 2026-08-31 a 2026-09-04 (seg→sex) 2026-08-31 a 2026-09-04
+✅ ref 2026-01-01 → 2025-12-29 a 2026-01-02 (seg→sex) 2025-12-29 a 2026-01-02
+✅ hojeSP usa o fuso de São Paulo (madrugada UTC) 
+✅ hojeSP no meio do dia UTC 
+✅ hojeSP devolve AAAA-MM-DD 
+EdgeControl build: 2026-10-22.5-whatsapp-mobile
+✅ app carregou no jsdom 
+
+── 3. nuvem fácil (código + PIN) ──
+✅ easyWrap do app gerou {ecEasy,iv,ct} 
+✅ script decifra o que o app cifrou 37
+✅ configurações chegam intactas 
+✅ PIN errado não decifra (AES-GCM autentica) The operation failed for an operation-sp
+✅ pacote sem cifra passa direto 
+✅ lerNuvem busca o blob e devolve o estado 
+
+── 4. números da semana (paridade com o app) ──
+✅ semana escolhida para o teste 2026-08-31 a 2026-09-04
+✅ mesma quantidade de operações 5 = 5
+✅ mesmo resultado líquido 120.99000000000001 = 120.99000000000001
+✅ mesma taxa de acerto e W/L 
+✅ mesmo drawdown máximo 
+✅ mesmo capital inicial/final do período 371.58 → 492.57
+✅ mesmos dias operados 3
+✅ nenhuma operação fora da semana 
+✅ a semana do teste tem operações 5
+✅ leitura automática gerada 10
+
+── 5. e-mail e anexo ──
+✅ nome do anexo com a data edgecontrol_backup_2026-10-05.json
+✅ envelope __ec:3 do app 3
+✅ anexo leva TODAS as operações (37) 
+✅ assunto com a semana e o resultado EdgeControl — semana 31/08/2026 a 04/09/2026 · 5 ops · +R$ 120,99
+✅ corpo traz o período 
+✅ corpo traz as tabelas do resumo 
+✅ corpo traz o dia a dia 
+✅ dia a dia lista as datas da semana 
+✅ corpo traz os destaques por ativo 
+✅ com operacionais, o corpo traz os destaques por operacional 
+✅ corpo traz a leitura automática 
+✅ corpo explica como restaurar 
+✅ avisa quando o anexo vai sem prints 
+✅ com prints no anexo, o aviso sai 
+✅ nenhum NaN/undefined no e-mail 
+✅ versão em texto puro acompanha 
+✅ texto puro não mostra Infinity/NaN Profit factor: infinito (sem perdas)   Drawdown máx.: R$ 0,00 (0,0%)
+✅ semana sem operações tem aviso claro 
+✅ sem arquivo de prints, segue sem imagens 
+✅ sem nenhum vínculo no estado, mantém as imagens (não perde nada) 
+✅ entram os prints citados pela operação e os ligados por opId; os soltos ficam fora p-1,p-3
+✅ união: nuvem vence no conflito, repo completa o resto 
+✅ união vazia não quebra 
+✅ dry-run soma os prints da nuvem e do arquivo padrão do repo 2
+✅ arquivo temporário do teste removido do repo 
+
+── 6. envio (fetch dublado) ──
+✅ envio devolve o id da Brevo brevo-77
+✅ chama a API com a chave no cabeçalho 
+✅ destino e remetente corretos 
+✅ assunto repassado 
+✅ anexo repassado com nome 
+✅ o anexo enviado é o backup completo e importável 
+✅ erro da Brevo sobe com a mensagem original Brevo: Key not found
+✅ anexo acima de 20 MB é barrado antes de enviar anexo de 21.0 MB passa do limite de 20 MB
+
+── 7. dry-run ──
+✅ dry-run devolve o resumo da semana "31/08/2026 a 04/09/2026"
+✅ arquivo do dry-run tem o assunto montado 
+✅ arquivo registra o período 
+✅ arquivo registra o anexo e o tamanho edgecontrol_backup_2026-12-07.json
+✅ arquivo guarda o e-mail completo para inspeção 
+✅ lê o blob certo da Nuvem fácil https://jsonblob.com/api/jsonBlob/blob-123
+✅ nuvem → e-mail montado (produção simulada) 
+✅ mesmo anexo lido da nuvem e do arquivo local 8692
+
+── 8. WhatsApp ──
+✅ texto do WhatsApp traz o período 📊 *EdgeControl* — semana 31/08/2026 a 04/09
+✅ resultado em destaque (*negrito*) no texto Resultado: *+R$ 120,99*  (+32,6%)
+✅ texto do WhatsApp sem HTML 
+✅ texto não polui com “(sem ativo)” nem traços soltos 
+✅ texto aponta o .json do e-mail 
+✅ texto dentro do limite de mensagem 280
+✅ semana sem operações tem texto próprio 
+✅ sem variáveis, WhatsApp fica desligado 
+✅ só o telefone não basta 
+✅ callmebot é detectado (grátis) 
+✅ cloudapi é detectado 
+✅ zapi é detectado quando pedido 
+✅ provedor pedido sem as chaves não configura nada 
+✅ callmebot: GET no endpoint certo https://api.callmebot.com/whatsapp.php?phone=%2B551199999888
+✅ callmebot: telefone e apikey na URL 
+✅ callmebot: mensagem vai codificada Message sent
+✅ callmebot que responde erro no corpo também falha callmebot: APIKEY is invalid
+✅ cloudapi: endpoint oficial https://graph.facebook.com/v22.0/99/messages
+✅ cloudapi: token no cabeçalho 
+✅ cloudapi: corpo oficial 
+✅ cloudapi: devolve o id da mensagem 
+✅ zapi: endpoint com instância e token https://api.z-api.io/instances/inst/token/tok/send-text
+✅ zapi: Client-Token no cabeçalho 
+✅ zapi: mensagem no corpo 
+✅ ultramsg: endpoint e token no formulário https://api.ultramsg.com/i1/messages/chat
+✅ com o WhatsApp fora do ar, o e-mail continua sendo enviado 
+✅ tentou e-mail e depois WhatsApp 
+✅ o resultado registra a falha do zap {"ok":false,"provider":"callmebot","to":"+5511999998888","erro":"callmebot HTTP 500 — boom"}
+✅ dry-run mostra o texto do WhatsApp sem enviar 
+
+── 9. workflow do GitHub Actions ──
+✅ roda toda sexta 21h (sábado 00:00 UTC = 21:00 de São Paulo) 
+✅ dá para disparar na mão ("Run workflow") 
+✅ sem execuções sobrepostas e com permissão mínima 
+✅ o workflow chama o script do backup semanal 
+✅ workflow passa EC_NUVEM_CODIGO 
+✅ workflow passa EC_NUVEM_PIN 
+✅ workflow passa EC_EMAIL 
+✅ workflow passa EC_REMETENTE 
+✅ workflow passa BREVO_API_KEY 
+✅ workflow passa EC_SEMANA 
+✅ workflow passa EC_DRY_RUN 
+✅ workflow passa EC_COM_PRINTS 
+✅ workflow passa EC_WA_PROVIDER 
+✅ workflow passa EC_WA_PHONE 
+✅ workflow passa EC_WA_KEY 
+✅ workflow passa EC_WA_TO 
+✅ workflow passa EC_WA_TOKEN 
+✅ workflow passa EC_WA_PHONE_ID 
+✅ workflow passa EC_WA_INSTANCE 
+✅ workflow passa EC_WA_CLIENT_TOKEN 
+✅ nenhum segredo escrito no workflow 
+✅ o workflow confere o núcleo antes de enviar 
+✅ o workflow instala as dependências antes do teste 
+
+── extra: documentação e app ──
+✅ guia do relay explica o semanal automático 
+✅ guia lista os secrets e o script 
+✅ o app mantém o núcleo e cita o envio semanal 
+✅  
+
+🎉 SEMANAL OK — TODOS OS TESTES PASSARAM
+✅ Service worker: cacheamento, fallback offline e requests externos
+✅ PWA: manifest, ícones, pré-cache offline e pacote publicado
+✅ Supabase setup: 38 passos, uma instrução por query, RLS, bucket privado, anon sem acesso, pareamento por código + PIN, histórico e aparelho do site
+✅ Supabase app sync: merge local/cloud, tombstones, fila e round-trip de dados/prints
+✅ Pareamento por código + PIN: sessão do aparelho, vínculo com a conta e envio na conta certa
+EdgeControl build: 2026-10-22.5-whatsapp-mobile
+EdgeControl build: 2026-10-22.5-whatsapp-mobile
+EdgeControl build: 2026-10-22.5-whatsapp-mobile
+✅ Dados padrão: abre preenchido na primeira visita e nunca sobrescreve o aparelho
+✅ Dois aparelhos: operações, ajustes e prints (arquivo incluído) aparecem sozinhos no outro, e o que foi apagado não volta
+EdgeControl build: 2026-10-22.5-whatsapp-mobile
+✅ Mobile UX/performance: bottom navigation, low-power rendering, legible typography, downscaled thumbnails and WhatsApp viewer
+✅ _public/index.html sincronizado
+✅ página Dinheiro no HTML
+✅ item de menu "Dinheiro" ligado à página
+✅ estado inicial com carteira
+✅ moneyAdd grava no estado e salva
+✅ sem backdrop-filter na carteira
+✅ regra da carteira: receitas − despesas + saldo inicial
+✅ app abre sem erro de script
+✅ navegação para Dinheiro + título no cabeçalho
+✅ estado vazio da carteira
+✅ saldo, receitas e despesas calculados
+✅ lista com os lançamentos
+✅ ordenação por data decrescente
+✅ filtros Receitas / Despesas / Tudo
+✅ categorias mudam com o tipo
+✅ validação de descrição e valor
+✅ apagar lançamento
+✅ carteira persiste no localStorage
+✅ migração de estado antigo sem carteira
+✅ WIN/LOSS continuam verde/vermelho nos dois temas
+
+20 verificações da página Dinheiro passaram.

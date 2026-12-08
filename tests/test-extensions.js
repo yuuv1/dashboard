@@ -1,23 +1,20 @@
 /* ------------------------------------------------------------------
-   Testes do ECX — hospedeiro de ferramentas externas (pasta /ferramentas)
-   de edgecontrol-glass-v2.html.
+   ECX — hospedeiro de ferramentas externas (/ferramentas)
 
-   Três camadas:
-     1. estrutura  — a v1 continua intacta, a v2 traz o hospedeiro completo
-                     (abas, slot, modal, kill switch, sandbox, @media print)
-                     e a pasta /ferramentas é coerente (manifestos válidos,
-                     ponte compila, modelo não é carregado).
-     2. integração — o app inteiro em jsdom: sem a pasta nada muda; com a
-                     pasta a aba aparece; iframe e script montam; o RPC por
-                     postMessage responde e ignora origem estranha; o kill
-                     switch desliga tudo; manifesto inválido é recusado;
-                     hooks emitem eventos sem alterar o comportamento.
-     3. contrato   — a matemática da série (saldo acumulado, velas diárias,
-                     resumo, drawdown, sequências) conferida contra um
-                     cálculo independente feito aqui no teste.
+   ESTADO ATUAL: especificação, não implementação.
+   O hospedeiro ECX (abas #ecxTabs, slot #ecxSlot, modal #ecxMod, ponte
+   postMessage e ECX_ROOT) NÃO existe em nenhuma versão do app neste
+   repositório — nem no v1, nem no v2. Este arquivo descreve o contrato
+   combinado para quando o hospedeiro for implementado.
 
-   Rodar:  npm run test:ecx   (ou: node tests/test-extensions.js)
-   Requer: npm install  (jsdom, fake-indexeddb)
+   Por isso ele não está no `npm test`: rodar contra a v2 atual acusa ~90
+   falhas de "falta o hospedeiro", que são ruído, não regressão.
+
+   Uso: rode direto `node tests/test-extensions.js` depois de implementar
+   o hospedeiro; as falhas de estrutura devem zerar. O que já vale hoje: a
+   v1 continua sem ECX e a pasta /ferramentas tem manifestos válidos.
+
+   Quando o hospedeiro existir, voltar a incluir no `npm test`.
 ------------------------------------------------------------------ */
 const fs = require('fs');
 const path = require('path');
