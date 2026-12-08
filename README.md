@@ -49,6 +49,7 @@ instalável e sincronização Supabase ligada. No celular: abra o link e escolha
 - Estúdio de Prints: [`docs/PRINT-STUDIO-v2.md`](docs/PRINT-STUDIO-v2.md)
 - Supabase (login e sincronização privada): [`supabase/README.md`](supabase/README.md)
 - Backup por e-mail (manual e semanal): [`docs/EMAIL-BACKUP.md`](docs/EMAIL-BACKUP.md) + [`ferramentas/email-backup/LEIA-ME.md`](ferramentas/email-backup/LEIA-ME.md)
+- **Redesign v2 — handoff técnico (para outra IA/dev):** [`docs/REDESIGN-v2-HANDOFF.md`](docs/REDESIGN-v2-HANDOFF.md)
 
 ---
 
