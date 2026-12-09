@@ -1,4 +1,6 @@
-<!DOCTYPE html>
+<
+
+/* Baixa o sw.js */!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
@@ -1981,6 +1983,8 @@ function syncPalette(){
     if(h.length!==6) return hex;
     const r=parseInt(h.slice(0,2),16),gg=parseInt(h.slice(2,4),16),b=parseInt(h.slice(4,6),16);
     return `rgba(${r},${gg},${b},${a})`;
+
+/* Baixa o sw.js */
   };
   const up=g('--green')||'#0b8f6a', down=g('--red')||'#d81b4a', acc=g('--accent')||'#4f46e5';
   const teal=g('--teal')||up;
@@ -2591,6 +2595,8 @@ function renderTicker(sorted){
       const emos=opEmotions(o);
       const tip=escHtml(`${dd} ${o.time||''} · ${dir} · ${w?'WIN':'LOSS'}${emos.length?' · '+emos.join(', '):''}`);
       return `<span class="tk-item ${w?'win':'loss'}" title="${tip}">${dd} ${escHtml(dir)} · ${w?'WIN':'LOSS'} <span class="tk-v">${w?'+':'-'}${fmtBRL(o.value)}</span></span>`;
+
+/* Baixa o sw.js */
     }).join('');
     html=mobile?seg:seg+seg;
   }
@@ -2602,6 +2608,8 @@ function renderTicker(sorted){
   const w=inner.scrollWidth;
   const dur=w>0?((w/2)/speed):20;
   inner.style.animation=`tkScroll ${dur}s linear infinite`;
+
+/* Baixa o sw.js */
 }
 function tickerToggleChange(){
   const t=document.getElementById('tickerToggle');
@@ -2700,6 +2708,8 @@ function deleteEmotion(index){
 ══════════════════════════════════════ */
 function localInputDate(d){
   return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+
+/* Baixa o sw.js */
 }
 /* Ordem cronológica estável (data, hora, criação). S.operations fica em ordem
    de inserção e pode sair de ordem após editar datas ou importar backups —
@@ -2807,6 +2817,8 @@ function resultBadgeHTML(result){
   if(result==='WIN') return '<span class="badge bwin">✅ WIN</span>';
   if(result==='LOSS') return '<span class="badge bloss">❌ LOSS</span>';
   return `<span class="badge">${escHtml(result||'—')}</span>`;
+
+/* Baixa o sw.js */
 }
 function directionBadgeHTML(direction){
   return direction==='CALL'?'<span class="badge bcall">📈 CALL</span>':direction==='PUT'?'<span class="badge bput">📉 PUT</span>':'—';
@@ -2835,8 +2847,14 @@ function openDet(id){
   else ytHtml='<div class="drow"><span class="dkey">Vídeo</span><span class="dval">—</span></div>';
   const nShots=opShotIds(op).length;
   let imgHtml=`<div style="margin-top:11px;"><div style="font-size:10px;font-weight:700;color:var(--lgray);text-transform:uppercase;margin-bottom:5px;">📸 Prints ${nShots?`(${nShots})`:''}</div><div class="det-shots" id="detShots"></div></div>`;
+
+/* Baixa o sw.js */
   if(op.img)imgHtml+=`<div style="margin-top:11px;"><img style="max-width:100%;border-radius:12px;border:1px solid var(--border);" src="${escHtml(op.img)}" onerror="this.style.display='none'"></div>`;
+
+/* Baixa o sw.js */
   document.getElementById('detTit').innerHTML=`Operação #${escHtml(String(op.id).slice(-4))} <span style="margin-left:6px;">${resultBadgeHTML(op.result)}</span>`;
+
+/* Baixa o sw.js */
   document.getElementById('detBod').innerHTML=`
     <div class="drow"><span class="dkey">Data/Hora</span><span class="dval">${escHtml(op.date||'—')} · ${escHtml(op.time||'—')}</span></div>
     <div class="drow"><span class="dkey">Valor</span><span class="dval">${fmtBRL(op.value)} <span style="color:var(--lgray);font-size:11px;font-weight:400;">≈ $${(Number(op.usd)||0).toFixed(2)}</span></span></div>
@@ -2849,6 +2867,8 @@ function openDet(id){
     <div style="padding:9px 0;"><div style="font-size:10px;font-weight:700;color:var(--accent);text-transform:uppercase;margin-bottom:5px;">🎯 Motivo da Entrada</div><div style="font-size:13px;color:var(--white);line-height:1.6;background:color-mix(in srgb, var(--accent) 7%, transparent);border:1px solid color-mix(in srgb, var(--accent) 18%, transparent);border-radius:12px;padding:11px;">${escHtml(op.reason||'—')}</div></div>
     <div class="drow"><span class="dkey">Observações</span><span class="dval" style="font-size:12px;font-weight:400;">${escHtml(op.notes||'—')}</span></div>
     ${ytHtml}${imgHtml}`;
+
+/* Baixa o sw.js */
   const _ft=document.getElementById('opDetMod').querySelector('.mft');
   _ft.querySelectorAll('button').forEach(b=>b.style.display='inline-flex');
   document.getElementById('detEditBtn').style.display='inline-flex';
@@ -2893,7 +2913,11 @@ function opShotsPreviewHTML(op){
       ${idx===0?`<span class="op-shot-pill">🔍 ${shots.length===1?'Toque p/ ampliar':`1/${shots.length} prints`}</span>`:''}
       ${isLastExtra?`<span class="op-shot-more">+${extra+1}</span>`:''}
     </div>`;
+
+/* Baixa o sw.js */
   }).join('')}</div>`;
+
+/* Baixa o sw.js */
 }
 function hydrateOpThumbs(root){
   const container=root||document.getElementById('opsTb');
@@ -2938,6 +2962,8 @@ function mobileOpRow(op,index){
       <div class="op-mobile-actions"><button type="button" class="btn-s xs" onclick="event.stopPropagation();openDet(${id})">Detalhes</button><button type="button" class="btn-s xs" onclick="event.stopPropagation();editOp(${id})">Editar</button>${shotCount?`<button type="button" class="btn-s xs" onclick="event.stopPropagation();openOpShot(${id},0)">📸 Prints</button>`:''}<button type="button" class="btn-s xs" aria-label="Excluir operação" onclick="event.stopPropagation();curId=${id};delOp()">Excluir</button></div>
     </article>
   </td></tr>`;
+
+/* Baixa o sw.js */
 }
 function renderOps(filt){
   const ops=filt!==undefined?filt:chronoOps(S.operations).reverse();
@@ -2958,6 +2984,8 @@ function renderOps(filt){
     const rs=op.reason?(op.reason.length>24?op.reason.slice(0,24)+'…':op.reason):'—';
     const emos=opEmotions(op);
     const ctx=`${assetBadgeHTML(asset)}${direction?` <span style="white-space:nowrap;">${directionBadgeHTML(direction)}</span>`:''}<div style="margin-top:4px;">${operationalBadgesHTML(opOperationals(op),true)}</div>${emos.length?`<div style="margin-top:4px;">${emotionBadgesHTML(emos,true)}</div>`:''}`;
+
+/* Baixa o sw.js */
     return `<tr onclick="openDet(${jsStr(op.id)})">
       <td style="color:var(--dim);font-size:11px;">${i+1}</td>
       <td style="font-size:12px;">${escHtml(op.date||'—')}<br><span style="color:var(--dim);font-size:10px;">${escHtml(op.time||'—')}</span></td>
@@ -2971,6 +2999,8 @@ function renderOps(filt){
         <span onclick="event.stopPropagation();curId=${jsStr(op.id)};delOp()" style="cursor:pointer;font-size:13px;">🗑️</span>
       </div></td>
     </tr>`;
+
+/* Baixa o sw.js */
   }).join('')+(mobile&&visible.length<ops.length?`<tr><td colspan="10" style="padding:12px;text-align:center;"><button class="btn-s xs" style="min-height:40px;" onclick="opsLoadMore()">Carregar mais 50 (${ops.length-visible.length} restantes)</button></td></tr>`:'');
 }
 function applyFilter(){
@@ -3075,6 +3105,8 @@ function shotCardHTML(rec,u,ctx,idx,opt){
     <span class="sopen">🎨 ${an?'Editar análise':(st.n?'Editar anotações':'Zoom + anotar')}</span>
     ${cap?`<span class="snote">${cap}</span>`:''}
   </div>`;
+
+/* Baixa o sw.js */
 }
 
 async function removeShot(id){
@@ -5227,6 +5259,8 @@ async function renderGallery(){
     g.innerHTML='';
     const ref=new Set(); (S.operations||[]).forEach(o=>opShotIds(o).forEach(x=>ref.add(x)));
     if(ref.size) em.innerHTML=`<div style="font-size:28px;margin-bottom:6px;">🖼️</div><b>${ref.size} print(s) referenciado(s) nas suas operações, mas ausentes do armazenamento.</b><br>Reimporte o backup (⬇ Importar JSON) para restaurar as imagens.`;
+
+/* Baixa o sw.js */
     em.style.display='block'; return;
   }
   em.style.display='none';
@@ -5267,6 +5301,8 @@ async function exportShotsZip(){
       const pre=op?`${op.date||'sem-data'}_${op.result}_${safeAsset}`:'sem-operacao';
       const anotado=psHasLayers(r);
       const nm=`${String(i+1).padStart(3,'0')}_${pre}${r.note?'_'+r.note.slice(0,26).replace(/[^\w\s-]/g,'').trim().replace(/\s+/g,'-'):''}${anotado?'_anotado':''}.jpg`;
+
+/* Baixa o sw.js */
       /* v2: a cópia do zip já sai com as anotações achatadas na imagem */
       let blob=null;
       if(anotado){
@@ -5389,6 +5425,8 @@ function updateDash(){
   document.getElementById('stTotal').textContent=tot;
   document.getElementById('stWR').textContent=wr.toFixed(1)+'%';
   document.getElementById('stWL').textContent=`${wins}W / ${loss}L`;
+
+/* Baixa o sw.js */
   const pfEl=document.getElementById('stPF');pfEl.textContent=pf===Infinity?'∞':pf.toFixed(2);pfEl.style.color=pf>=1.5?PAL.up:pf>=1?PAL.warn:PAL.down;
   let streak=0,st='';
   if(chrono.length>0){st=chrono[chrono.length-1].result;for(let i=chrono.length-1;i>=0;i--){if(chrono[i].result===st)streak++;else break;}}
@@ -5408,6 +5446,8 @@ function renderRec(ops,sorted){
     const shots=opShotIds(op),id=jsStr(op.id);
     const rs=op.reason?(op.reason.length>56?op.reason.slice(0,56)+'…':op.reason):'—';
     return `<div class="ri" onclick="openDet(${id})"><span style="font-size:14px;">${op.result==='WIN'?'✅':'❌'}</span><div class="ri-inf"><div class="ri-top">${escHtml(opAsset(op)||'—')} — ${escHtml(op.date||'—')}</div><div class="ri-bot">${escHtml(rs)}</div></div>${shots.length?`<button type="button" class="ri-shot" onclick="event.stopPropagation();openOpShot(${id},0)" title="Abrir print da operação">📸 ${shots.length}</button>`:''}<div class="ri-val" style="color:${cl};">${sg}${fmtBRL(v)}</div></div>`;
+
+/* Baixa o sw.js */
   }).join('');
 }
 
@@ -5606,17 +5646,27 @@ function shotMeta(value,id,ops){
   const brDate=up.match(/\b(\d{1,2})[\/.-](\d{1,2})[\/.-](20\d{2})\b/);
   const isoDate=up.match(/\b(20\d{2})[-/.](\d{1,2})[-/.](\d{1,2})\b/);
   if(brDate) date=`${brDate[3]}-${String(brDate[2]).padStart(2,'0')}-${String(brDate[1]).padStart(2,'0')}`;
+
+/* Baixa o sw.js */
   else if(isoDate) date=`${isoDate[1]}-${String(isoDate[2]).padStart(2,'0')}-${String(isoDate[3]).padStart(2,'0')}`;
+
+/* Baixa o sw.js */
   const timeMatch=up.match(/\b([01]?\d|2[0-3]):([0-5]\d)\b/);
   if(timeMatch) time=`${String(timeMatch[1]).padStart(2,'0')}:${timeMatch[2]}`;
+
+/* Baixa o sw.js */
   /* Alguns exportadores antigos codificavam data/hora/ativo no próprio ID,
      por exemplo shot_20260914_0959_eurgbp_resultado. */
   const compactDate=String(id).match(/(?:^|_)(20\d{6})(?:_|$)/);
   if(!date&&compactDate){
     const d=compactDate[1];date=`${d.slice(0,4)}-${d.slice(4,6)}-${d.slice(6,8)}`;
+
+/* Baixa o sw.js */
   }
   const compactTime=String(id).match(/_(?:20\d{6})_(\d{4})(?:_|$)/);
   if(!time&&compactTime) time=`${compactTime[1].slice(0,2)}:${compactTime[1].slice(2,4)}`;
+
+/* Baixa o sw.js */
   const assets=[...new Set((ops||[]).map(opAsset).filter(Boolean))].sort((a,b)=>b.length-a.length);
   const key=v=>cleanName(v).toLocaleUpperCase('pt-BR').replace(/[\s/]/g,'');
   asset=assets.find(a=>up.replace(/[\s/]/g,'').includes(key(a)))||'';
@@ -5892,6 +5942,8 @@ async function importData(ev){
     const msg=mergeReport
       ? `Somado: +${mergeReport.added} nova(s) (${S.operations.length} no total)${mergeReport.skipped?'; '+mergeReport.skipped+' já existia(m)':''}${nConfl?'; '+nConfl+' conflito(s) mantido(s) como estavam':''}${details.length?'. '+details.join('; '):'.'}`
       : `Importado: ${nOps} operações${details.length?'. '+details.join('; '):'.'}`;
+
+/* Baixa o sw.js */
     toast(msg,(failed||legacyFailed||unlinked||nConfl)?'w':'s');
   }catch(err){
     toast('Erro ao importar: '+(err&&err.message?err.message:'desconhecido'),'e');
@@ -5923,6 +5975,8 @@ function toast(msg,type='s'){
   const c={s:PAL.up,e:PAL.down,w:PAL.warn},ic={s:'✅',e:'❌',w:'⚠️'};
   const t=document.createElement('div');t.id='ecT';
   t.style.cssText=`position:fixed;bottom:calc(22px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);max-width:min(92vw,460px);background:var(--glass-3,rgba(255,255,255,.94));-webkit-border:1px solid ${c[type]}55;border-left:3px solid ${c[type]};color:${PAL.ink};padding:11px 18px;border-radius:13px;font-size:13px;font-weight:600;z-index:9999;display:flex;align-items:center;gap:8px;box-shadow:0 14px 40px rgba(23,29,72,.22);animation:slideUp .28s ease;font-family:'Inter',sans-serif;line-height:1.35;`;
+
+/* Baixa o sw.js */
   t.innerHTML=`<span>${ic[type]}</span>${msg}`;document.body.appendChild(t);
   setTimeout(()=>{if(t.parentNode)t.remove();},3000);
 }
@@ -6017,7 +6071,7 @@ self.addEventListener('install',e=>{
     try{
       const c=await caches.open(CACHE);
       await Promise.all(CORE.map(url=>c.add(new Request(url,{cache:'reload'})).catch(()=>{})));
-    }catch(_){/* sem cache o app continua abrindo pela rede */}
+    }catch(_){/* sem cache o app continua abrindo pela rede */ }
     await self.skipWaiting();
   })());
 });
@@ -6025,7 +6079,7 @@ self.addEventListener('activate',e=>e.waitUntil((async()=>{
   try{
     const keys=await caches.keys();
     await Promise.all(keys.filter(k=>k!==CACHE&&k.indexOf('edgecontrol-')===0).map(k=>caches.delete(k)));
-  }catch(_){/* nada a limpar */}
+  }catch(_){/* nada a limpar */ }
   await self.clients.claim();
 })()));
 self.addEventListener('fetch',e=>{
@@ -6039,8 +6093,15 @@ self.addEventListener('fetch',e=>{
   /* Este caminho pertence exclusivamente ao PWA financeiro. Deixar o evento
      seguir sem respondWith evita cache/fallback cruzado entre os aplicativos. */
   if(url.pathname.startsWith(FINANCE_PATH)) return;
-  /* Dados padrão do EdgeControl não devem inflar o Cache Storage. */
+  /* Dados padr�o do EdgeControl n�o devem inflar o Cache Storage. */
   if(url.pathname.indexOf('/dados/')!==-1){
+    e.respondWith(fetch(req));
+    return;
+  }
+  /* Navegações na raiz (/ e /index.html) devem sempre ir para a rede, para que
+     o index.html redirecione para o Controle Financeiro (app principal).
+     Nunca servem cache do EdgeControl como ponto de entrada. */
+  if(req.mode==='navigate' && (url.pathname==='/' || url.pathname.endsWith('/index.html') || url.pathname==='')){
     e.respondWith(fetch(req));
     return;
   }
@@ -6052,7 +6113,7 @@ self.addEventListener('fetch',e=>{
         try{
           const c=await caches.open(CACHE);
           await c.put(req,net.clone());
-        }catch(_){/* falha de cache não invalida resposta online */}
+        }catch(_){/* falha de cache não invalida resposta online */ }
       }
       return net;
     }catch(_){
@@ -6068,54 +6129,14 @@ self.addEventListener('fetch',e=>{
             : ((await c.match('./edgecontrol-glass-v2.html'))||(await c.match('./index.html'))||(await c.match('./')));
           if(shell) return shell;
         }
-      }catch(_){/* armazenamento pode também falhar offline */}
+      }catch(_){/* armazenamento pode também falhar offline */ }
       return new Response('Offline',{status:503,statusText:'Service Unavailable'});
     }
   })());
-});`;
+});
+`;
 
-/* Baixa o sw.js para o usuário colocar ao lado do HTML */
-function downloadSW(){
-  const b=new Blob([SW_SRC],{type:'text/javascript'});
-  const u=URL.createObjectURL(b),a=document.createElement('a');
-  a.href=u;a.download='sw.js';a.click();
-  setTimeout(()=>URL.revokeObjectURL(u),800);
-  toast('sw.js baixado — coloque na mesma pasta do app.','s');
-}
-
-
-function showInstallHelp(){
-  const isFile=location.protocol==='file:';
-  const html=`
-  <div style="font-size:12.5px;line-height:1.65;color:var(--white);">
-    ${isFile?`<div style="background:color-mix(in srgb,var(--warn) 14%,transparent);border:1px solid color-mix(in srgb,var(--warn) 32%,transparent);border-radius:11px;padding:11px;margin-bottom:12px;">
-      <strong>⚠️ Você abriu o arquivo direto.</strong><br>
-      Navegadores só permitem instalar por <code>http</code> ou <code>https</code>.
-      Escolha uma opção abaixo — leva menos de 1 minuto.</div>`:''}
-
-    <div style="font-weight:700;margin-bottom:5px;">⚡ Opção 1 — o atalho pronto</div>
-    <div style="color:var(--lgray);margin-bottom:14px;">
-      Dê dois cliques em <strong>EdgeControl.bat</strong> (na mesma pasta deste arquivo).
-      Ele sobe o servidor e abre o navegador já pronto para instalar.
-    </div>
-
-    <div style="font-weight:700;margin-bottom:5px;">🖥️ Opção 2 — servidor manual</div>
-    <div style="color:var(--lgray);margin-bottom:5px;">No terminal, dentro da pasta:</div>
-    <div style="background:var(--hair);border:1px solid var(--border);border-radius:9px;padding:9px 11px;font-family:monospace;font-size:11.5px;margin-bottom:4px;">python3 -m http.server 8080</div>
-    <div style="color:var(--lgray);margin-bottom:14px;">Depois acesse <strong>http://localhost:8080</strong>.</div>
-
-    <div style="font-weight:700;margin-bottom:5px;">☁️ Opção 3 — publicar grátis</div>
-    <div style="color:var(--lgray);margin-bottom:14px;">
-      Arraste o arquivo em <strong>app.netlify.com/drop</strong>. Sai um endereço https
-      em segundos e você instala de qualquer lugar, sem depender do .bat.
-    </div>
-
-    <div style="font-weight:700;margin-bottom:5px;">📱 No celular</div>
-    <div style="color:var(--lgray);">
-      <strong>Android / Chrome:</strong> menu ⋮ → “Instalar aplicativo”.<br>
-      <strong>iPhone:</strong> abra no <strong>Safari</strong> → Compartilhar → “Adicionar à Tela de Início”.
-    </div>
-  </div>`;
+/* Baixa o sw.js */
   document.getElementById('detTit').innerHTML='📲 Como instalar';
   document.getElementById('detBod').innerHTML=html;
   document.getElementById('detEditBtn').style.display='none';
@@ -6846,13 +6867,19 @@ function rptResBadge(r){
   const cls=r==='WIN'?'w':r==='LOSS'?'l':'d';
   const ic=r==='WIN'?'✅':r==='LOSS'?'❌':'➖';
   return `<span class="rbdg ${cls}">${ic} ${rpResultLabel(r)}</span>`;
+
+/* Baixa o sw.js */
 }
 function rptKpi(l,v,s,cls,hi){
   return `<div class="rkpi${hi?' hi':''}"><div class="rkpi-l">${l}</div>
     <div class="rkpi-v ${cls||''}">${v}</div>${s?`<div class="rkpi-s">${s}</div>`:''}</div>`;
+
+/* Baixa o sw.js */
 }
 function rptSecHead(n,t,s){
   return `<div class="rsec-h"><div class="rsec-n">${n}</div><div><div class="rsec-t">${t}</div>${s?`<div class="rsec-s">${s}</div>`:''}</div></div>`;
+
+/* Baixa o sw.js */
 }
 function rptAvatarSrc(p){
   const src=(p&&(p.avatarData||p.avatar))||'';
@@ -6883,6 +6910,8 @@ function rptCover(m){
       <div class="rcov-k"><span>Win rate</span><b>${(m.M.wins+m.M.losses)?rpPct(m.M.winRate):'—'}</b></div>
     </div>
   </div>`;
+
+/* Baixa o sw.js */
 }
 function rptSectionKPI(m){
   const M=m.M,pos=M.net>=0,pfTxt=isFinite(M.pf)?rpNum(M.pf):'∞';
@@ -6912,9 +6941,13 @@ function rptSectionKPI(m){
       ${M.draws?`Empates (${M.draws}) não contam como ganho nem perda nesta conta.`:''}
     </div>
   </section>`;
+
+/* Baixa o sw.js */
 }
 function rptSectionCompare(m){
   if(!m.prev.n) return `<section class="rsec">${rptSecHead('2','Comparação com o período anterior',`Período anterior (${escHtml(m.prev.label)}) não teve operações — não há o que comparar.`)}</section>`;
+
+/* Baixa o sw.js */
   const A=m.M,B=m.PM;
   const rows=[
     ['Resultado líquido',rpMoney(A.net),rpMoney(B.net),A.net-B.net],
@@ -6932,6 +6965,8 @@ function rptSectionCompare(m){
     const v=isRate?rpPct(Math.abs(d)):isPf?rpNum(Math.abs(d)):isCount?String(Math.abs(d)):rpMoney(Math.abs(d));
     const good=label==='Maior queda'?d<0:d>0;
     return `<span class="${good?'rpos':'rneg'}">${d>0?'▲':'▼'} ${v}</span>`;
+
+/* Baixa o sw.js */
   };
   return `<section class="rsec">${rptSecHead(2,'Comparação com o período anterior',`Mesma quantidade de dias, imediatamente antes: ${escHtml(m.prev.label)} (${m.prev.n} operação(ões)).`)}
     <div class="rcard rcard-tbl" style="padding:0;overflow:hidden;">
@@ -6941,10 +6976,14 @@ function rptSectionCompare(m){
       </table></div>
     </div>
   </section>`;
+
+/* Baixa o sw.js */
 }
 function rptSectionCharts(m){
   const M=m.M;
   if(!M.n) return `<section class="rsec">${rptSecHead(3,'Gráficos','Sem operações no período selecionado — nada para desenhar.')}</section>`;
+
+/* Baixa o sw.js */
   const tipo=M.byType.length>0,oper=M.byOperational.length>0,wd=M.weekdays.length>1,hour=M.hours.length>1,plan=M.plan.n>0&&M.plan.y>0;
   return `<section class="rsec">${rptSecHead(3,'Gráficos','Cada gráfico responde a uma pergunta: como o capital andou, quanto cada dia rendeu, de que lado você acertou mais e em que momento do dia rendeu melhor.')}
     <div class="rcard"><div class="rcard-h">Evolução do capital no período (${rpMoney(M.capitalStart)} → ${rpMoney(M.capitalEnd)})</div>
@@ -6983,6 +7022,8 @@ function rptSectionCharts(m){
           <i style="background:color-mix(in srgb,var(--green) 40%,transparent)"></i><i style="background:var(--green)"></i><span>melhor</span></div></div>
     </div>
   </section>`;
+
+/* Baixa o sw.js */
 }
 function rptSectionDaily(m){
   const M=m.M;
@@ -6995,6 +7036,8 @@ function rptSectionDaily(m){
       <td class="num">${(d.w+d.l)?rpPct(d.wr):'—'}</td>
       <td class="num ${cls}">${rpMoney(d.net)}</td>
       <td class="num rmut">${rpMoney(d.cum)}</td></tr>`;
+
+/* Baixa o sw.js */
   }).join('');
   return `<section class="rsec">${rptSecHead(4,'Dia a dia','O resultado de cada dia em que você operou e como o capital ficou ao final dele.')}
     <div class="rcard rcard-tbl" style="padding:0;overflow:hidden;">
@@ -7013,6 +7056,8 @@ function rptSectionDaily(m){
       melhor dia <b>${M.bestDay?rpBR(M.bestDay.date)+' ('+rpMoney(M.bestDay.net)+')':'—'}</b> ·
       pior dia <b>${M.worstDay?rpBR(M.worstDay.date)+' ('+rpMoney(M.worstDay.net)+')':'—'}</b>.</div>
   </section>`;
+
+/* Baixa o sw.js */
 }
 function rptSectionInsights(m){
   const ins=rpInsights(m.M,{prev:m.prev.n?m.prev:null});
@@ -7021,6 +7066,8 @@ function rptSectionInsights(m){
     <div class="rins">${ins.map(i=>`<div class="rins-i ${i.c||''}">
       <div class="rins-ic">${i.ic}</div><div><div class="rins-t">${i.t}</div><div class="rins-d">${i.d}</div></div></div>`).join('')}</div>
   </section>`;
+
+/* Baixa o sw.js */
 }
 function rptSectionOps(m){
   const M=m.M;
@@ -7040,6 +7087,8 @@ function rptSectionOps(m){
       <td>${plan}</td>
       <td>${ns?`📸 ${ns}`:(o.yt?'🎬':(o.img?'🖼':'—'))}</td>
       <td class="wrap">${det?escHtml(det):'—'}</td></tr>`;
+
+/* Baixa o sw.js */
   }).join('');
   return `<section class="rsec">${rptSecHead(6,'Todas as operações','A lista completa, na ordem em que aconteceu.')}
     <div class="rcard rcard-tbl" style="padding:0;overflow:hidden;">
@@ -7052,15 +7101,21 @@ function rptSectionOps(m){
       </table></div>
     </div>
   </section>`;
+
+/* Baixa o sw.js */
 }
 function rptOpField(label,value,wide=false){
   if(value===null||value===undefined||String(value).trim()===''||String(value).trim()==='—') return '';
   return `<span class="rop-field${wide?' wide':''}"><b>${label}</b><span>${value}</span></span>`;
+
+/* Baixa o sw.js */
 }
 function rptSectionCards(m,urls){
   if(RPT.cardMode==='none'||!RPT.inc.cards) return '';
   const list=RPT.cardMode==='all'?m.ops:m.ops.filter(o=>opShotIds(o).length);
   if(!list.length) return `<section class="rsec">${rptSecHead(7,'Fichas por operação','Nenhuma operação do período tem print anexado. Para anexar, abra a operação, edite e cole a imagem (Ctrl+V) no campo de prints.')}</section>`;
+
+/* Baixa o sw.js */
   let shown=0;
   const cards=list.map(o=>{
     const ids=opShotIds(o).filter(id=>urls.get(id));
@@ -7069,6 +7124,8 @@ function rptSectionCards(m,urls){
       shown++;
       return `<div class="rshot"><img src="${urls.get(id)}" alt="Print de ${escHtml(rpAsset(o)||'operação')}">
         <div class="rshot-cap">${rpBR(o.date)} ${escHtml(o.time||'—')} · ${escHtml(rpAsset(o)||'—')} · 📸 ${shown}</div></div>`;
+
+/* Baixa o sw.js */
     }).join('');
     const asset=rpAsset(o);
     const opers=rpOperationals(o);
@@ -7098,11 +7155,15 @@ function rptSectionCards(m,urls){
       ${notes?`<div class="rop-notes">${notes}</div>`:''}
       ${imgs?`<div class="rop-prints-label">Prints (${ids.length})</div><div class="rshots ${RPT.shotSize==='full'?'one':''}">${imgs}</div>`:'<div class="rop-empty">Sem print anexado</div>'}
     </div>`;
+
+/* Baixa o sw.js */
   }).join('');
   return `<section class="rsec">${rptSecHead(7,'Fichas por operação',`${list.length} ficha(s)${RPT.cardMode==='withShots'?' — somente as operações com print anexado':''}, com dados compactos e imagens ampliadas.`)}
     <div class="rops">${cards}</div>
     ${shown>=80?`<div class="rnote" style="margin-top:9px;">Mostrando os 80 primeiros prints para o PDF não ficar pesado.</div>`:''}
   </section>`;
+
+/* Baixa o sw.js */
 }
 
 function rptSectionGloss(m){
@@ -7121,6 +7182,8 @@ function rptSectionGloss(m){
       </dl>
     </div>
   </section>`;
+
+/* Baixa o sw.js */
 }
 function rptHTML(m,urls){
   const inc=RPT.inc;
@@ -7143,6 +7206,8 @@ function rptHTML(m,urls){
       <span>${escHtml(S.profile.name||'Trader')} · ${m.M.n} operação(ões) · ${escHtml(m.labelShort)}</span>
     </div>
   </div>`;
+
+/* Baixa o sw.js */
 }
 
 /* ══════════════════════════════════════════════════════════
@@ -7285,6 +7350,8 @@ async function rptRender(){
     await rptWaitImages(doc);
     const sub=document.getElementById('rbarSub');
     if(sub) sub.textContent=`${m.labelShort} · ${m.M.n} operação(ões)${m.shotsCount?` · ${m.shotsCount} print(s)`:''}`;
+
+/* Baixa o sw.js */
     RPTVER++;
   }catch(e){
     doc.innerHTML='<div class="rload">⚠️ Não foi possível montar o relatório: '+escHtml(e&&e.message?e.message:'erro desconhecido')+'</div>';
@@ -7459,6 +7526,8 @@ function advCalendarHTML(container,ops,P,mostrarMes){
     if(v===null) return '';
     const i=Math.max(.14,Math.min(1,Math.abs(v)/maior));
     return v>=0?`background:${hexToRgba(P.pos,i)}`:`background:${hexToRgba(P.neg,i)}`;
+
+/* Baixa o sw.js */
   };
   const rotulo=s=>new Date(s.dias[0].date+'T12:00:00').toLocaleDateString('pt-BR',{month:'short'});
   container.innerHTML=semanas.map((s,i)=>{
@@ -7545,6 +7614,8 @@ function hexToRgba(cor,alfa){
   if(h.length!==6) return c;
   const r=parseInt(h.slice(0,2),16),g=parseInt(h.slice(2,4),16),b=parseInt(h.slice(4,6),16);
   return `rgba(${r},${g},${b},${alfa})`;
+
+/* Baixa o sw.js */
 }
 /* uma nota curta embaixo de cada gráfico, com o número que importa */
 function advNotas(ops,capitalStart){
@@ -7558,12 +7629,20 @@ function advNotas(ops,capitalStart){
   const sc=dias.length>1?advScatter(null,ops,capitalStart,null):null;
   const nota={};
   nota.dd=`Maior queda: ${ddMax.toFixed(1)}% do pico. Faixas largas e longas no fundo = recuperação lenta.`;
+
+/* Baixa o sw.js */
   const rs=rpRMultiples(ops,capitalStart,(S.settings&&S.settings.stopLoss)||0);
   const rMed=rs.length?rs.reduce((a,x)=>a+x.r,0)/rs.length:0;
   nota.hist=`Ganho médio ${rpMoney(h.winMean)} × perda média ${rpMoney(h.lossMean)} — ${h.lossMean>h.winMean?'a perda é maior que o ganho':'o ganho cobre a perda'}. R médio por entrada: ${rMed>=0?'+':''}${rMed.toFixed(2)}R (1R = stop do dia).`;
+
+/* Baixa o sw.js */
   nota.seq=dois.length?`${um.length} dia(s) com 1 entrada: média ${rpMoney(med(um.map(d=>d.net)))}. ${dois.length} dia(s) com 2+: média ${rpMoney(med(dois.map(d=>d.net)))}.`:'';
   nota.scat=`${dias.length} dias operados. Cada ponto é um dia.`;
+
+/* Baixa o sw.js */
   nota.buck=``;
+
+/* Baixa o sw.js */
   return nota;
 }
 /* renderiza o conjunto no painel Analytics */
@@ -7817,6 +7896,8 @@ function slotRender(sid){
     const act=fixed?(cid===fixed):(idx===slotIdx[sid]);
     const gg=gDef(cid);
     return `<button class="slot-dot${act?' on':''}" onclick="slotJump('${sid}',${idx})" title="${gg?gg.name:cid}"></button>`;
+
+/* Baixa o sw.js */
   }).join('');
   let leg=null;
   try{ leg=GCB[showId]?GCB[showId](gFilter(S.operations),body):null; }
@@ -8042,6 +8123,8 @@ async function cloudPush(opts){
     if(json.length>90000000) throw new Error('Backup grande demais para o GitHub. Desligue “Incluir prints” ou limpe a galeria.');
     const content=utf8ToB64(json);
     const api=`https://api.github.com/repos/${encodeURIComponent(c.owner)}/${encodeURIComponent(c.repo)}/contents/${c.path.split('/').map(encodeURIComponent).join('/')}`;
+
+/* Baixa o sw.js */
     let sha=c.sha;
     try{ const cur=await cloudApi('GET',api+'?t='+Date.now()); sha=cur&&cur.sha; }catch(e){ sha=undefined; }
     const put=await cloudApi('PUT',api,{message:'chore(sync): EdgeControl '+pack.exportedAt,content,sha,branch:'main'});
@@ -8082,6 +8165,8 @@ async function cloudPull(opts){
   _cloudBusy=true; cloudPaintStatus('Buscando…');
   try{
     const api=`https://api.github.com/repos/${encodeURIComponent(c.owner)}/${encodeURIComponent(c.repo)}/contents/${c.path.split('/').map(encodeURIComponent).join('/')}`;
+
+/* Baixa o sw.js */
     const cur=await cloudApi('GET',api+'?t='+Date.now());
     const txt=b64ToUtf8(cur.content||'');
     const pack=JSON.parse(txt);
