@@ -371,6 +371,7 @@
     $('#top-add').addEventListener('click', openNewTransaction);
     $('#statement-add').addEventListener('click', openNewTransaction);
     $('#mobile-add').addEventListener('click', openNewTransaction);
+    $('#fab').addEventListener('click', openNewTransaction);
     $('#month-picker').addEventListener('change', refreshMonth);
     $('#month-previous').addEventListener('click', () => changeMonth(-1));
     $('#month-next').addEventListener('click', () => changeMonth(1));
