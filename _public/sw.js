@@ -20,7 +20,7 @@ self.addEventListener('install',e=>{
     try{
       const c=await caches.open(CACHE);
       await Promise.all(CORE.map(url=>c.add(new Request(url,{cache:'reload'})).catch(()=>{})));
-    }catch(_){/* sem cache o app continua abrindo pela rede */}
+    }catch(_){/* sem cache o app continua abrindo pela rede */ }
     await self.skipWaiting();
   })());
 });
@@ -28,7 +28,7 @@ self.addEventListener('activate',e=>e.waitUntil((async()=>{
   try{
     const keys=await caches.keys();
     await Promise.all(keys.filter(k=>k!==CACHE&&k.indexOf('edgecontrol-')===0).map(k=>caches.delete(k)));
-  }catch(_){/* nada a limpar */}
+  }catch(_){/* nada a limpar */ }
   await self.clients.claim();
 })()));
 self.addEventListener('fetch',e=>{
@@ -42,8 +42,15 @@ self.addEventListener('fetch',e=>{
   /* Este caminho pertence exclusivamente ao PWA financeiro. Deixar o evento
      seguir sem respondWith evita cache/fallback cruzado entre os aplicativos. */
   if(url.pathname.startsWith(FINANCE_PATH)) return;
-  /* Dados padrão do EdgeControl não devem inflar o Cache Storage. */
+  /* Dados padr�o do EdgeControl n�o devem inflar o Cache Storage. */
   if(url.pathname.indexOf('/dados/')!==-1){
+    e.respondWith(fetch(req));
+    return;
+  }
+  /* Navegações na raiz (/ e /index.html) devem sempre ir para a rede, para que
+     o index.html redirecione para o Controle Financeiro (app principal).
+     Nunca servem cache do EdgeControl como ponto de entrada. */
+  if(req.mode==='navigate' && (url.pathname==='/' || url.pathname.endsWith('/index.html') || url.pathname==='')){
     e.respondWith(fetch(req));
     return;
   }
@@ -55,7 +62,7 @@ self.addEventListener('fetch',e=>{
         try{
           const c=await caches.open(CACHE);
           await c.put(req,net.clone());
-        }catch(_){/* falha de cache não invalida resposta online */}
+        }catch(_){/* falha de cache não invalida resposta online */ }
       }
       return net;
     }catch(_){
@@ -71,7 +78,7 @@ self.addEventListener('fetch',e=>{
             : ((await c.match('./edgecontrol-glass-v2.html'))||(await c.match('./index.html'))||(await c.match('./')));
           if(shell) return shell;
         }
-      }catch(_){/* armazenamento pode também falhar offline */}
+      }catch(_){/* armazenamento pode também falhar offline */ }
       return new Response('Offline',{status:503,statusText:'Service Unavailable'});
     }
   })());
