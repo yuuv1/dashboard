@@ -6,7 +6,11 @@
   <meta name="theme-color" content="#0b0d12">
   <meta name="application-name" content="Controle Financeiro">
   <title>Controle Financeiro</title>
-  <script>location.replace('./financeiro/' + location.search + location.hash);</script>
+  <script>
+    // Redireciona para o app principal (Controle Financeiro).
+    // Usa location.assign para funcionar também dentro de iframes/proxy de preview.
+    (function(){ var p = location.search + location.hash; location.assign('./financeiro/' + p); })();
+  </script>
   <meta http-equiv="refresh" content="0; url=./financeiro/">
   <style>
     html,body{height:100%;margin:0;background:#0b0d12;color:#f1f4f7;font:15px system-ui,-apple-system,"Segoe UI",sans-serif}
