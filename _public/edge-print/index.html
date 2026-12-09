@@ -46,6 +46,17 @@
   </style>
 </head>
 <body>
+  <script>
+    // O Edge Print é um aplicativo secundário do Controle Financeiro.
+    // Quando acessado diretamente, redireciona para o app principal (Financeiro).
+    (function () {
+      var ref = document.referrer || '';
+      var isFromFinanceiro = ref.indexOf('/financeiro/') !== -1;
+      if (!isFromFinanceiro) {
+        location.assign('../financeiro/');
+      }
+    })();
+  </script>
   <header class="shell-header">
     <a class="shell-brand" href="#" aria-label="Edge Print">
       <span class="shell-mark" aria-hidden="true">EP</span>
