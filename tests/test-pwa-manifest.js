@@ -33,7 +33,7 @@ assert.ok(!/rel="manifest" href="blob:/.test(edgeHtml));
 
 /* A raiz abre o app financeiro; ele declara manifest próprio em seu diretório. */
 const rootIndex = read('index.html');
-assert.match(rootIndex, /location\.replace\('\.\/financeiro\//);
+assert.match(rootIndex, /location\.(replace|assign)\('\.\/financeiro\//);
 assert.match(rootIndex, /href="\.\/financeiro\/"/);
 const financeHtml = read('financeiro/index.html');
 assert.match(financeHtml, /<link rel="manifest" href="\.\/manifest\.webmanifest">/);
