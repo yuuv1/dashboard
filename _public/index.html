@@ -9,9 +9,23 @@
   <script>
     // Redireciona para o app principal (Controle Financeiro).
     // Usa location.assign para funcionar também dentro de iframes/proxy de preview.
-    (function(){ var p = location.search + location.hash; location.assign('./financeiro/' + p); })();
+    (function(){
+      var p = location.search + location.hash;
+      // Tentar desregistrar service workers antigos para limpar cache do EdgeControl
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.getRegistrations().then(function(regs){
+          for (var i = 0; i < regs.length; i++) {
+            regs[i].unregister();
+          }
+        });
+      }
+      location.assign('./financeiro/' + p);
+    })();
   </script>
   <meta http-equiv="refresh" content="0; url=./financeiro/">
+  <meta http-equiv="cache-control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="pragma" content="no-cache">
+  <meta http-equiv="expires" content="0">
   <style>
     html,body{height:100%;margin:0;background:#0b0d12;color:#f1f4f7;font:15px system-ui,-apple-system,"Segoe UI",sans-serif}
     body{display:grid;place-items:center;text-align:center}
