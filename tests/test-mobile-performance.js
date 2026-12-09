@@ -6,12 +6,13 @@ const { JSDOM } = require('jsdom');
 const { IDBFactory } = require('fake-indexeddb');
 
 const root = path.join(__dirname, '..');
+const rootIndex = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 const html = fs.readFileSync(path.join(root, 'edgecontrol-glass-v2.html'), 'utf8');
 const publicHtml = fs.readFileSync(path.join(root, '_public', 'index.html'), 'utf8');
 const sync = fs.readFileSync(path.join(root, 'supabase', 'app-sync.js'), 'utf8');
 const pages = fs.readFileSync(path.join(root, '.github', 'workflows', 'pages.yml'), 'utf8');
 
-assert.equal(publicHtml, html, '_public/index.html stays synced with edgecontrol-glass-v2.html');
+assert.equal(publicHtml, rootIndex, '_public/index.html espelha a entrada raiz (redireção ao Financeiro)');
 
 assert.match(html, /@media \(max-width:820px\)[\s\S]*?#sidebar\{position:absolute;[\s\S]*?bottom:/, 'mobile navigation is fixed to the bottom safe area');
 assert.match(html, /nav-label-short[^}]*display:none/, 'short mobile navigation labels are hidden on desktop by default');

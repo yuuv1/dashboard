@@ -259,62 +259,6 @@ tbody tr:last-child td{border-bottom:none;}
 .an-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:12px 15px;display:flex;flex-direction:column;min-height:0;box-shadow:var(--sh);}
 .an-card .ch{flex:1;min-height:0;position:relative;}
 
-/* ══ DINHEIRO — carteira pessoal (receitas × despesas) ══ */
-#page-money{display:flex;flex-direction:column;gap:10px;}
-.money-top{display:grid;grid-template-columns:1.15fr 1fr;gap:10px;flex-shrink:0;}
-.money-bal{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:4px;box-shadow:var(--sh);}
-.money-bal-lbl{font-size:9.5px;font-weight:700;color:var(--lgray);text-transform:uppercase;letter-spacing:.8px;}
-.money-bal-val{font-variant-numeric:tabular-nums;font-size:clamp(26px,3.6vw,42px);font-weight:800;color:var(--white);line-height:1.05;letter-spacing:-1.4px;}
-.money-bal-val.pos{color:var(--green);}
-.money-bal-val.neg{color:var(--red);}
-.money-bal-sub{font-size:11px;color:var(--dim);}
-.money-spark{display:flex;gap:10px;}
-.money-mini{flex:1;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:13px 15px;display:flex;flex-direction:column;gap:5px;box-shadow:var(--sh);}
-.money-mini-lbl{font-size:9px;font-weight:700;color:var(--lgray);text-transform:uppercase;letter-spacing:.7px;}
-.money-mini-val{font-variant-numeric:tabular-nums;font-size:clamp(15px,1.7vw,20px);font-weight:800;line-height:1.05;letter-spacing:-.5px;}
-.money-mini-val.pos{color:var(--green);}
-.money-mini-val.neg{color:var(--red);}
-.money-bar{height:6px;border-radius:99px;background:var(--hair);overflow:hidden;display:flex;margin-top:3px;}
-.money-bar i{display:block;height:100%;}
-.money-bar .bi{background:var(--green);}
-.money-bar .bo{background:var(--red);}
-.money-body{flex:1;min-height:0;display:grid;grid-template-columns:1.55fr 1fr;gap:10px;}
-.money-list{background:var(--card);border:1px solid var(--border);border-radius:14px;display:flex;flex-direction:column;min-height:0;box-shadow:var(--sh);}
-.money-list-hd{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 14px 9px;flex-shrink:0;}
-.money-list-hd .ctit{margin:0;}
-.money-filter{display:flex;gap:5px;}
-.money-filter button{background:var(--surf);border:1px solid var(--border);color:var(--lgray);font-size:10.5px;font-weight:700;padding:4px 9px;border-radius:8px;cursor:pointer;}
-.money-filter button.on{background:var(--pos-bg);border-color:transparent;color:var(--accent);}
-.money-sc{flex:1;overflow-y:auto;min-height:0;}
-.money-row{display:flex;align-items:center;gap:10px;padding:9px 14px;border-top:1px solid var(--line);}
-.money-row:first-child{border-top:0;}
-.money-ico{width:29px;height:29px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0;background:var(--hair);}
-.money-row.in .money-ico{background:var(--pos-bg);}
-.money-row.out .money-ico{background:var(--neg-bg);}
-.money-row-main{flex:1;min-width:0;}
-.money-row-tit{font-size:12.5px;font-weight:700;color:var(--white);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
-.money-row-sub{font-size:10.5px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
-.money-row-val{font-variant-numeric:tabular-nums;font-size:13px;font-weight:800;white-space:nowrap;}
-.money-row-val.in{color:var(--green);}
-.money-row-val.out{color:var(--red);}
-.money-row-del{background:none;border:0;color:var(--dim);font-size:15px;cursor:pointer;padding:2px 4px;border-radius:6px;flex-shrink:0;}
-.money-row-del:hover{color:var(--red);background:var(--neg-bg);}
-.money-empty{padding:30px 16px;text-align:center;color:var(--lgray);font-size:12px;line-height:1.6;}
-.money-side{display:flex;flex-direction:column;gap:10px;min-height:0;}
-.money-form{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:14px;box-shadow:var(--sh);}
-.money-form .fg{margin-bottom:9px;}
-.money-seg{display:flex;gap:6px;margin-bottom:10px;}
-.money-seg label{flex:1;display:flex;align-items:center;justify-content:center;gap:5px;padding:8px 6px;border-radius:9px;border:1px solid var(--border);background:var(--surf);font-size:11.5px;font-weight:700;color:var(--lgray);cursor:pointer;}
-.money-seg input{position:absolute;opacity:0;pointer-events:none;}
-.money-seg label.on{background:var(--pos-bg);border-color:var(--accent);color:var(--accent);}
-.money-cats{display:flex;flex-wrap:wrap;gap:5px;}
-.money-cats button{background:var(--surf);border:1px solid var(--border);color:var(--lgray);font-size:10.5px;font-weight:600;padding:4px 8px;border-radius:99px;cursor:pointer;white-space:nowrap;}
-.money-cats button.on{background:var(--hair);border-color:var(--accent);color:var(--white);}
-.money-sum{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:13px 14px;box-shadow:var(--sh);flex-shrink:0;}
-.money-sum-row{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;padding:5px 0;border-bottom:1px solid var(--line);}
-.money-sum-row:last-child{border-bottom:0;font-weight:800;padding-top:8px;}
-.money-sum-row span:first-child{color:var(--lgray);}
-.money-sum-row b{font-variant-numeric:tabular-nums;color:var(--white);}
 /* leitura didática (Analytics) */
 .ains{display:flex;flex-direction:column;gap:8px;overflow-y:auto;padding-right:2px;min-height:0;flex:1;}
 .ains-i{display:flex;gap:9px;background:var(--bg);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:9px 11px;}
@@ -576,7 +520,7 @@ input[type="file"].h{display:none!important;}
   #content::-webkit-scrollbar{display:none;}
   .page.active{overflow-y:auto;}
   #page-dashboard.page.active,#page-operations.page.active{padding:0 0 calc(98px + env(safe-area-inset-bottom));}
-  #page-settings.page.active,#page-analytics.page.active,#page-money.page.active{padding:0 0 calc(98px + env(safe-area-inset-bottom));}
+  #page-settings.page.active,#page-analytics.page.active{padding:0 0 calc(98px + env(safe-area-inset-bottom));}
   #page-report .page.active{padding-bottom:0;}
   .pg-title{font-size:21px;letter-spacing:-.45px;}
   .pg-sub{font-size:13px;line-height:1.45;color:var(--lgray);}
@@ -589,12 +533,9 @@ input[type="file"].h{display:none!important;}
   .tk-item{height:28px;padding:0 11px;border-radius:8px;font-size:12.5px;font-weight:650;}
   .tk-item.tk-empty{font-size:12.5px;}
   /* layout em coluna: cada painel ocupa a largura toda */
-  .r1,.r2,.r3,.an-top,.an-bot,.an-sr,.money-top,.money-body,.money-spark{display:block;}
-  .r1>*,.r2>*,.r3>*,.an-top>*,.an-bot>*,.an-sr>*,.money-top>*,.money-body>*,.money-spark>*{margin-bottom:10px;}
-  .card,.ov,.donut-card,.rec-card,.an-card,.an-st,.money-bal,.money-mini,.money-list,.money-form,.money-sum,.set-card,.ops-tbl .card{margin-bottom:10px;}
-  .money-sc{max-height:none;overflow:visible;}
-  .money-row{padding:10px 12px;}
-  .money-row-val{font-size:12.5px;}
+  .r1,.r2,.r3,.an-top,.an-bot,.an-sr{display:block;}
+  .r1>*,.r2>*,.r3>*,.an-top>*,.an-bot>*,.an-sr>*{margin-bottom:10px;}
+  .card,.ov,.donut-card,.rec-card,.an-card,.an-st,.set-card,.ops-tbl .card{margin-bottom:10px;}
   .chbox{height:200px!important;flex:none!important;}
   .chart-big{font-size:22px;}
   .donut-canvas-box{height:134px;width:134px;margin:0 auto;}
@@ -881,6 +822,7 @@ input[type="file"].h{display:none!important;}
   .ps-sub{font-size:11.5px;}
   .ps-saved{display:none;}
 }
+a.nav-item-link{text-decoration:none;color:inherit;}
 </style>
 </head>
 <body>
@@ -909,9 +851,9 @@ input[type="file"].h{display:none!important;}
     <div class="nav-sec">Menu</div>
     <div class="nav-item active" onclick="nav('dashboard',this)" aria-label="Dashboard"><span class="nav-icon">⊞</span><span class="nav-label nav-label-full">Dashboard</span><span class="nav-label nav-label-short">Início</span></div>
     <div class="nav-item" id="navOps" onclick="nav('operations',this)" aria-label="Operações"><span class="nav-icon">📋</span><span class="nav-label nav-label-full">Operações</span><span class="nav-label nav-label-short">Ops</span><span class="nav-badge" id="opsBadge">0</span></div>
-    <div class="nav-item" id="navMoney" onclick="nav('money',this)" aria-label="Dinheiro"><span class="nav-icon">💵</span><span class="nav-label nav-label-full">Dinheiro</span><span class="nav-label nav-label-short">Caixa</span></div>
     <div class="nav-item" onclick="nav('analytics',this)" aria-label="Analytics"><span class="nav-icon">📊</span><span class="nav-label nav-label-full">Analytics</span><span class="nav-label nav-label-short">Análise</span></div>
     <div class="nav-item" id="navReport" onclick="nav('report',this)" aria-label="Relatório"><span class="nav-icon">📄</span><span class="nav-label nav-label-full">Relatório</span><span class="nav-label nav-label-short">Relatório</span></div>
+    <a class="nav-item nav-item-link" href="./financeiro/" aria-label="Voltar ao Controle Financeiro"><span class="nav-icon">◫</span><span class="nav-label nav-label-full">Financeiro</span><span class="nav-label nav-label-short">Finanças</span></a>
     <div class="nav-sec" style="margin-top:6px;">Sistema</div>
     <div class="nav-item" id="navSettings" onclick="nav('settings',this)" aria-label="Configurações"><span class="nav-icon">⚙️</span><span class="nav-label nav-label-full">Configurações</span><span class="nav-label nav-label-short">Ajustes</span></div>
   </nav>
@@ -1152,79 +1094,6 @@ input[type="file"].h{display:none!important;}
             <div class="ch"><canvas id="anBUCK"></canvas></div>
             <div class="adv-note" id="anBUCKnote">—</div></div>
         </div>
-      </div>
-    </div>
-
-    <!-- DINHEIRO -->
-    <div id="page-money" class="page">
-      <div style="display:flex;align-items:flex-start;justify-content:space-between;flex-shrink:0;gap:10px;padding-bottom:2px;">
-        <div><div class="pg-title">Dinheiro</div><div class="pg-sub">Sua carteira pessoal — o que entra, o que sai e quanto sobra</div></div>
-        <div class="money-filter" role="group" aria-label="Filtrar lançamentos">
-          <button type="button" data-mfilter="all" class="on" onclick="moneyFilter('all')">Tudo</button>
-          <button type="button" data-mfilter="in" onclick="moneyFilter('in')">Receitas</button>
-          <button type="button" data-mfilter="out" onclick="moneyFilter('out')">Despesas</button>
-        </div>
-      </div>
-
-      <div class="money-top">
-        <div class="money-bal">
-          <div class="money-bal-lbl">Saldo da carteira</div>
-          <div class="money-bal-val" id="moneyBal">R$ 0,00</div>
-          <div class="money-bal-sub" id="moneyBalSub">Nenhum lançamento ainda</div>
-        </div>
-        <div class="money-spark">
-          <div class="money-mini">
-            <div class="money-mini-lbl">Receitas</div>
-            <div class="money-mini-val pos" id="moneyIn">R$ 0,00</div>
-          </div>
-          <div class="money-mini">
-            <div class="money-mini-lbl">Despesas</div>
-            <div class="money-mini-val neg" id="moneyOut">R$ 0,00</div>
-          </div>
-          <div class="money-mini">
-            <div class="money-mini-lbl">Resultado do mês</div>
-            <div class="money-mini-val" id="moneyMonth">R$ 0,00</div>
-            <div class="money-bar" aria-hidden="true"><i class="bi" id="moneyBarIn" style="width:50%"></i><i class="bo" id="moneyBarOut" style="width:50%"></i></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="money-body">
-        <section class="money-list" aria-label="Lançamentos da carteira">
-          <div class="money-list-hd">
-            <div class="ctit">Lançamentos</div>
-            <div style="font-size:10.5px;color:var(--dim);" id="moneyCount">0</div>
-          </div>
-          <div class="money-sc" id="moneyRows"></div>
-        </section>
-
-        <aside class="money-side">
-          <form class="money-form" id="moneyForm" onsubmit="moneyAdd(event)" aria-label="Novo lançamento">
-            <div class="ctit" style="margin-bottom:9px;">Novo lançamento</div>
-            <div class="money-seg" role="radiogroup" aria-label="Tipo de lançamento">
-              <label><input type="radio" name="mTipo" value="in" checked onchange="moneyTypeChange()">💰 Receita</label>
-              <label><input type="radio" name="mTipo" value="out" onchange="moneyTypeChange()">🧾 Despesa</label>
-            </div>
-            <div class="fg"><label class="fl" for="mDesc">Descrição</label>
-              <input class="fi" id="mDesc" maxlength="70" placeholder="Ex: Salário, mercado, aluguel" required></div>
-            <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-              <div class="fg"><label class="fl" for="mVal">Valor (R$)</label>
-                <input class="fi" id="mVal" type="number" min="0.01" step="0.01" placeholder="0,00" required></div>
-              <div class="fg"><label class="fl" for="mDate">Data</label>
-                <input class="fi" id="mDate" type="date" required></div>
-            </div>
-            <div class="fg"><label class="fl">Categoria</label>
-              <div class="money-cats" id="moneyCats"></div>
-            </div>
-            <button class="btn-o" type="submit" style="width:100%;">＋ Adicionar</button>
-          </form>
-
-          <div class="money-sum" aria-label="Resumo">
-            <div class="money-sum-row"><span>Receitas</span><b id="moneySumIn" style="color:var(--green)">R$ 0,00</b></div>
-            <div class="money-sum-row"><span>Despesas</span><b id="moneySumOut" style="color:var(--red)">R$ 0,00</b></div>
-            <div class="money-sum-row"><span>Saldo</span><b id="moneySumBal">R$ 0,00</b></div>
-          </div>
-        </aside>
       </div>
     </div>
 
@@ -2174,13 +2043,30 @@ function makeInitialState(){
     settings:{initialCapital:1000,currentCapital:1000,usdRate:5,stopLoss:5,target:2.5,
       maxLosses:3,maxHand:10,tickerOn:true,tickerSpeed:40},
     theme:'claro',assets:[...DEFAULT_ASSETS],operationals:[],
-    emotions:[...DEFAULT_EMOTIONS],operations:[],cp:'all',
-    money:{startBalance:0,entries:[]}
+    emotions:[...DEFAULT_EMOTIONS],operations:[],cp:'all'
   };
+}
+/* Migração única do legado: guarda lançamentos existentes até o app financeiro importá-los.
+   Depois da migração, EdgeControl não mantém nem sincroniza dados financeiros. */
+const LEGACY_MONEY_KEY='edgeprint-money-migration-v1';
+function stashLegacyMoney(raw){
+  const entries=raw&&raw.money&&Array.isArray(raw.money.entries)?raw.money.entries:[];
+  if(!entries.length||typeof localStorage==='undefined') return;
+  try{
+    const saved=JSON.parse(localStorage.getItem(LEGACY_MONEY_KEY)||'{"version":1,"entries":[]}');
+    const byId=new Map((Array.isArray(saved.entries)?saved.entries:[]).map((entry,i)=>[String(entry.id??('legacy_'+i)),entry]));
+    entries.forEach((entry,i)=>{
+      if(!entry||typeof entry!=='object') return;
+      const id=String(entry.id??('legacy_'+i));
+      byId.set(id,{...entry,id});
+    });
+    localStorage.setItem(LEGACY_MONEY_KEY,JSON.stringify({version:1,entries:[...byId.values()]}));
+  }catch(e){ console.warn('não foi possível preservar os lançamentos antigos para migração:',e); }
 }
 /* Migração única usada tanto pelo localStorage (ec7) quanto pela importação de backup. */
 function migrateState(raw){
   raw=raw&&typeof raw==='object'?raw:{};
+  stashLegacyMoney(raw);
   const base=makeInitialState();
   const out={...base,...raw};
   out.profile={...base.profile,...(raw.profile&&typeof raw.profile==='object'?raw.profile:{})};
@@ -2191,18 +2077,7 @@ function migrateState(raw){
   if(typeof out.settings.tickerOn!=='boolean') out.settings.tickerOn=true;
   if(!(out.settings.tickerSpeed>0)) out.settings.tickerSpeed=40;
   out.theme=normTheme(out.theme);
-  const m=(raw.money&&typeof raw.money==='object')?raw.money:{};
-  out.money={
-    startBalance:Number.isFinite(Number(m.startBalance))?Number(m.startBalance):0,
-    entries:(Array.isArray(m.entries)?m.entries:[]).map((e,i)=>{
-      const o=e&&typeof e==='object'?e:{};
-      const val=Number(o.value);
-      return {id:String(o.id??('m_'+i)),kind:o.kind==='in'?'in':'out',
-        desc:cleanName(o.desc),category:cleanName(o.category)||'Outros',
-        value:Number.isFinite(val)?val:0,date:cleanName(o.date),
-        createdAt:typeof o.createdAt==='string'?o.createdAt:''};
-    }).filter(e=>e.value>0)
-  };
+  delete out.money;
   const rate=Number(out.settings.usdRate)||1;
   const sourceOps=Array.isArray(raw.operations)?raw.operations:[];
   out.operations=sourceOps.map((old,i)=>{
@@ -2432,14 +2307,13 @@ function nav(page,el){
   document.getElementById('page-'+page).classList.add('active');
   document.querySelectorAll('.nav-item').forEach(n=>n.classList.remove('active'));
   if(el) el.classList.add('active');
-  const t={dashboard:'Dashboard',operations:'Operações',analytics:'Analytics',money:'Dinheiro',report:'Relatório',settings:'Configurações'};
+  const t={dashboard:'Dashboard',operations:'Operações',analytics:'Analytics',report:'Relatório',settings:'Configurações'};
   document.getElementById('hdrTit').textContent=t[page]||page;
   document.getElementById('fab').style.display=page==='operations'?'flex':'none';
   if(page==='dashboard') updateDash();
   if(page==='settings'){ loadSetForm(); syncThemeUI(); syncCycleUI(); updGalStats(); paintPWA(); }
   if(page==='operations'){ opsRenderLimit=80;refreshAssetUI();renderOps();syncOpsUsd(); }
   if(page==='analytics') updateAn();
-  if(page==='money') moneyRender();
   if(page==='report') rptLoadPage();
 }
 
@@ -5454,125 +5328,6 @@ function makeZip(files){
 }
 
 /* ══════════════════════════════════════
-   DINHEIRO — carteira pessoal (local, sem banco)
-══════════════════════════════════════ */
-let moneyKind='in', moneyCat='Outros', moneyFilterOn='all';
-const MONEY_CATS={
-  in:['Salário','Freelance','Investimentos','Vendas','Reembolso','Outros'],
-  out:['Mercado','Moradia','Transporte','Saúde','Educação','Lazer','Contas','Outros']
-};
-function moneyEntries(){ return Array.isArray(S.money&&S.money.entries)?S.money.entries:[]; }
-function moneyTotals(){
-  let inc=0,exp=0;
-  moneyEntries().forEach(e=>{ if(e.kind==='in') inc+=e.value; else exp+=e.value; });
-  const start=Number(S.money&&S.money.startBalance)||0;
-  return {inc,exp,start,bal:start+inc-exp};
-}
-function moneyMonthTotals(){
-  const ym=localInputDate(new Date()).slice(0,7);
-  let inc=0,exp=0;
-  moneyEntries().forEach(e=>{ if(String(e.date).slice(0,7)===ym){ if(e.kind==='in') inc+=e.value; else exp+=e.value; } });
-  return {inc,exp};
-}
-function moneyFilter(kind){
-  moneyFilterOn=kind;
-  document.querySelectorAll('[data-mfilter]').forEach(b=>b.classList.toggle('on',b.dataset.mfilter===kind));
-  moneyRender();
-}
-function moneyTypeChange(){
-  const r=document.querySelector('input[name="mTipo"]:checked');
-  moneyKind=r&&r.value==='out'?'out':'in';
-  if(!MONEY_CATS[moneyKind].includes(moneyCat)) moneyCat='Outros';
-  document.querySelectorAll('.money-seg label').forEach(l=>{
-    const i=l.querySelector('input');
-    l.classList.toggle('on', !!i && i.checked);
-  });
-  moneyPaintCats();
-}
-function moneyPaintCats(){
-  const box=document.getElementById('moneyCats');
-  if(!box) return;
-  box.innerHTML=MONEY_CATS[moneyKind].map(c=>`<button type="button" class="${c===moneyCat?'on':''}" onclick="moneyPickCat(this,'${escHtml(c)}')">${escHtml(c)}</button>`).join('');
-}
-function moneyPickCat(el,cat){ moneyCat=cat; moneyPaintCats(); }
-function moneyAdd(ev){
-  ev.preventDefault();
-  const desc=document.getElementById('mDesc').value.trim();
-  const raw=document.getElementById('mVal').value;
-  const value=Math.round((parseFloat(raw)||0)*100)/100;
-  const date=document.getElementById('mDate').value||localInputDate(new Date());
-  if(!desc){ toast('Escreva uma descrição para o lançamento.','e'); return; }
-  if(!(value>0)){ toast('O valor precisa ser maior que zero.','e'); return; }
-  if(!S.money||typeof S.money!=='object') S.money={startBalance:0,entries:[]};
-  if(!Array.isArray(S.money.entries)) S.money.entries=[];
-  S.money.entries.push({id:'m_'+Date.now()+'_'+Math.random().toString(36).slice(2,6),kind:moneyKind,
-    desc,category:moneyCat,value,date,createdAt:new Date().toISOString()});
-  save(); moneyRender();
-  document.getElementById('mDesc').value='';
-  document.getElementById('mVal').value='';
-  toast(moneyKind==='in'?'Receita adicionada.':'Despesa adicionada.','s');
-  document.getElementById('mDesc').focus();
-}
-function moneyDel(id){
-  if(!confirm('Apagar este lançamento da carteira?')) return;
-  S.money.entries=moneyEntries().filter(e=>e.id!==id);
-  save(); moneyRender(); toast('Lançamento apagado.','s');
-}
-function moneyFmtDate(iso){
-  const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(iso||''));
-  if(!m) return iso||'—';
-  return `${m[3]}/${m[2]}/${m[1]}`;
-}
-function moneyRender(){
-  const t=moneyTotals(), mo=moneyMonthTotals();
-  const balEl=document.getElementById('moneyBal');
-  if(!balEl) return;
-  balEl.textContent=fmtBRL(t.bal);
-  balEl.classList.toggle('pos',t.bal>0);
-  balEl.classList.toggle('neg',t.bal<0);
-  const n=moneyEntries().length;
-  document.getElementById('moneyBalSub').textContent = n
-    ? `${n} lançamento${n===1?'':'s'} · saldo inicial ${fmtBRL(t.start)}`
-    : 'Nenhum lançamento ainda — comece pelas receitas.';
-  document.getElementById('moneyIn').textContent=fmtBRL(t.inc);
-  document.getElementById('moneyOut').textContent=fmtBRL(t.exp);
-  const moEl=document.getElementById('moneyMonth');
-  const moVal=mo.inc-mo.exp;
-  moEl.textContent=(moVal>0?'+ ':'')+fmtBRL(moVal);
-  moEl.classList.toggle('pos',moVal>0);
-  moEl.classList.toggle('neg',moVal<0);
-  const sumIn=mo.inc+mo.exp;
-  const inPct=sumIn>0?Math.round(mo.inc/sumIn*100):50;
-  document.getElementById('moneyBarIn').style.width=inPct+'%';
-  document.getElementById('moneyBarOut').style.width=(100-inPct)+'%';
-  document.getElementById('moneySumIn').textContent=fmtBRL(t.inc);
-  document.getElementById('moneySumOut').textContent=fmtBRL(t.exp);
-  const sb=document.getElementById('moneySumBal');
-  sb.textContent=fmtBRL(t.bal);
-  sb.style.color=t.bal<0?'var(--red)':'var(--white)';
-
-  const list=moneyEntries().filter(e=>moneyFilterOn==='all'||e.kind===moneyFilterOn)
-    .slice().sort((a,b)=>String(b.date).localeCompare(String(a.date))||String(b.createdAt).localeCompare(String(a.createdAt)));
-  document.getElementById('moneyCount').textContent=list.length+(list.length===1?' lançamento':' lançamentos');
-  const box=document.getElementById('moneyRows');
-  if(!list.length){
-    box.innerHTML=`<div class="money-empty">${moneyEntries().length?'Nenhum lançamento neste filtro.':'Ainda não há nada aqui.<br>Anote a primeira receita ou despesa ao lado.'}</div>`;
-    return;
-  }
-  box.innerHTML=list.map(e=>`
-    <div class="money-row ${e.kind}">
-      <div class="money-ico" aria-hidden="true">${e.kind==='in'?'💰':'🧾'}</div>
-      <div class="money-row-main">
-        <div class="money-row-tit">${escHtml(e.desc)}</div>
-        <div class="money-row-sub">${escHtml(e.category)} · ${moneyFmtDate(e.date)}</div>
-      </div>
-      <div class="money-row-val ${e.kind}">${e.kind==='in'?'+':'−'} ${fmtBRL(e.value)}</div>
-      <button type="button" class="money-row-del" aria-label="Apagar ${escHtml(e.desc)}" onclick="moneyDel('${escHtml(e.id)}')">✕</button>
-    </div>`).join('');
-  moneyPaintCats();
-}
-
-/* ══════════════════════════════════════
    DASHBOARD
 ══════════════════════════════════════ */
 function updateDash(){
@@ -6120,7 +5875,7 @@ async function importData(ev){
     save();
     applyTheme(S.theme,{silent:true});
     await applyProfUI();
-    refreshAssetUI();updateDash(); renderOps(); badge(); moneyRender();
+    refreshAssetUI();updateDash(); renderOps(); badge(); 
     const sp=document.getElementById('page-settings');
     if(sp&&sp.classList.contains('active')){ loadSetForm(); syncThemeUI(); updGalStats(); }
     const rp=document.getElementById('page-report');
@@ -6240,14 +5995,15 @@ function buildManifest(){
    sw.js opcional ao lado. Sem ele, o app ainda instala e funciona: o próprio
    navegador guarda a página em cache. */
 const SW_FILENAME='sw.js';
-const SW_SRC=`/* EdgeControl SW */
-const CACHE='edgecontrol-v5';
-/* Casca do app: garante que a primeira abertura offline já tenha o painel e
-   os módulos locais (Supabase e gráficos), sem depender de CDN. */
+const SW_SRC=`/* EdgeControl / Edge Print SW — não intercepta o PWA financeiro. */
+const CACHE='edgecontrol-v6';
+const FINANCE_PATH=new URL('./financeiro/',self.location.href).pathname;
+/* Casca do EdgeControl. O financeiro tem service worker e cache próprios. */
 const CORE=[
   './',
   './index.html',
   './edgecontrol-glass-v2.html',
+  './edge-print/index.html',
   './manifest.webmanifest',
   './vendor/supabase.min.js',
   './vendor/chart.umd.min.js',
@@ -6275,16 +6031,15 @@ self.addEventListener('activate',e=>e.waitUntil((async()=>{
 self.addEventListener('fetch',e=>{
   const req=e.request;
   if(req.method!=='GET') return;
-
   const url=new URL(req.url);
-  /* A failed third-party request must remain a network failure: returning the
-     app shell for a font/API/script makes callers treat HTML as valid data. */
   if(url.origin!==self.location.origin){
     e.respondWith(fetch(req));
     return;
   }
-  /* Dados padrão do site (backup de MB): o app já guarda tudo no IndexedDB,
-     então não faz sentido inflar o Cache Storage com eles. */
+  /* Este caminho pertence exclusivamente ao PWA financeiro. Deixar o evento
+     seguir sem respondWith evita cache/fallback cruzado entre os aplicativos. */
+  if(url.pathname.startsWith(FINANCE_PATH)) return;
+  /* Dados padrão do EdgeControl não devem inflar o Cache Storage. */
   if(url.pathname.indexOf('/dados/')!==-1){
     e.respondWith(fetch(req));
     return;
@@ -6294,12 +6049,10 @@ self.addEventListener('fetch',e=>{
     try{
       const net=await fetch(req);
       if(net&&net.ok){
-        /* Cache failures must not turn a successful network response into an
-           application error (e.g. when storage is full or unavailable). */
         try{
           const c=await caches.open(CACHE);
           await c.put(req,net.clone());
-        }catch(_){/* best effort */}
+        }catch(_){/* falha de cache não invalida resposta online */}
       }
       return net;
     }catch(_){
@@ -6307,12 +6060,15 @@ self.addEventListener('fetch',e=>{
         const c=await caches.open(CACHE);
         const cached=await c.match(req);
         if(cached) return cached;
-        /* Only document navigations may fall back to the app shell. */
         if(req.mode==='navigate'){
-          const shell=(await c.match('./edgecontrol-glass-v2.html')) || (await c.match('./index.html')) || (await c.match('./'));
+          const base=new URL('./',self.location.href).pathname;
+          const isRoot=url.pathname===base||url.pathname===base+'index.html';
+          const shell=isRoot
+            ? ((await c.match('./index.html'))||(await c.match('./'))||(await c.match('./edgecontrol-glass-v2.html')))
+            : ((await c.match('./edgecontrol-glass-v2.html'))||(await c.match('./index.html'))||(await c.match('./')));
           if(shell) return shell;
         }
-      }catch(_){/* storage may also be unavailable while offline */}
+      }catch(_){/* armazenamento pode também falhar offline */}
       return new Response('Offline',{status:503,statusText:'Service Unavailable'});
     }
   })());
@@ -8315,7 +8071,7 @@ async function cloudApplyPack(pack,silent){
     }catch(e){}
   }
   save();
-  applyTheme(S.theme,{silent:true}); applyProfUI(); refreshAssetUI(); updateDash(); badge(); moneyRender();
+  applyTheme(S.theme,{silent:true}); applyProfUI(); refreshAssetUI(); updateDash(); badge(); 
   return true;
 }
 async function cloudPull(opts){
@@ -8360,9 +8116,9 @@ async function cloudBoot(){
         putShot:rec=>{revokeImgURL(rec.id);return IMGDB.put(rec);},
         applyState:st=>{
           S=migrateState(st); ensureChartState();
-          applyTheme(S.theme,{silent:true}); applyProfUI(); refreshAssetUI(); updateDash(); badge(); moneyRender();
+          applyTheme(S.theme,{silent:true}); applyProfUI(); refreshAssetUI(); updateDash(); badge(); 
         },
-        refresh:()=>{refreshAssetUI();updateDash();badge();moneyRender();},
+        refresh:()=>{refreshAssetUI();updateDash();badge();},
         persist:()=>save()
       });
       await window.ECSupabaseApp.boot();
@@ -9008,12 +8764,10 @@ async function init(){
   /* Mostra o painel com os dados locais primeiro; a manutenção antiga de prints
      pode levar tempo em aparelhos modestos e não deve deixar a tela em branco. */
   rptInitFromState();
-  const mDateEl=document.getElementById('mDate');
-  if(mDateEl&&!mDateEl.value) mDateEl.value=localInputDate(new Date());
   applyTheme(S.theme,{silent:true});
   applyProfUI();
   refreshAssetUI();renderOperationalSettings();
-  moneyTypeChange(); moneyRender();
+   
   updateDash();
   syncCycleUI();
   badge();

@@ -26,19 +26,25 @@ jobs:
           cp supabase/runtime-config.js supabase/app-sync.js _site/supabase/
           cp icones-app/*.png _site/icones-app/
           cp dados/padrao.json dados/padrao-estado.json _site/dados/
+          cp -R financeiro edge-print _site/
           cp -f 404.html _site/ 2>/dev/null || cp index.html _site/404.html
       - name: Conferir publicação (PWA + Supabase)
         run: |
           set -e
           for f in _site/index.html _site/edgecontrol-glass-v2.html _site/sw.js _site/manifest.webmanifest \
+                   _site/financeiro/index.html _site/financeiro/manifest.webmanifest _site/financeiro/sw.js \
+                   _site/financeiro/icons/icon-192.png _site/financeiro/icons/icon-512.png \
+                   _site/financeiro/icons/maskable-512.png _site/edge-print/index.html \
                    _site/vendor/supabase.min.js _site/supabase/runtime-config.js _site/supabase/app-sync.js \
                    _site/icones-app/icon-192.png _site/icones-app/icon-512.png _site/icones-app/maskable-512.png \
                    _site/dados/padrao.json _site/dados/padrao-estado.json; do
             test -s "$f" || { echo "faltando: $f"; exit 1; }
           done
-          grep -q 'manifest.webmanifest' _site/index.html
+          grep -q 'financeiro/' _site/index.html
           grep -q 'manifest.webmanifest' _site/edgecontrol-glass-v2.html
+          grep -q 'financeiro/' _site/sw.js
           node -e "const fs=require('fs');const m=JSON.parse(fs.readFileSync('_site/manifest.webmanifest','utf8'));if(!m.start_url||!m.scope||!m.icons||m.icons.length<2)process.exit(1)"
+          node -e "const fs=require('fs');const m=JSON.parse(fs.readFileSync('_site/financeiro/manifest.webmanifest','utf8'));if(m.start_url!=='./'||m.scope!=='./'||m.display!=='standalone'||m.icons.length<2)process.exit(1)"
           node -e "const fs=require('fs');const c=fs.readFileSync('_site/supabase/runtime-config.js','utf8');if(!/EC_SUPABASE_CONFIG/.test(c)||/service_role/.test(c))process.exit(1)"
           node -e "const fs=require('fs');const j=JSON.parse(fs.readFileSync('_site/dados/padrao-estado.json','utf8'));if(!j.state||!j.state.operations.length)process.exit(1)"
       - uses: actions/configure-pages@v5

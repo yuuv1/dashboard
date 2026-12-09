@@ -102,6 +102,12 @@ async function dispatch(worker, req) {
   {
     const w = makeWorker();
     let intercepted = false;
+    w.handlers.fetch({ request: request(ORIGIN + '/financeiro/index.html', 'GET', 'navigate'), respondWith: () => { intercepted = true; } });
+    assert.equal(intercepted, false, 'o worker EdgeControl não intercepta o app financeiro');
+  }
+  {
+    const w = makeWorker();
+    let intercepted = false;
     w.handlers.fetch({ request: request(ORIGIN + '/submit', 'POST'), respondWith: () => { intercepted = true; } });
     assert.equal(intercepted, false, 'non-GET requests bypass the cache strategy');
   }
