@@ -37,7 +37,7 @@ assert.match(rootIndex, /location\.(replace|assign)\('\.\/financeiro\//);
 assert.match(rootIndex, /href="\.\/financeiro\/"/);
 const financeHtml = read('financeiro/index.html');
 assert.match(financeHtml, /<link rel="manifest" href="\.\/manifest\.webmanifest">/);
-assert.match(financeHtml, /<meta name="theme-color" content="#09090b">/);
+assert.match(financeHtml, /<meta name="theme-color" content="#0b0d12">/);
 assert.match(financeHtml, /<link rel="apple-touch-icon" href="\.\/icons\/apple-touch-icon\.png">/);
 const financeManifest = JSON.parse(read('financeiro/manifest.webmanifest'));
 assert.equal(financeManifest.name, 'Controle Financeiro Pessoal');

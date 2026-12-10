@@ -24,38 +24,11 @@
     return 'fin_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2, 10);
   }
 
-  function maskBRL(value) {
-    const v = String(value == null ? '' : value).replace(/\D/g, '');
-    if (!v) return '';
-    const cents = Number(v);
-    const reais = (cents / 100).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-    return 'R$ ' + reais;
-  }
-
   function formatDate(date) {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(String(date || ''))) return 'Data não informada';
     const [year, month, day] = date.split('-').map(Number);
     return new Intl.DateTimeFormat('pt-BR', { day: '2-digit', month: 'short' })
       .format(new Date(year, month - 1, day)).replace('.', '');
-  }
-
-  function formatDateShort(date) {
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(String(date || ''))) return '';
-    const d = new Date(date + 'T00:00:00');
-    return new Intl.DateTimeFormat('pt-BR', { day: '2-digit', month: '2-digit' }).format(d);
-  }
-
-  function groupByDay(entries) {
-    const groups = new Map();
-    const today = Core.localDateISO();
-    const yesterday = new Date(Date.now() - 86400000);
-    const yesterdayISO = yesterday.toISOString().slice(0, 10);
-    for (const entry of entries) {
-      const key = entry.date === today ? 'Hoje' : entry.date === yesterdayISO ? 'Ontem' : formatDateShort(entry.date);
-      if (!groups.has(key)) groups.set(key, []);
-      groups.get(key).push(entry);
-    }
-    return [...groups.entries()];
   }
 
   function toast(message, isError) {
@@ -244,11 +217,7 @@
       box.innerHTML = `<div class="statement-empty"><strong>${transactions.length ? 'Nenhum resultado encontrado' : 'Ainda não há lançamentos'}</strong><p>${transactions.length ? 'Tente mudar a busca ou os filtros selecionados.' : 'Use “Novo lançamento” para registrar sua primeira movimentação.'}</p></div>`;
       return;
     }
-    const groups = groupByDay(list);
-    box.innerHTML = groups.map(([day, entries]) => {
-      const rows = entries.map(entry => transactionRow(entry, true)).join('');
-      return `<div class="day-group"><div class="day-label">${day}</div>${rows}</div>`;
-    }).join('');
+    box.innerHTML = list.map(entry => transactionRow(entry, true)).join('');
   }
 
   function setTransactionType(type, preferredCategory) {
@@ -407,16 +376,6 @@
     $('#month-previous').addEventListener('click', () => changeMonth(-1));
     $('#month-next').addEventListener('click', () => changeMonth(1));
     $('#transaction-form').addEventListener('submit', saveTransaction);
-    $('#amount-input').addEventListener('input', event => {
-      const raw = event.target.value;
-      const digits = raw.replace(/\D/g, '');
-      if (!digits) { event.target.value = ''; return; }
-      const masked = maskBRL(digits);
-      event.target.value = masked;
-      const error = $('[data-error-for="amountCents"]');
-      if (error) error.textContent = '';
-      event.target.removeAttribute('aria-invalid');
-    });
     $('#dialog-close').addEventListener('click', closeDialog);
     $('#cancel-button').addEventListener('click', closeDialog);
     $$('input[name="transaction-type"]').forEach(radio => radio.addEventListener('change', event => setTransactionType(event.target.value)));

@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#09090b">
+  <meta name="theme-color" content="#0b0d12">
   <meta name="application-name" content="Controle Financeiro">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Financeiro">
   <meta name="description" content="Controle financeiro pessoal, simples e privado no seu aparelho.">
   <title>Controle Financeiro</title>
@@ -23,10 +23,10 @@
         <span class="brand-copy"><strong>Finanças</strong><small>CONTROLE PESSOAL</small></span>
       </a>
 
-      <div class="nav-caption">ESPACO PESSOAL</div>
-      <nav class="side-nav" aria-label="Navegacao principal">
+      <div class="nav-caption">ESPAÇO PESSOAL</div>
+      <nav class="side-nav" aria-label="Navegação principal">
         <button class="nav-link active" type="button" data-view="overview" aria-current="page">
-          <span class="nav-symbol" aria-hidden="true">◫</span><span>Visao geral</span>
+          <span class="nav-symbol" aria-hidden="true">◫</span><span>Visão geral</span>
         </button>
         <button class="nav-link" type="button" data-view="statement">
           <span class="nav-symbol" aria-hidden="true">▤</span><span>Extrato</span>
@@ -51,8 +51,8 @@
     <div class="main-column">
       <header class="topbar">
         <div class="topbar-title">
-          <span class="eyebrow" id="today-label">SEU RESUMO</span>
-          <strong id="topbar-page-title">Visao geral</strong>
+          <span class="eyebrow">CONTROLE PESSOAL</span>
+          <strong id="topbar-page-title">Visão geral</strong>
         </div>
         <div class="topbar-actions">
           <span class="local-status"><span class="privacy-dot" aria-hidden="true"></span> Offline e privado</span>
@@ -68,41 +68,41 @@
           <div class="page-heading">
             <div>
               <span class="eyebrow" id="today-label">SEU RESUMO</span>
-              <h1 id="overview-title">Visao geral</h1>
-              <p class="page-description">Um retrato simples das suas entradas e saidas.</p>
+              <h1 id="overview-title">Visão geral</h1>
+              <p class="page-description">Um retrato simples das suas entradas e saídas.</p>
             </div>
-            <div class="month-control" aria-label="Selecionar mes do resumo">
-              <button class="icon-button month-step" id="month-previous" type="button" aria-label="Mes anterior">‹</button>
+            <div class="month-control" aria-label="Selecionar mês do resumo">
+              <button class="icon-button month-step" id="month-previous" type="button" aria-label="Mês anterior">‹</button>
               <label class="month-field">
-                <span class="sr-only">Mes e ano</span>
-                <input id="month-picker" type="month" aria-label="Mes e ano">
+                <span class="sr-only">Mês e ano</span>
+                <input id="month-picker" type="month" aria-label="Mês e ano">
               </label>
-              <button class="icon-button month-step" id="month-next" type="button" aria-label="Proximo mes">›</button>
+              <button class="icon-button month-step" id="month-next" type="button" aria-label="Próximo mês">›</button>
             </div>
           </div>
 
-          <div class="summary-grid" aria-label="Resumo do mes">
+          <div class="summary-grid" aria-label="Resumo do mês">
             <article class="summary-card balance-card">
-              <div class="summary-label"><span class="summary-icon balance-icon" aria-hidden="true">↗</span> Saldo do mes</div>
+              <div class="summary-label"><span class="summary-icon balance-icon" aria-hidden="true">↗</span> Saldo do mês</div>
               <strong class="summary-value" id="month-balance">R$ 0,00</strong>
-              <span class="summary-hint" id="balance-hint">Entradas menos saidas</span>
+              <span class="summary-hint" id="balance-hint">Entradas menos saídas</span>
             </article>
             <article class="summary-card">
               <div class="summary-label"><span class="summary-icon income-icon" aria-hidden="true">＋</span> Total de entradas</div>
               <strong class="summary-value income-text" id="month-income">R$ 0,00</strong>
-              <span class="summary-hint">No mes selecionado</span>
+              <span class="summary-hint">No mês selecionado</span>
             </article>
             <article class="summary-card">
-              <div class="summary-label"><span class="summary-icon expense-icon" aria-hidden="true">−</span> Total de saidas</div>
+              <div class="summary-label"><span class="summary-icon expense-icon" aria-hidden="true">−</span> Total de saídas</div>
               <strong class="summary-value expense-text" id="month-expenses">R$ 0,00</strong>
-              <span class="summary-hint">No mes selecionado</span>
+              <span class="summary-hint">No mês selecionado</span>
             </article>
           </div>
 
           <div class="overview-grid">
             <section class="panel category-panel" aria-labelledby="category-title">
               <div class="panel-heading">
-                <div><h2 id="category-title">Saidas por categoria</h2><p>Como seus gastos se distribuem</p></div>
+                <div><h2 id="category-title">Saídas por categoria</h2><p>Como seus gastos se distribuem</p></div>
                 <span class="panel-period" id="category-period"></span>
               </div>
               <div class="category-chart" id="category-chart" aria-live="polite"></div>
@@ -110,7 +110,7 @@
 
             <section class="panel recent-panel" aria-labelledby="recent-title">
               <div class="panel-heading">
-                <div><h2 id="recent-title">Ultimas movimentacoes</h2><p>As cinco mais recentes do mes</p></div>
+                <div><h2 id="recent-title">Últimas movimentações</h2><p>As cinco mais recentes do mês</p></div>
                 <button class="text-button" type="button" data-open-view="statement">Ver extrato <span aria-hidden="true">→</span></button>
               </div>
               <div class="transaction-list recent-list" id="recent-list" aria-live="polite"></div>
@@ -121,19 +121,19 @@
         <section class="view" id="view-statement" aria-labelledby="statement-title" hidden>
           <div class="page-heading statement-heading">
             <div>
-              <span class="eyebrow">HISTORICO</span>
+              <span class="eyebrow">HISTÓRICO</span>
               <h1 id="statement-title">Extrato</h1>
               <p class="page-description">Encontre, edite ou remova qualquer lançamento.</p>
             </div>
             <button class="button button-primary statement-add" id="statement-add" type="button"><span aria-hidden="true">＋</span> Novo lançamento</button>
           </div>
 
-          <section class="panel statement-panel" aria-label="Movimentacoes financeiras">
+          <section class="panel statement-panel" aria-label="Movimentações financeiras">
             <div class="filter-toolbar">
               <label class="search-field">
                 <span class="search-icon" aria-hidden="true">⌕</span>
                 <span class="sr-only">Buscar por texto</span>
-                <input id="search-input" type="search" placeholder="Buscar descricao ou categoria" autocomplete="off">
+                <input id="search-input" type="search" placeholder="Buscar descrição ou categoria" autocomplete="off">
                 <kbd>/</kbd>
               </label>
               <label class="filter-field">
@@ -141,7 +141,7 @@
                 <select id="type-filter" aria-label="Filtrar por tipo">
                   <option value="all">Todos os tipos</option>
                   <option value="income">Entradas</option>
-                  <option value="expense">Saidas</option>
+                  <option value="expense">Saídas</option>
                 </select>
               </label>
               <label class="filter-field">
@@ -151,8 +151,8 @@
                 </select>
               </label>
               <label class="filter-field month-filter-field">
-                <span class="sr-only">Filtrar por mes</span>
-                <select id="statement-month-filter" aria-label="Filtrar por mes">
+                <span class="sr-only">Filtrar por mês</span>
+                <select id="statement-month-filter" aria-label="Filtrar por mês">
                   <option value="all">Todos os meses</option>
                 </select>
               </label>
@@ -165,9 +165,9 @@
     </div>
   </div>
 
-  <nav class="mobile-nav" aria-label="Navegacao movel">
+  <nav class="mobile-nav" aria-label="Navegação móvel">
     <button class="mobile-nav-item active" type="button" data-view="overview" aria-current="page">
-      <span class="mobile-nav-icon" aria-hidden="true">◫</span><span>Inicio</span>
+      <span class="mobile-nav-icon" aria-hidden="true">◫</span><span>Início</span>
     </button>
     <button class="mobile-nav-item" type="button" data-view="statement">
       <span class="mobile-nav-icon" aria-hidden="true">▤</span><span>Extrato</span>
@@ -185,11 +185,11 @@
   <dialog class="transaction-dialog" id="transaction-dialog" aria-labelledby="dialog-title">
     <form id="transaction-form" method="dialog" novalidate>
       <div class="dialog-heading">
-        <div><span class="eyebrow">MOVIMENTACAO</span><h2 id="dialog-title">Novo lançamento</h2></div>
-        <button class="dialog-close" id="dialog-close" type="button" aria-label="Fechar">×</button>
+        <div><span class="eyebrow">MOVIMENTAÇÃO</span><h2 id="dialog-title">Novo lançamento</h2></div>
+        <button class="icon-button dialog-close" id="dialog-close" type="button" aria-label="Fechar">×</button>
       </div>
       <input id="transaction-id" type="hidden">
-      <fieldset class="type-switch" aria-label="Tipo do lancamento">
+      <fieldset class="type-switch" aria-label="Tipo do lançamento">
         <legend class="sr-only">Tipo</legend>
         <label class="type-option selected" data-type-option="expense">
           <input type="radio" name="transaction-type" value="expense" checked>
@@ -213,8 +213,8 @@
           <small class="field-error" data-error-for="date"></small>
         </label>
         <label class="form-field full-field">
-          <span>Descricao curta</span>
-          <input id="description-input" type="text" maxlength="80" placeholder="Ex.: Mercado, salario, aluguel" autocomplete="off" required>
+          <span>Descrição curta</span>
+          <input id="description-input" type="text" maxlength="80" placeholder="Ex.: Mercado, salário, aluguel" autocomplete="off" required>
           <small class="field-error" data-error-for="description"></small>
         </label>
         <label class="form-field">
@@ -226,8 +226,8 @@
           <span>Forma de pagamento</span>
           <select id="payment-input" required>
             <option value="Pix">Pix</option>
-            <option value="Credito">Credito</option>
-            <option value="Debito">Debito</option>
+            <option value="Crédito">Crédito</option>
+            <option value="Débito">Débito</option>
             <option value="Dinheiro">Dinheiro</option>
           </select>
           <small class="field-error" data-error-for="paymentMethod"></small>
