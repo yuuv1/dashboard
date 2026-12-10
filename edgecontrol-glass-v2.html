@@ -1,4 +1,6 @@
-<!DOCTYPE html>
+<
+
+/* Baixa o sw.js */!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
@@ -259,62 +261,6 @@ tbody tr:last-child td{border-bottom:none;}
 .an-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:12px 15px;display:flex;flex-direction:column;min-height:0;box-shadow:var(--sh);}
 .an-card .ch{flex:1;min-height:0;position:relative;}
 
-/* ══ DINHEIRO — carteira pessoal (receitas × despesas) ══ */
-#page-money{display:flex;flex-direction:column;gap:10px;}
-.money-top{display:grid;grid-template-columns:1.15fr 1fr;gap:10px;flex-shrink:0;}
-.money-bal{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:4px;box-shadow:var(--sh);}
-.money-bal-lbl{font-size:9.5px;font-weight:700;color:var(--lgray);text-transform:uppercase;letter-spacing:.8px;}
-.money-bal-val{font-variant-numeric:tabular-nums;font-size:clamp(26px,3.6vw,42px);font-weight:800;color:var(--white);line-height:1.05;letter-spacing:-1.4px;}
-.money-bal-val.pos{color:var(--green);}
-.money-bal-val.neg{color:var(--red);}
-.money-bal-sub{font-size:11px;color:var(--dim);}
-.money-spark{display:flex;gap:10px;}
-.money-mini{flex:1;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:13px 15px;display:flex;flex-direction:column;gap:5px;box-shadow:var(--sh);}
-.money-mini-lbl{font-size:9px;font-weight:700;color:var(--lgray);text-transform:uppercase;letter-spacing:.7px;}
-.money-mini-val{font-variant-numeric:tabular-nums;font-size:clamp(15px,1.7vw,20px);font-weight:800;line-height:1.05;letter-spacing:-.5px;}
-.money-mini-val.pos{color:var(--green);}
-.money-mini-val.neg{color:var(--red);}
-.money-bar{height:6px;border-radius:99px;background:var(--hair);overflow:hidden;display:flex;margin-top:3px;}
-.money-bar i{display:block;height:100%;}
-.money-bar .bi{background:var(--green);}
-.money-bar .bo{background:var(--red);}
-.money-body{flex:1;min-height:0;display:grid;grid-template-columns:1.55fr 1fr;gap:10px;}
-.money-list{background:var(--card);border:1px solid var(--border);border-radius:14px;display:flex;flex-direction:column;min-height:0;box-shadow:var(--sh);}
-.money-list-hd{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 14px 9px;flex-shrink:0;}
-.money-list-hd .ctit{margin:0;}
-.money-filter{display:flex;gap:5px;}
-.money-filter button{background:var(--surf);border:1px solid var(--border);color:var(--lgray);font-size:10.5px;font-weight:700;padding:4px 9px;border-radius:8px;cursor:pointer;}
-.money-filter button.on{background:var(--pos-bg);border-color:transparent;color:var(--accent);}
-.money-sc{flex:1;overflow-y:auto;min-height:0;}
-.money-row{display:flex;align-items:center;gap:10px;padding:9px 14px;border-top:1px solid var(--line);}
-.money-row:first-child{border-top:0;}
-.money-ico{width:29px;height:29px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0;background:var(--hair);}
-.money-row.in .money-ico{background:var(--pos-bg);}
-.money-row.out .money-ico{background:var(--neg-bg);}
-.money-row-main{flex:1;min-width:0;}
-.money-row-tit{font-size:12.5px;font-weight:700;color:var(--white);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
-.money-row-sub{font-size:10.5px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
-.money-row-val{font-variant-numeric:tabular-nums;font-size:13px;font-weight:800;white-space:nowrap;}
-.money-row-val.in{color:var(--green);}
-.money-row-val.out{color:var(--red);}
-.money-row-del{background:none;border:0;color:var(--dim);font-size:15px;cursor:pointer;padding:2px 4px;border-radius:6px;flex-shrink:0;}
-.money-row-del:hover{color:var(--red);background:var(--neg-bg);}
-.money-empty{padding:30px 16px;text-align:center;color:var(--lgray);font-size:12px;line-height:1.6;}
-.money-side{display:flex;flex-direction:column;gap:10px;min-height:0;}
-.money-form{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:14px;box-shadow:var(--sh);}
-.money-form .fg{margin-bottom:9px;}
-.money-seg{display:flex;gap:6px;margin-bottom:10px;}
-.money-seg label{flex:1;display:flex;align-items:center;justify-content:center;gap:5px;padding:8px 6px;border-radius:9px;border:1px solid var(--border);background:var(--surf);font-size:11.5px;font-weight:700;color:var(--lgray);cursor:pointer;}
-.money-seg input{position:absolute;opacity:0;pointer-events:none;}
-.money-seg label.on{background:var(--pos-bg);border-color:var(--accent);color:var(--accent);}
-.money-cats{display:flex;flex-wrap:wrap;gap:5px;}
-.money-cats button{background:var(--surf);border:1px solid var(--border);color:var(--lgray);font-size:10.5px;font-weight:600;padding:4px 8px;border-radius:99px;cursor:pointer;white-space:nowrap;}
-.money-cats button.on{background:var(--hair);border-color:var(--accent);color:var(--white);}
-.money-sum{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:13px 14px;box-shadow:var(--sh);flex-shrink:0;}
-.money-sum-row{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;padding:5px 0;border-bottom:1px solid var(--line);}
-.money-sum-row:last-child{border-bottom:0;font-weight:800;padding-top:8px;}
-.money-sum-row span:first-child{color:var(--lgray);}
-.money-sum-row b{font-variant-numeric:tabular-nums;color:var(--white);}
 /* leitura didática (Analytics) */
 .ains{display:flex;flex-direction:column;gap:8px;overflow-y:auto;padding-right:2px;min-height:0;flex:1;}
 .ains-i{display:flex;gap:9px;background:var(--bg);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:9px 11px;}
@@ -576,7 +522,7 @@ input[type="file"].h{display:none!important;}
   #content::-webkit-scrollbar{display:none;}
   .page.active{overflow-y:auto;}
   #page-dashboard.page.active,#page-operations.page.active{padding:0 0 calc(98px + env(safe-area-inset-bottom));}
-  #page-settings.page.active,#page-analytics.page.active,#page-money.page.active{padding:0 0 calc(98px + env(safe-area-inset-bottom));}
+  #page-settings.page.active,#page-analytics.page.active{padding:0 0 calc(98px + env(safe-area-inset-bottom));}
   #page-report .page.active{padding-bottom:0;}
   .pg-title{font-size:21px;letter-spacing:-.45px;}
   .pg-sub{font-size:13px;line-height:1.45;color:var(--lgray);}
@@ -589,12 +535,9 @@ input[type="file"].h{display:none!important;}
   .tk-item{height:28px;padding:0 11px;border-radius:8px;font-size:12.5px;font-weight:650;}
   .tk-item.tk-empty{font-size:12.5px;}
   /* layout em coluna: cada painel ocupa a largura toda */
-  .r1,.r2,.r3,.an-top,.an-bot,.an-sr,.money-top,.money-body,.money-spark{display:block;}
-  .r1>*,.r2>*,.r3>*,.an-top>*,.an-bot>*,.an-sr>*,.money-top>*,.money-body>*,.money-spark>*{margin-bottom:10px;}
-  .card,.ov,.donut-card,.rec-card,.an-card,.an-st,.money-bal,.money-mini,.money-list,.money-form,.money-sum,.set-card,.ops-tbl .card{margin-bottom:10px;}
-  .money-sc{max-height:none;overflow:visible;}
-  .money-row{padding:10px 12px;}
-  .money-row-val{font-size:12.5px;}
+  .r1,.r2,.r3,.an-top,.an-bot,.an-sr{display:block;}
+  .r1>*,.r2>*,.r3>*,.an-top>*,.an-bot>*,.an-sr>*{margin-bottom:10px;}
+  .card,.ov,.donut-card,.rec-card,.an-card,.an-st,.set-card,.ops-tbl .card{margin-bottom:10px;}
   .chbox{height:200px!important;flex:none!important;}
   .chart-big{font-size:22px;}
   .donut-canvas-box{height:134px;width:134px;margin:0 auto;}
@@ -881,6 +824,7 @@ input[type="file"].h{display:none!important;}
   .ps-sub{font-size:11.5px;}
   .ps-saved{display:none;}
 }
+a.nav-item-link{text-decoration:none;color:inherit;}
 </style>
 </head>
 <body>
@@ -909,9 +853,9 @@ input[type="file"].h{display:none!important;}
     <div class="nav-sec">Menu</div>
     <div class="nav-item active" onclick="nav('dashboard',this)" aria-label="Dashboard"><span class="nav-icon">⊞</span><span class="nav-label nav-label-full">Dashboard</span><span class="nav-label nav-label-short">Início</span></div>
     <div class="nav-item" id="navOps" onclick="nav('operations',this)" aria-label="Operações"><span class="nav-icon">📋</span><span class="nav-label nav-label-full">Operações</span><span class="nav-label nav-label-short">Ops</span><span class="nav-badge" id="opsBadge">0</span></div>
-    <div class="nav-item" id="navMoney" onclick="nav('money',this)" aria-label="Dinheiro"><span class="nav-icon">💵</span><span class="nav-label nav-label-full">Dinheiro</span><span class="nav-label nav-label-short">Caixa</span></div>
     <div class="nav-item" onclick="nav('analytics',this)" aria-label="Analytics"><span class="nav-icon">📊</span><span class="nav-label nav-label-full">Analytics</span><span class="nav-label nav-label-short">Análise</span></div>
     <div class="nav-item" id="navReport" onclick="nav('report',this)" aria-label="Relatório"><span class="nav-icon">📄</span><span class="nav-label nav-label-full">Relatório</span><span class="nav-label nav-label-short">Relatório</span></div>
+    <a class="nav-item nav-item-link" href="./financeiro/" aria-label="Voltar ao Controle Financeiro"><span class="nav-icon">◫</span><span class="nav-label nav-label-full">Financeiro</span><span class="nav-label nav-label-short">Finanças</span></a>
     <div class="nav-sec" style="margin-top:6px;">Sistema</div>
     <div class="nav-item" id="navSettings" onclick="nav('settings',this)" aria-label="Configurações"><span class="nav-icon">⚙️</span><span class="nav-label nav-label-full">Configurações</span><span class="nav-label nav-label-short">Ajustes</span></div>
   </nav>
@@ -1152,79 +1096,6 @@ input[type="file"].h{display:none!important;}
             <div class="ch"><canvas id="anBUCK"></canvas></div>
             <div class="adv-note" id="anBUCKnote">—</div></div>
         </div>
-      </div>
-    </div>
-
-    <!-- DINHEIRO -->
-    <div id="page-money" class="page">
-      <div style="display:flex;align-items:flex-start;justify-content:space-between;flex-shrink:0;gap:10px;padding-bottom:2px;">
-        <div><div class="pg-title">Dinheiro</div><div class="pg-sub">Sua carteira pessoal — o que entra, o que sai e quanto sobra</div></div>
-        <div class="money-filter" role="group" aria-label="Filtrar lançamentos">
-          <button type="button" data-mfilter="all" class="on" onclick="moneyFilter('all')">Tudo</button>
-          <button type="button" data-mfilter="in" onclick="moneyFilter('in')">Receitas</button>
-          <button type="button" data-mfilter="out" onclick="moneyFilter('out')">Despesas</button>
-        </div>
-      </div>
-
-      <div class="money-top">
-        <div class="money-bal">
-          <div class="money-bal-lbl">Saldo da carteira</div>
-          <div class="money-bal-val" id="moneyBal">R$ 0,00</div>
-          <div class="money-bal-sub" id="moneyBalSub">Nenhum lançamento ainda</div>
-        </div>
-        <div class="money-spark">
-          <div class="money-mini">
-            <div class="money-mini-lbl">Receitas</div>
-            <div class="money-mini-val pos" id="moneyIn">R$ 0,00</div>
-          </div>
-          <div class="money-mini">
-            <div class="money-mini-lbl">Despesas</div>
-            <div class="money-mini-val neg" id="moneyOut">R$ 0,00</div>
-          </div>
-          <div class="money-mini">
-            <div class="money-mini-lbl">Resultado do mês</div>
-            <div class="money-mini-val" id="moneyMonth">R$ 0,00</div>
-            <div class="money-bar" aria-hidden="true"><i class="bi" id="moneyBarIn" style="width:50%"></i><i class="bo" id="moneyBarOut" style="width:50%"></i></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="money-body">
-        <section class="money-list" aria-label="Lançamentos da carteira">
-          <div class="money-list-hd">
-            <div class="ctit">Lançamentos</div>
-            <div style="font-size:10.5px;color:var(--dim);" id="moneyCount">0</div>
-          </div>
-          <div class="money-sc" id="moneyRows"></div>
-        </section>
-
-        <aside class="money-side">
-          <form class="money-form" id="moneyForm" onsubmit="moneyAdd(event)" aria-label="Novo lançamento">
-            <div class="ctit" style="margin-bottom:9px;">Novo lançamento</div>
-            <div class="money-seg" role="radiogroup" aria-label="Tipo de lançamento">
-              <label><input type="radio" name="mTipo" value="in" checked onchange="moneyTypeChange()">💰 Receita</label>
-              <label><input type="radio" name="mTipo" value="out" onchange="moneyTypeChange()">🧾 Despesa</label>
-            </div>
-            <div class="fg"><label class="fl" for="mDesc">Descrição</label>
-              <input class="fi" id="mDesc" maxlength="70" placeholder="Ex: Salário, mercado, aluguel" required></div>
-            <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-              <div class="fg"><label class="fl" for="mVal">Valor (R$)</label>
-                <input class="fi" id="mVal" type="number" min="0.01" step="0.01" placeholder="0,00" required></div>
-              <div class="fg"><label class="fl" for="mDate">Data</label>
-                <input class="fi" id="mDate" type="date" required></div>
-            </div>
-            <div class="fg"><label class="fl">Categoria</label>
-              <div class="money-cats" id="moneyCats"></div>
-            </div>
-            <button class="btn-o" type="submit" style="width:100%;">＋ Adicionar</button>
-          </form>
-
-          <div class="money-sum" aria-label="Resumo">
-            <div class="money-sum-row"><span>Receitas</span><b id="moneySumIn" style="color:var(--green)">R$ 0,00</b></div>
-            <div class="money-sum-row"><span>Despesas</span><b id="moneySumOut" style="color:var(--red)">R$ 0,00</b></div>
-            <div class="money-sum-row"><span>Saldo</span><b id="moneySumBal">R$ 0,00</b></div>
-          </div>
-        </aside>
       </div>
     </div>
 
@@ -2112,6 +1983,8 @@ function syncPalette(){
     if(h.length!==6) return hex;
     const r=parseInt(h.slice(0,2),16),gg=parseInt(h.slice(2,4),16),b=parseInt(h.slice(4,6),16);
     return `rgba(${r},${gg},${b},${a})`;
+
+/* Baixa o sw.js */
   };
   const up=g('--green')||'#0b8f6a', down=g('--red')||'#d81b4a', acc=g('--accent')||'#4f46e5';
   const teal=g('--teal')||up;
@@ -2174,13 +2047,30 @@ function makeInitialState(){
     settings:{initialCapital:1000,currentCapital:1000,usdRate:5,stopLoss:5,target:2.5,
       maxLosses:3,maxHand:10,tickerOn:true,tickerSpeed:40},
     theme:'claro',assets:[...DEFAULT_ASSETS],operationals:[],
-    emotions:[...DEFAULT_EMOTIONS],operations:[],cp:'all',
-    money:{startBalance:0,entries:[]}
+    emotions:[...DEFAULT_EMOTIONS],operations:[],cp:'all'
   };
+}
+/* Migração única do legado: guarda lançamentos existentes até o app financeiro importá-los.
+   Depois da migração, EdgeControl não mantém nem sincroniza dados financeiros. */
+const LEGACY_MONEY_KEY='edgeprint-money-migration-v1';
+function stashLegacyMoney(raw){
+  const entries=raw&&raw.money&&Array.isArray(raw.money.entries)?raw.money.entries:[];
+  if(!entries.length||typeof localStorage==='undefined') return;
+  try{
+    const saved=JSON.parse(localStorage.getItem(LEGACY_MONEY_KEY)||'{"version":1,"entries":[]}');
+    const byId=new Map((Array.isArray(saved.entries)?saved.entries:[]).map((entry,i)=>[String(entry.id??('legacy_'+i)),entry]));
+    entries.forEach((entry,i)=>{
+      if(!entry||typeof entry!=='object') return;
+      const id=String(entry.id??('legacy_'+i));
+      byId.set(id,{...entry,id});
+    });
+    localStorage.setItem(LEGACY_MONEY_KEY,JSON.stringify({version:1,entries:[...byId.values()]}));
+  }catch(e){ console.warn('não foi possível preservar os lançamentos antigos para migração:',e); }
 }
 /* Migração única usada tanto pelo localStorage (ec7) quanto pela importação de backup. */
 function migrateState(raw){
   raw=raw&&typeof raw==='object'?raw:{};
+  stashLegacyMoney(raw);
   const base=makeInitialState();
   const out={...base,...raw};
   out.profile={...base.profile,...(raw.profile&&typeof raw.profile==='object'?raw.profile:{})};
@@ -2191,18 +2081,7 @@ function migrateState(raw){
   if(typeof out.settings.tickerOn!=='boolean') out.settings.tickerOn=true;
   if(!(out.settings.tickerSpeed>0)) out.settings.tickerSpeed=40;
   out.theme=normTheme(out.theme);
-  const m=(raw.money&&typeof raw.money==='object')?raw.money:{};
-  out.money={
-    startBalance:Number.isFinite(Number(m.startBalance))?Number(m.startBalance):0,
-    entries:(Array.isArray(m.entries)?m.entries:[]).map((e,i)=>{
-      const o=e&&typeof e==='object'?e:{};
-      const val=Number(o.value);
-      return {id:String(o.id??('m_'+i)),kind:o.kind==='in'?'in':'out',
-        desc:cleanName(o.desc),category:cleanName(o.category)||'Outros',
-        value:Number.isFinite(val)?val:0,date:cleanName(o.date),
-        createdAt:typeof o.createdAt==='string'?o.createdAt:''};
-    }).filter(e=>e.value>0)
-  };
+  delete out.money;
   const rate=Number(out.settings.usdRate)||1;
   const sourceOps=Array.isArray(raw.operations)?raw.operations:[];
   out.operations=sourceOps.map((old,i)=>{
@@ -2432,14 +2311,13 @@ function nav(page,el){
   document.getElementById('page-'+page).classList.add('active');
   document.querySelectorAll('.nav-item').forEach(n=>n.classList.remove('active'));
   if(el) el.classList.add('active');
-  const t={dashboard:'Dashboard',operations:'Operações',analytics:'Analytics',money:'Dinheiro',report:'Relatório',settings:'Configurações'};
+  const t={dashboard:'Dashboard',operations:'Operações',analytics:'Analytics',report:'Relatório',settings:'Configurações'};
   document.getElementById('hdrTit').textContent=t[page]||page;
   document.getElementById('fab').style.display=page==='operations'?'flex':'none';
   if(page==='dashboard') updateDash();
   if(page==='settings'){ loadSetForm(); syncThemeUI(); syncCycleUI(); updGalStats(); paintPWA(); }
   if(page==='operations'){ opsRenderLimit=80;refreshAssetUI();renderOps();syncOpsUsd(); }
   if(page==='analytics') updateAn();
-  if(page==='money') moneyRender();
   if(page==='report') rptLoadPage();
 }
 
@@ -2717,6 +2595,8 @@ function renderTicker(sorted){
       const emos=opEmotions(o);
       const tip=escHtml(`${dd} ${o.time||''} · ${dir} · ${w?'WIN':'LOSS'}${emos.length?' · '+emos.join(', '):''}`);
       return `<span class="tk-item ${w?'win':'loss'}" title="${tip}">${dd} ${escHtml(dir)} · ${w?'WIN':'LOSS'} <span class="tk-v">${w?'+':'-'}${fmtBRL(o.value)}</span></span>`;
+
+/* Baixa o sw.js */
     }).join('');
     html=mobile?seg:seg+seg;
   }
@@ -2728,6 +2608,8 @@ function renderTicker(sorted){
   const w=inner.scrollWidth;
   const dur=w>0?((w/2)/speed):20;
   inner.style.animation=`tkScroll ${dur}s linear infinite`;
+
+/* Baixa o sw.js */
 }
 function tickerToggleChange(){
   const t=document.getElementById('tickerToggle');
@@ -2826,6 +2708,8 @@ function deleteEmotion(index){
 ══════════════════════════════════════ */
 function localInputDate(d){
   return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+
+/* Baixa o sw.js */
 }
 /* Ordem cronológica estável (data, hora, criação). S.operations fica em ordem
    de inserção e pode sair de ordem após editar datas ou importar backups —
@@ -2933,6 +2817,8 @@ function resultBadgeHTML(result){
   if(result==='WIN') return '<span class="badge bwin">✅ WIN</span>';
   if(result==='LOSS') return '<span class="badge bloss">❌ LOSS</span>';
   return `<span class="badge">${escHtml(result||'—')}</span>`;
+
+/* Baixa o sw.js */
 }
 function directionBadgeHTML(direction){
   return direction==='CALL'?'<span class="badge bcall">📈 CALL</span>':direction==='PUT'?'<span class="badge bput">📉 PUT</span>':'—';
@@ -2961,8 +2847,14 @@ function openDet(id){
   else ytHtml='<div class="drow"><span class="dkey">Vídeo</span><span class="dval">—</span></div>';
   const nShots=opShotIds(op).length;
   let imgHtml=`<div style="margin-top:11px;"><div style="font-size:10px;font-weight:700;color:var(--lgray);text-transform:uppercase;margin-bottom:5px;">📸 Prints ${nShots?`(${nShots})`:''}</div><div class="det-shots" id="detShots"></div></div>`;
+
+/* Baixa o sw.js */
   if(op.img)imgHtml+=`<div style="margin-top:11px;"><img style="max-width:100%;border-radius:12px;border:1px solid var(--border);" src="${escHtml(op.img)}" onerror="this.style.display='none'"></div>`;
+
+/* Baixa o sw.js */
   document.getElementById('detTit').innerHTML=`Operação #${escHtml(String(op.id).slice(-4))} <span style="margin-left:6px;">${resultBadgeHTML(op.result)}</span>`;
+
+/* Baixa o sw.js */
   document.getElementById('detBod').innerHTML=`
     <div class="drow"><span class="dkey">Data/Hora</span><span class="dval">${escHtml(op.date||'—')} · ${escHtml(op.time||'—')}</span></div>
     <div class="drow"><span class="dkey">Valor</span><span class="dval">${fmtBRL(op.value)} <span style="color:var(--lgray);font-size:11px;font-weight:400;">≈ $${(Number(op.usd)||0).toFixed(2)}</span></span></div>
@@ -2975,6 +2867,8 @@ function openDet(id){
     <div style="padding:9px 0;"><div style="font-size:10px;font-weight:700;color:var(--accent);text-transform:uppercase;margin-bottom:5px;">🎯 Motivo da Entrada</div><div style="font-size:13px;color:var(--white);line-height:1.6;background:color-mix(in srgb, var(--accent) 7%, transparent);border:1px solid color-mix(in srgb, var(--accent) 18%, transparent);border-radius:12px;padding:11px;">${escHtml(op.reason||'—')}</div></div>
     <div class="drow"><span class="dkey">Observações</span><span class="dval" style="font-size:12px;font-weight:400;">${escHtml(op.notes||'—')}</span></div>
     ${ytHtml}${imgHtml}`;
+
+/* Baixa o sw.js */
   const _ft=document.getElementById('opDetMod').querySelector('.mft');
   _ft.querySelectorAll('button').forEach(b=>b.style.display='inline-flex');
   document.getElementById('detEditBtn').style.display='inline-flex';
@@ -3019,7 +2913,11 @@ function opShotsPreviewHTML(op){
       ${idx===0?`<span class="op-shot-pill">🔍 ${shots.length===1?'Toque p/ ampliar':`1/${shots.length} prints`}</span>`:''}
       ${isLastExtra?`<span class="op-shot-more">+${extra+1}</span>`:''}
     </div>`;
+
+/* Baixa o sw.js */
   }).join('')}</div>`;
+
+/* Baixa o sw.js */
 }
 function hydrateOpThumbs(root){
   const container=root||document.getElementById('opsTb');
@@ -3064,6 +2962,8 @@ function mobileOpRow(op,index){
       <div class="op-mobile-actions"><button type="button" class="btn-s xs" onclick="event.stopPropagation();openDet(${id})">Detalhes</button><button type="button" class="btn-s xs" onclick="event.stopPropagation();editOp(${id})">Editar</button>${shotCount?`<button type="button" class="btn-s xs" onclick="event.stopPropagation();openOpShot(${id},0)">📸 Prints</button>`:''}<button type="button" class="btn-s xs" aria-label="Excluir operação" onclick="event.stopPropagation();curId=${id};delOp()">Excluir</button></div>
     </article>
   </td></tr>`;
+
+/* Baixa o sw.js */
 }
 function renderOps(filt){
   const ops=filt!==undefined?filt:chronoOps(S.operations).reverse();
@@ -3084,6 +2984,8 @@ function renderOps(filt){
     const rs=op.reason?(op.reason.length>24?op.reason.slice(0,24)+'…':op.reason):'—';
     const emos=opEmotions(op);
     const ctx=`${assetBadgeHTML(asset)}${direction?` <span style="white-space:nowrap;">${directionBadgeHTML(direction)}</span>`:''}<div style="margin-top:4px;">${operationalBadgesHTML(opOperationals(op),true)}</div>${emos.length?`<div style="margin-top:4px;">${emotionBadgesHTML(emos,true)}</div>`:''}`;
+
+/* Baixa o sw.js */
     return `<tr onclick="openDet(${jsStr(op.id)})">
       <td style="color:var(--dim);font-size:11px;">${i+1}</td>
       <td style="font-size:12px;">${escHtml(op.date||'—')}<br><span style="color:var(--dim);font-size:10px;">${escHtml(op.time||'—')}</span></td>
@@ -3097,6 +2999,8 @@ function renderOps(filt){
         <span onclick="event.stopPropagation();curId=${jsStr(op.id)};delOp()" style="cursor:pointer;font-size:13px;">🗑️</span>
       </div></td>
     </tr>`;
+
+/* Baixa o sw.js */
   }).join('')+(mobile&&visible.length<ops.length?`<tr><td colspan="10" style="padding:12px;text-align:center;"><button class="btn-s xs" style="min-height:40px;" onclick="opsLoadMore()">Carregar mais 50 (${ops.length-visible.length} restantes)</button></td></tr>`:'');
 }
 function applyFilter(){
@@ -3201,6 +3105,8 @@ function shotCardHTML(rec,u,ctx,idx,opt){
     <span class="sopen">🎨 ${an?'Editar análise':(st.n?'Editar anotações':'Zoom + anotar')}</span>
     ${cap?`<span class="snote">${cap}</span>`:''}
   </div>`;
+
+/* Baixa o sw.js */
 }
 
 async function removeShot(id){
@@ -5353,6 +5259,8 @@ async function renderGallery(){
     g.innerHTML='';
     const ref=new Set(); (S.operations||[]).forEach(o=>opShotIds(o).forEach(x=>ref.add(x)));
     if(ref.size) em.innerHTML=`<div style="font-size:28px;margin-bottom:6px;">🖼️</div><b>${ref.size} print(s) referenciado(s) nas suas operações, mas ausentes do armazenamento.</b><br>Reimporte o backup (⬇ Importar JSON) para restaurar as imagens.`;
+
+/* Baixa o sw.js */
     em.style.display='block'; return;
   }
   em.style.display='none';
@@ -5393,6 +5301,8 @@ async function exportShotsZip(){
       const pre=op?`${op.date||'sem-data'}_${op.result}_${safeAsset}`:'sem-operacao';
       const anotado=psHasLayers(r);
       const nm=`${String(i+1).padStart(3,'0')}_${pre}${r.note?'_'+r.note.slice(0,26).replace(/[^\w\s-]/g,'').trim().replace(/\s+/g,'-'):''}${anotado?'_anotado':''}.jpg`;
+
+/* Baixa o sw.js */
       /* v2: a cópia do zip já sai com as anotações achatadas na imagem */
       let blob=null;
       if(anotado){
@@ -5451,125 +5361,6 @@ function makeZip(files){
   const end=new Uint8Array([...u32(0x06054b50),...u16(0),...u16(0),
               ...u16(central.length),...u16(central.length),...u32(cdSize),...u32(offset),...u16(0)]);
   return new Blob([...chunks,...cd,end],{type:'application/zip'});
-}
-
-/* ══════════════════════════════════════
-   DINHEIRO — carteira pessoal (local, sem banco)
-══════════════════════════════════════ */
-let moneyKind='in', moneyCat='Outros', moneyFilterOn='all';
-const MONEY_CATS={
-  in:['Salário','Freelance','Investimentos','Vendas','Reembolso','Outros'],
-  out:['Mercado','Moradia','Transporte','Saúde','Educação','Lazer','Contas','Outros']
-};
-function moneyEntries(){ return Array.isArray(S.money&&S.money.entries)?S.money.entries:[]; }
-function moneyTotals(){
-  let inc=0,exp=0;
-  moneyEntries().forEach(e=>{ if(e.kind==='in') inc+=e.value; else exp+=e.value; });
-  const start=Number(S.money&&S.money.startBalance)||0;
-  return {inc,exp,start,bal:start+inc-exp};
-}
-function moneyMonthTotals(){
-  const ym=localInputDate(new Date()).slice(0,7);
-  let inc=0,exp=0;
-  moneyEntries().forEach(e=>{ if(String(e.date).slice(0,7)===ym){ if(e.kind==='in') inc+=e.value; else exp+=e.value; } });
-  return {inc,exp};
-}
-function moneyFilter(kind){
-  moneyFilterOn=kind;
-  document.querySelectorAll('[data-mfilter]').forEach(b=>b.classList.toggle('on',b.dataset.mfilter===kind));
-  moneyRender();
-}
-function moneyTypeChange(){
-  const r=document.querySelector('input[name="mTipo"]:checked');
-  moneyKind=r&&r.value==='out'?'out':'in';
-  if(!MONEY_CATS[moneyKind].includes(moneyCat)) moneyCat='Outros';
-  document.querySelectorAll('.money-seg label').forEach(l=>{
-    const i=l.querySelector('input');
-    l.classList.toggle('on', !!i && i.checked);
-  });
-  moneyPaintCats();
-}
-function moneyPaintCats(){
-  const box=document.getElementById('moneyCats');
-  if(!box) return;
-  box.innerHTML=MONEY_CATS[moneyKind].map(c=>`<button type="button" class="${c===moneyCat?'on':''}" onclick="moneyPickCat(this,'${escHtml(c)}')">${escHtml(c)}</button>`).join('');
-}
-function moneyPickCat(el,cat){ moneyCat=cat; moneyPaintCats(); }
-function moneyAdd(ev){
-  ev.preventDefault();
-  const desc=document.getElementById('mDesc').value.trim();
-  const raw=document.getElementById('mVal').value;
-  const value=Math.round((parseFloat(raw)||0)*100)/100;
-  const date=document.getElementById('mDate').value||localInputDate(new Date());
-  if(!desc){ toast('Escreva uma descrição para o lançamento.','e'); return; }
-  if(!(value>0)){ toast('O valor precisa ser maior que zero.','e'); return; }
-  if(!S.money||typeof S.money!=='object') S.money={startBalance:0,entries:[]};
-  if(!Array.isArray(S.money.entries)) S.money.entries=[];
-  S.money.entries.push({id:'m_'+Date.now()+'_'+Math.random().toString(36).slice(2,6),kind:moneyKind,
-    desc,category:moneyCat,value,date,createdAt:new Date().toISOString()});
-  save(); moneyRender();
-  document.getElementById('mDesc').value='';
-  document.getElementById('mVal').value='';
-  toast(moneyKind==='in'?'Receita adicionada.':'Despesa adicionada.','s');
-  document.getElementById('mDesc').focus();
-}
-function moneyDel(id){
-  if(!confirm('Apagar este lançamento da carteira?')) return;
-  S.money.entries=moneyEntries().filter(e=>e.id!==id);
-  save(); moneyRender(); toast('Lançamento apagado.','s');
-}
-function moneyFmtDate(iso){
-  const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(iso||''));
-  if(!m) return iso||'—';
-  return `${m[3]}/${m[2]}/${m[1]}`;
-}
-function moneyRender(){
-  const t=moneyTotals(), mo=moneyMonthTotals();
-  const balEl=document.getElementById('moneyBal');
-  if(!balEl) return;
-  balEl.textContent=fmtBRL(t.bal);
-  balEl.classList.toggle('pos',t.bal>0);
-  balEl.classList.toggle('neg',t.bal<0);
-  const n=moneyEntries().length;
-  document.getElementById('moneyBalSub').textContent = n
-    ? `${n} lançamento${n===1?'':'s'} · saldo inicial ${fmtBRL(t.start)}`
-    : 'Nenhum lançamento ainda — comece pelas receitas.';
-  document.getElementById('moneyIn').textContent=fmtBRL(t.inc);
-  document.getElementById('moneyOut').textContent=fmtBRL(t.exp);
-  const moEl=document.getElementById('moneyMonth');
-  const moVal=mo.inc-mo.exp;
-  moEl.textContent=(moVal>0?'+ ':'')+fmtBRL(moVal);
-  moEl.classList.toggle('pos',moVal>0);
-  moEl.classList.toggle('neg',moVal<0);
-  const sumIn=mo.inc+mo.exp;
-  const inPct=sumIn>0?Math.round(mo.inc/sumIn*100):50;
-  document.getElementById('moneyBarIn').style.width=inPct+'%';
-  document.getElementById('moneyBarOut').style.width=(100-inPct)+'%';
-  document.getElementById('moneySumIn').textContent=fmtBRL(t.inc);
-  document.getElementById('moneySumOut').textContent=fmtBRL(t.exp);
-  const sb=document.getElementById('moneySumBal');
-  sb.textContent=fmtBRL(t.bal);
-  sb.style.color=t.bal<0?'var(--red)':'var(--white)';
-
-  const list=moneyEntries().filter(e=>moneyFilterOn==='all'||e.kind===moneyFilterOn)
-    .slice().sort((a,b)=>String(b.date).localeCompare(String(a.date))||String(b.createdAt).localeCompare(String(a.createdAt)));
-  document.getElementById('moneyCount').textContent=list.length+(list.length===1?' lançamento':' lançamentos');
-  const box=document.getElementById('moneyRows');
-  if(!list.length){
-    box.innerHTML=`<div class="money-empty">${moneyEntries().length?'Nenhum lançamento neste filtro.':'Ainda não há nada aqui.<br>Anote a primeira receita ou despesa ao lado.'}</div>`;
-    return;
-  }
-  box.innerHTML=list.map(e=>`
-    <div class="money-row ${e.kind}">
-      <div class="money-ico" aria-hidden="true">${e.kind==='in'?'💰':'🧾'}</div>
-      <div class="money-row-main">
-        <div class="money-row-tit">${escHtml(e.desc)}</div>
-        <div class="money-row-sub">${escHtml(e.category)} · ${moneyFmtDate(e.date)}</div>
-      </div>
-      <div class="money-row-val ${e.kind}">${e.kind==='in'?'+':'−'} ${fmtBRL(e.value)}</div>
-      <button type="button" class="money-row-del" aria-label="Apagar ${escHtml(e.desc)}" onclick="moneyDel('${escHtml(e.id)}')">✕</button>
-    </div>`).join('');
-  moneyPaintCats();
 }
 
 /* ══════════════════════════════════════
@@ -5634,6 +5425,8 @@ function updateDash(){
   document.getElementById('stTotal').textContent=tot;
   document.getElementById('stWR').textContent=wr.toFixed(1)+'%';
   document.getElementById('stWL').textContent=`${wins}W / ${loss}L`;
+
+/* Baixa o sw.js */
   const pfEl=document.getElementById('stPF');pfEl.textContent=pf===Infinity?'∞':pf.toFixed(2);pfEl.style.color=pf>=1.5?PAL.up:pf>=1?PAL.warn:PAL.down;
   let streak=0,st='';
   if(chrono.length>0){st=chrono[chrono.length-1].result;for(let i=chrono.length-1;i>=0;i--){if(chrono[i].result===st)streak++;else break;}}
@@ -5653,6 +5446,8 @@ function renderRec(ops,sorted){
     const shots=opShotIds(op),id=jsStr(op.id);
     const rs=op.reason?(op.reason.length>56?op.reason.slice(0,56)+'…':op.reason):'—';
     return `<div class="ri" onclick="openDet(${id})"><span style="font-size:14px;">${op.result==='WIN'?'✅':'❌'}</span><div class="ri-inf"><div class="ri-top">${escHtml(opAsset(op)||'—')} — ${escHtml(op.date||'—')}</div><div class="ri-bot">${escHtml(rs)}</div></div>${shots.length?`<button type="button" class="ri-shot" onclick="event.stopPropagation();openOpShot(${id},0)" title="Abrir print da operação">📸 ${shots.length}</button>`:''}<div class="ri-val" style="color:${cl};">${sg}${fmtBRL(v)}</div></div>`;
+
+/* Baixa o sw.js */
   }).join('');
 }
 
@@ -5851,17 +5646,27 @@ function shotMeta(value,id,ops){
   const brDate=up.match(/\b(\d{1,2})[\/.-](\d{1,2})[\/.-](20\d{2})\b/);
   const isoDate=up.match(/\b(20\d{2})[-/.](\d{1,2})[-/.](\d{1,2})\b/);
   if(brDate) date=`${brDate[3]}-${String(brDate[2]).padStart(2,'0')}-${String(brDate[1]).padStart(2,'0')}`;
+
+/* Baixa o sw.js */
   else if(isoDate) date=`${isoDate[1]}-${String(isoDate[2]).padStart(2,'0')}-${String(isoDate[3]).padStart(2,'0')}`;
+
+/* Baixa o sw.js */
   const timeMatch=up.match(/\b([01]?\d|2[0-3]):([0-5]\d)\b/);
   if(timeMatch) time=`${String(timeMatch[1]).padStart(2,'0')}:${timeMatch[2]}`;
+
+/* Baixa o sw.js */
   /* Alguns exportadores antigos codificavam data/hora/ativo no próprio ID,
      por exemplo shot_20260914_0959_eurgbp_resultado. */
   const compactDate=String(id).match(/(?:^|_)(20\d{6})(?:_|$)/);
   if(!date&&compactDate){
     const d=compactDate[1];date=`${d.slice(0,4)}-${d.slice(4,6)}-${d.slice(6,8)}`;
+
+/* Baixa o sw.js */
   }
   const compactTime=String(id).match(/_(?:20\d{6})_(\d{4})(?:_|$)/);
   if(!time&&compactTime) time=`${compactTime[1].slice(0,2)}:${compactTime[1].slice(2,4)}`;
+
+/* Baixa o sw.js */
   const assets=[...new Set((ops||[]).map(opAsset).filter(Boolean))].sort((a,b)=>b.length-a.length);
   const key=v=>cleanName(v).toLocaleUpperCase('pt-BR').replace(/[\s/]/g,'');
   asset=assets.find(a=>up.replace(/[\s/]/g,'').includes(key(a)))||'';
@@ -6120,7 +5925,7 @@ async function importData(ev){
     save();
     applyTheme(S.theme,{silent:true});
     await applyProfUI();
-    refreshAssetUI();updateDash(); renderOps(); badge(); moneyRender();
+    refreshAssetUI();updateDash(); renderOps(); badge(); 
     const sp=document.getElementById('page-settings');
     if(sp&&sp.classList.contains('active')){ loadSetForm(); syncThemeUI(); updGalStats(); }
     const rp=document.getElementById('page-report');
@@ -6137,6 +5942,8 @@ async function importData(ev){
     const msg=mergeReport
       ? `Somado: +${mergeReport.added} nova(s) (${S.operations.length} no total)${mergeReport.skipped?'; '+mergeReport.skipped+' já existia(m)':''}${nConfl?'; '+nConfl+' conflito(s) mantido(s) como estavam':''}${details.length?'. '+details.join('; '):'.'}`
       : `Importado: ${nOps} operações${details.length?'. '+details.join('; '):'.'}`;
+
+/* Baixa o sw.js */
     toast(msg,(failed||legacyFailed||unlinked||nConfl)?'w':'s');
   }catch(err){
     toast('Erro ao importar: '+(err&&err.message?err.message:'desconhecido'),'e');
@@ -6168,6 +5975,8 @@ function toast(msg,type='s'){
   const c={s:PAL.up,e:PAL.down,w:PAL.warn},ic={s:'✅',e:'❌',w:'⚠️'};
   const t=document.createElement('div');t.id='ecT';
   t.style.cssText=`position:fixed;bottom:calc(22px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);max-width:min(92vw,460px);background:var(--glass-3,rgba(255,255,255,.94));-webkit-border:1px solid ${c[type]}55;border-left:3px solid ${c[type]};color:${PAL.ink};padding:11px 18px;border-radius:13px;font-size:13px;font-weight:600;z-index:9999;display:flex;align-items:center;gap:8px;box-shadow:0 14px 40px rgba(23,29,72,.22);animation:slideUp .28s ease;font-family:'Inter',sans-serif;line-height:1.35;`;
+
+/* Baixa o sw.js */
   t.innerHTML=`<span>${ic[type]}</span>${msg}`;document.body.appendChild(t);
   setTimeout(()=>{if(t.parentNode)t.remove();},3000);
 }
@@ -6240,14 +6049,15 @@ function buildManifest(){
    sw.js opcional ao lado. Sem ele, o app ainda instala e funciona: o próprio
    navegador guarda a página em cache. */
 const SW_FILENAME='sw.js';
-const SW_SRC=`/* EdgeControl SW */
-const CACHE='edgecontrol-v5';
-/* Casca do app: garante que a primeira abertura offline já tenha o painel e
-   os módulos locais (Supabase e gráficos), sem depender de CDN. */
+const SW_SRC=`/* EdgeControl / Edge Print SW — não intercepta o PWA financeiro. */
+const CACHE='edgecontrol-v6';
+const FINANCE_PATH=new URL('./financeiro/',self.location.href).pathname;
+/* Casca do EdgeControl. O financeiro tem service worker e cache próprios. */
 const CORE=[
   './',
   './index.html',
   './edgecontrol-glass-v2.html',
+  './edge-print/index.html',
   './manifest.webmanifest',
   './vendor/supabase.min.js',
   './vendor/chart.umd.min.js',
@@ -6261,7 +6071,7 @@ self.addEventListener('install',e=>{
     try{
       const c=await caches.open(CACHE);
       await Promise.all(CORE.map(url=>c.add(new Request(url,{cache:'reload'})).catch(()=>{})));
-    }catch(_){/* sem cache o app continua abrindo pela rede */}
+    }catch(_){/* sem cache o app continua abrindo pela rede */ }
     await self.skipWaiting();
   })());
 });
@@ -6269,23 +6079,29 @@ self.addEventListener('activate',e=>e.waitUntil((async()=>{
   try{
     const keys=await caches.keys();
     await Promise.all(keys.filter(k=>k!==CACHE&&k.indexOf('edgecontrol-')===0).map(k=>caches.delete(k)));
-  }catch(_){/* nada a limpar */}
+  }catch(_){/* nada a limpar */ }
   await self.clients.claim();
 })()));
 self.addEventListener('fetch',e=>{
   const req=e.request;
   if(req.method!=='GET') return;
-
   const url=new URL(req.url);
-  /* A failed third-party request must remain a network failure: returning the
-     app shell for a font/API/script makes callers treat HTML as valid data. */
   if(url.origin!==self.location.origin){
     e.respondWith(fetch(req));
     return;
   }
-  /* Dados padrão do site (backup de MB): o app já guarda tudo no IndexedDB,
-     então não faz sentido inflar o Cache Storage com eles. */
+  /* Este caminho pertence exclusivamente ao PWA financeiro. Deixar o evento
+     seguir sem respondWith evita cache/fallback cruzado entre os aplicativos. */
+  if(url.pathname.startsWith(FINANCE_PATH)) return;
+  /* Dados padr�o do EdgeControl n�o devem inflar o Cache Storage. */
   if(url.pathname.indexOf('/dados/')!==-1){
+    e.respondWith(fetch(req));
+    return;
+  }
+  /* Navegações na raiz (/ e /index.html) devem sempre ir para a rede, para que
+     o index.html redirecione para o Controle Financeiro (app principal).
+     Nunca servem cache do EdgeControl como ponto de entrada. */
+  if(req.mode==='navigate' && (url.pathname==='/' || url.pathname.endsWith('/index.html') || url.pathname==='')){
     e.respondWith(fetch(req));
     return;
   }
@@ -6294,12 +6110,10 @@ self.addEventListener('fetch',e=>{
     try{
       const net=await fetch(req);
       if(net&&net.ok){
-        /* Cache failures must not turn a successful network response into an
-           application error (e.g. when storage is full or unavailable). */
         try{
           const c=await caches.open(CACHE);
           await c.put(req,net.clone());
-        }catch(_){/* best effort */}
+        }catch(_){/* falha de cache não invalida resposta online */ }
       }
       return net;
     }catch(_){
@@ -6307,59 +6121,22 @@ self.addEventListener('fetch',e=>{
         const c=await caches.open(CACHE);
         const cached=await c.match(req);
         if(cached) return cached;
-        /* Only document navigations may fall back to the app shell. */
         if(req.mode==='navigate'){
-          const shell=(await c.match('./edgecontrol-glass-v2.html')) || (await c.match('./index.html')) || (await c.match('./'));
+          const base=new URL('./',self.location.href).pathname;
+          const isRoot=url.pathname===base||url.pathname===base+'index.html';
+          const shell=isRoot
+            ? ((await c.match('./index.html'))||(await c.match('./'))||(await c.match('./edgecontrol-glass-v2.html')))
+            : ((await c.match('./edgecontrol-glass-v2.html'))||(await c.match('./index.html'))||(await c.match('./')));
           if(shell) return shell;
         }
-      }catch(_){/* storage may also be unavailable while offline */}
+      }catch(_){/* armazenamento pode também falhar offline */ }
       return new Response('Offline',{status:503,statusText:'Service Unavailable'});
     }
   })());
-});`;
+});
+`;
 
-/* Baixa o sw.js para o usuário colocar ao lado do HTML */
-function downloadSW(){
-  const b=new Blob([SW_SRC],{type:'text/javascript'});
-  const u=URL.createObjectURL(b),a=document.createElement('a');
-  a.href=u;a.download='sw.js';a.click();
-  setTimeout(()=>URL.revokeObjectURL(u),800);
-  toast('sw.js baixado — coloque na mesma pasta do app.','s');
-}
-
-
-function showInstallHelp(){
-  const isFile=location.protocol==='file:';
-  const html=`
-  <div style="font-size:12.5px;line-height:1.65;color:var(--white);">
-    ${isFile?`<div style="background:color-mix(in srgb,var(--warn) 14%,transparent);border:1px solid color-mix(in srgb,var(--warn) 32%,transparent);border-radius:11px;padding:11px;margin-bottom:12px;">
-      <strong>⚠️ Você abriu o arquivo direto.</strong><br>
-      Navegadores só permitem instalar por <code>http</code> ou <code>https</code>.
-      Escolha uma opção abaixo — leva menos de 1 minuto.</div>`:''}
-
-    <div style="font-weight:700;margin-bottom:5px;">⚡ Opção 1 — o atalho pronto</div>
-    <div style="color:var(--lgray);margin-bottom:14px;">
-      Dê dois cliques em <strong>EdgeControl.bat</strong> (na mesma pasta deste arquivo).
-      Ele sobe o servidor e abre o navegador já pronto para instalar.
-    </div>
-
-    <div style="font-weight:700;margin-bottom:5px;">🖥️ Opção 2 — servidor manual</div>
-    <div style="color:var(--lgray);margin-bottom:5px;">No terminal, dentro da pasta:</div>
-    <div style="background:var(--hair);border:1px solid var(--border);border-radius:9px;padding:9px 11px;font-family:monospace;font-size:11.5px;margin-bottom:4px;">python3 -m http.server 8080</div>
-    <div style="color:var(--lgray);margin-bottom:14px;">Depois acesse <strong>http://localhost:8080</strong>.</div>
-
-    <div style="font-weight:700;margin-bottom:5px;">☁️ Opção 3 — publicar grátis</div>
-    <div style="color:var(--lgray);margin-bottom:14px;">
-      Arraste o arquivo em <strong>app.netlify.com/drop</strong>. Sai um endereço https
-      em segundos e você instala de qualquer lugar, sem depender do .bat.
-    </div>
-
-    <div style="font-weight:700;margin-bottom:5px;">📱 No celular</div>
-    <div style="color:var(--lgray);">
-      <strong>Android / Chrome:</strong> menu ⋮ → “Instalar aplicativo”.<br>
-      <strong>iPhone:</strong> abra no <strong>Safari</strong> → Compartilhar → “Adicionar à Tela de Início”.
-    </div>
-  </div>`;
+/* Baixa o sw.js */
   document.getElementById('detTit').innerHTML='📲 Como instalar';
   document.getElementById('detBod').innerHTML=html;
   document.getElementById('detEditBtn').style.display='none';
@@ -7090,13 +6867,19 @@ function rptResBadge(r){
   const cls=r==='WIN'?'w':r==='LOSS'?'l':'d';
   const ic=r==='WIN'?'✅':r==='LOSS'?'❌':'➖';
   return `<span class="rbdg ${cls}">${ic} ${rpResultLabel(r)}</span>`;
+
+/* Baixa o sw.js */
 }
 function rptKpi(l,v,s,cls,hi){
   return `<div class="rkpi${hi?' hi':''}"><div class="rkpi-l">${l}</div>
     <div class="rkpi-v ${cls||''}">${v}</div>${s?`<div class="rkpi-s">${s}</div>`:''}</div>`;
+
+/* Baixa o sw.js */
 }
 function rptSecHead(n,t,s){
   return `<div class="rsec-h"><div class="rsec-n">${n}</div><div><div class="rsec-t">${t}</div>${s?`<div class="rsec-s">${s}</div>`:''}</div></div>`;
+
+/* Baixa o sw.js */
 }
 function rptAvatarSrc(p){
   const src=(p&&(p.avatarData||p.avatar))||'';
@@ -7127,6 +6910,8 @@ function rptCover(m){
       <div class="rcov-k"><span>Win rate</span><b>${(m.M.wins+m.M.losses)?rpPct(m.M.winRate):'—'}</b></div>
     </div>
   </div>`;
+
+/* Baixa o sw.js */
 }
 function rptSectionKPI(m){
   const M=m.M,pos=M.net>=0,pfTxt=isFinite(M.pf)?rpNum(M.pf):'∞';
@@ -7156,9 +6941,13 @@ function rptSectionKPI(m){
       ${M.draws?`Empates (${M.draws}) não contam como ganho nem perda nesta conta.`:''}
     </div>
   </section>`;
+
+/* Baixa o sw.js */
 }
 function rptSectionCompare(m){
   if(!m.prev.n) return `<section class="rsec">${rptSecHead('2','Comparação com o período anterior',`Período anterior (${escHtml(m.prev.label)}) não teve operações — não há o que comparar.`)}</section>`;
+
+/* Baixa o sw.js */
   const A=m.M,B=m.PM;
   const rows=[
     ['Resultado líquido',rpMoney(A.net),rpMoney(B.net),A.net-B.net],
@@ -7176,6 +6965,8 @@ function rptSectionCompare(m){
     const v=isRate?rpPct(Math.abs(d)):isPf?rpNum(Math.abs(d)):isCount?String(Math.abs(d)):rpMoney(Math.abs(d));
     const good=label==='Maior queda'?d<0:d>0;
     return `<span class="${good?'rpos':'rneg'}">${d>0?'▲':'▼'} ${v}</span>`;
+
+/* Baixa o sw.js */
   };
   return `<section class="rsec">${rptSecHead(2,'Comparação com o período anterior',`Mesma quantidade de dias, imediatamente antes: ${escHtml(m.prev.label)} (${m.prev.n} operação(ões)).`)}
     <div class="rcard rcard-tbl" style="padding:0;overflow:hidden;">
@@ -7185,10 +6976,14 @@ function rptSectionCompare(m){
       </table></div>
     </div>
   </section>`;
+
+/* Baixa o sw.js */
 }
 function rptSectionCharts(m){
   const M=m.M;
   if(!M.n) return `<section class="rsec">${rptSecHead(3,'Gráficos','Sem operações no período selecionado — nada para desenhar.')}</section>`;
+
+/* Baixa o sw.js */
   const tipo=M.byType.length>0,oper=M.byOperational.length>0,wd=M.weekdays.length>1,hour=M.hours.length>1,plan=M.plan.n>0&&M.plan.y>0;
   return `<section class="rsec">${rptSecHead(3,'Gráficos','Cada gráfico responde a uma pergunta: como o capital andou, quanto cada dia rendeu, de que lado você acertou mais e em que momento do dia rendeu melhor.')}
     <div class="rcard"><div class="rcard-h">Evolução do capital no período (${rpMoney(M.capitalStart)} → ${rpMoney(M.capitalEnd)})</div>
@@ -7227,6 +7022,8 @@ function rptSectionCharts(m){
           <i style="background:color-mix(in srgb,var(--green) 40%,transparent)"></i><i style="background:var(--green)"></i><span>melhor</span></div></div>
     </div>
   </section>`;
+
+/* Baixa o sw.js */
 }
 function rptSectionDaily(m){
   const M=m.M;
@@ -7239,6 +7036,8 @@ function rptSectionDaily(m){
       <td class="num">${(d.w+d.l)?rpPct(d.wr):'—'}</td>
       <td class="num ${cls}">${rpMoney(d.net)}</td>
       <td class="num rmut">${rpMoney(d.cum)}</td></tr>`;
+
+/* Baixa o sw.js */
   }).join('');
   return `<section class="rsec">${rptSecHead(4,'Dia a dia','O resultado de cada dia em que você operou e como o capital ficou ao final dele.')}
     <div class="rcard rcard-tbl" style="padding:0;overflow:hidden;">
@@ -7257,6 +7056,8 @@ function rptSectionDaily(m){
       melhor dia <b>${M.bestDay?rpBR(M.bestDay.date)+' ('+rpMoney(M.bestDay.net)+')':'—'}</b> ·
       pior dia <b>${M.worstDay?rpBR(M.worstDay.date)+' ('+rpMoney(M.worstDay.net)+')':'—'}</b>.</div>
   </section>`;
+
+/* Baixa o sw.js */
 }
 function rptSectionInsights(m){
   const ins=rpInsights(m.M,{prev:m.prev.n?m.prev:null});
@@ -7265,6 +7066,8 @@ function rptSectionInsights(m){
     <div class="rins">${ins.map(i=>`<div class="rins-i ${i.c||''}">
       <div class="rins-ic">${i.ic}</div><div><div class="rins-t">${i.t}</div><div class="rins-d">${i.d}</div></div></div>`).join('')}</div>
   </section>`;
+
+/* Baixa o sw.js */
 }
 function rptSectionOps(m){
   const M=m.M;
@@ -7284,6 +7087,8 @@ function rptSectionOps(m){
       <td>${plan}</td>
       <td>${ns?`📸 ${ns}`:(o.yt?'🎬':(o.img?'🖼':'—'))}</td>
       <td class="wrap">${det?escHtml(det):'—'}</td></tr>`;
+
+/* Baixa o sw.js */
   }).join('');
   return `<section class="rsec">${rptSecHead(6,'Todas as operações','A lista completa, na ordem em que aconteceu.')}
     <div class="rcard rcard-tbl" style="padding:0;overflow:hidden;">
@@ -7296,15 +7101,21 @@ function rptSectionOps(m){
       </table></div>
     </div>
   </section>`;
+
+/* Baixa o sw.js */
 }
 function rptOpField(label,value,wide=false){
   if(value===null||value===undefined||String(value).trim()===''||String(value).trim()==='—') return '';
   return `<span class="rop-field${wide?' wide':''}"><b>${label}</b><span>${value}</span></span>`;
+
+/* Baixa o sw.js */
 }
 function rptSectionCards(m,urls){
   if(RPT.cardMode==='none'||!RPT.inc.cards) return '';
   const list=RPT.cardMode==='all'?m.ops:m.ops.filter(o=>opShotIds(o).length);
   if(!list.length) return `<section class="rsec">${rptSecHead(7,'Fichas por operação','Nenhuma operação do período tem print anexado. Para anexar, abra a operação, edite e cole a imagem (Ctrl+V) no campo de prints.')}</section>`;
+
+/* Baixa o sw.js */
   let shown=0;
   const cards=list.map(o=>{
     const ids=opShotIds(o).filter(id=>urls.get(id));
@@ -7313,6 +7124,8 @@ function rptSectionCards(m,urls){
       shown++;
       return `<div class="rshot"><img src="${urls.get(id)}" alt="Print de ${escHtml(rpAsset(o)||'operação')}">
         <div class="rshot-cap">${rpBR(o.date)} ${escHtml(o.time||'—')} · ${escHtml(rpAsset(o)||'—')} · 📸 ${shown}</div></div>`;
+
+/* Baixa o sw.js */
     }).join('');
     const asset=rpAsset(o);
     const opers=rpOperationals(o);
@@ -7342,11 +7155,15 @@ function rptSectionCards(m,urls){
       ${notes?`<div class="rop-notes">${notes}</div>`:''}
       ${imgs?`<div class="rop-prints-label">Prints (${ids.length})</div><div class="rshots ${RPT.shotSize==='full'?'one':''}">${imgs}</div>`:'<div class="rop-empty">Sem print anexado</div>'}
     </div>`;
+
+/* Baixa o sw.js */
   }).join('');
   return `<section class="rsec">${rptSecHead(7,'Fichas por operação',`${list.length} ficha(s)${RPT.cardMode==='withShots'?' — somente as operações com print anexado':''}, com dados compactos e imagens ampliadas.`)}
     <div class="rops">${cards}</div>
     ${shown>=80?`<div class="rnote" style="margin-top:9px;">Mostrando os 80 primeiros prints para o PDF não ficar pesado.</div>`:''}
   </section>`;
+
+/* Baixa o sw.js */
 }
 
 function rptSectionGloss(m){
@@ -7365,6 +7182,8 @@ function rptSectionGloss(m){
       </dl>
     </div>
   </section>`;
+
+/* Baixa o sw.js */
 }
 function rptHTML(m,urls){
   const inc=RPT.inc;
@@ -7387,6 +7206,8 @@ function rptHTML(m,urls){
       <span>${escHtml(S.profile.name||'Trader')} · ${m.M.n} operação(ões) · ${escHtml(m.labelShort)}</span>
     </div>
   </div>`;
+
+/* Baixa o sw.js */
 }
 
 /* ══════════════════════════════════════════════════════════
@@ -7529,6 +7350,8 @@ async function rptRender(){
     await rptWaitImages(doc);
     const sub=document.getElementById('rbarSub');
     if(sub) sub.textContent=`${m.labelShort} · ${m.M.n} operação(ões)${m.shotsCount?` · ${m.shotsCount} print(s)`:''}`;
+
+/* Baixa o sw.js */
     RPTVER++;
   }catch(e){
     doc.innerHTML='<div class="rload">⚠️ Não foi possível montar o relatório: '+escHtml(e&&e.message?e.message:'erro desconhecido')+'</div>';
@@ -7703,6 +7526,8 @@ function advCalendarHTML(container,ops,P,mostrarMes){
     if(v===null) return '';
     const i=Math.max(.14,Math.min(1,Math.abs(v)/maior));
     return v>=0?`background:${hexToRgba(P.pos,i)}`:`background:${hexToRgba(P.neg,i)}`;
+
+/* Baixa o sw.js */
   };
   const rotulo=s=>new Date(s.dias[0].date+'T12:00:00').toLocaleDateString('pt-BR',{month:'short'});
   container.innerHTML=semanas.map((s,i)=>{
@@ -7789,6 +7614,8 @@ function hexToRgba(cor,alfa){
   if(h.length!==6) return c;
   const r=parseInt(h.slice(0,2),16),g=parseInt(h.slice(2,4),16),b=parseInt(h.slice(4,6),16);
   return `rgba(${r},${g},${b},${alfa})`;
+
+/* Baixa o sw.js */
 }
 /* uma nota curta embaixo de cada gráfico, com o número que importa */
 function advNotas(ops,capitalStart){
@@ -7802,12 +7629,20 @@ function advNotas(ops,capitalStart){
   const sc=dias.length>1?advScatter(null,ops,capitalStart,null):null;
   const nota={};
   nota.dd=`Maior queda: ${ddMax.toFixed(1)}% do pico. Faixas largas e longas no fundo = recuperação lenta.`;
+
+/* Baixa o sw.js */
   const rs=rpRMultiples(ops,capitalStart,(S.settings&&S.settings.stopLoss)||0);
   const rMed=rs.length?rs.reduce((a,x)=>a+x.r,0)/rs.length:0;
   nota.hist=`Ganho médio ${rpMoney(h.winMean)} × perda média ${rpMoney(h.lossMean)} — ${h.lossMean>h.winMean?'a perda é maior que o ganho':'o ganho cobre a perda'}. R médio por entrada: ${rMed>=0?'+':''}${rMed.toFixed(2)}R (1R = stop do dia).`;
+
+/* Baixa o sw.js */
   nota.seq=dois.length?`${um.length} dia(s) com 1 entrada: média ${rpMoney(med(um.map(d=>d.net)))}. ${dois.length} dia(s) com 2+: média ${rpMoney(med(dois.map(d=>d.net)))}.`:'';
   nota.scat=`${dias.length} dias operados. Cada ponto é um dia.`;
+
+/* Baixa o sw.js */
   nota.buck=``;
+
+/* Baixa o sw.js */
   return nota;
 }
 /* renderiza o conjunto no painel Analytics */
@@ -8061,6 +7896,8 @@ function slotRender(sid){
     const act=fixed?(cid===fixed):(idx===slotIdx[sid]);
     const gg=gDef(cid);
     return `<button class="slot-dot${act?' on':''}" onclick="slotJump('${sid}',${idx})" title="${gg?gg.name:cid}"></button>`;
+
+/* Baixa o sw.js */
   }).join('');
   let leg=null;
   try{ leg=GCB[showId]?GCB[showId](gFilter(S.operations),body):null; }
@@ -8286,6 +8123,8 @@ async function cloudPush(opts){
     if(json.length>90000000) throw new Error('Backup grande demais para o GitHub. Desligue “Incluir prints” ou limpe a galeria.');
     const content=utf8ToB64(json);
     const api=`https://api.github.com/repos/${encodeURIComponent(c.owner)}/${encodeURIComponent(c.repo)}/contents/${c.path.split('/').map(encodeURIComponent).join('/')}`;
+
+/* Baixa o sw.js */
     let sha=c.sha;
     try{ const cur=await cloudApi('GET',api+'?t='+Date.now()); sha=cur&&cur.sha; }catch(e){ sha=undefined; }
     const put=await cloudApi('PUT',api,{message:'chore(sync): EdgeControl '+pack.exportedAt,content,sha,branch:'main'});
@@ -8315,7 +8154,7 @@ async function cloudApplyPack(pack,silent){
     }catch(e){}
   }
   save();
-  applyTheme(S.theme,{silent:true}); applyProfUI(); refreshAssetUI(); updateDash(); badge(); moneyRender();
+  applyTheme(S.theme,{silent:true}); applyProfUI(); refreshAssetUI(); updateDash(); badge(); 
   return true;
 }
 async function cloudPull(opts){
@@ -8326,6 +8165,8 @@ async function cloudPull(opts){
   _cloudBusy=true; cloudPaintStatus('Buscando…');
   try{
     const api=`https://api.github.com/repos/${encodeURIComponent(c.owner)}/${encodeURIComponent(c.repo)}/contents/${c.path.split('/').map(encodeURIComponent).join('/')}`;
+
+/* Baixa o sw.js */
     const cur=await cloudApi('GET',api+'?t='+Date.now());
     const txt=b64ToUtf8(cur.content||'');
     const pack=JSON.parse(txt);
@@ -8360,9 +8201,9 @@ async function cloudBoot(){
         putShot:rec=>{revokeImgURL(rec.id);return IMGDB.put(rec);},
         applyState:st=>{
           S=migrateState(st); ensureChartState();
-          applyTheme(S.theme,{silent:true}); applyProfUI(); refreshAssetUI(); updateDash(); badge(); moneyRender();
+          applyTheme(S.theme,{silent:true}); applyProfUI(); refreshAssetUI(); updateDash(); badge(); 
         },
-        refresh:()=>{refreshAssetUI();updateDash();badge();moneyRender();},
+        refresh:()=>{refreshAssetUI();updateDash();badge();},
         persist:()=>save()
       });
       await window.ECSupabaseApp.boot();
@@ -9008,12 +8849,10 @@ async function init(){
   /* Mostra o painel com os dados locais primeiro; a manutenção antiga de prints
      pode levar tempo em aparelhos modestos e não deve deixar a tela em branco. */
   rptInitFromState();
-  const mDateEl=document.getElementById('mDate');
-  if(mDateEl&&!mDateEl.value) mDateEl.value=localInputDate(new Date());
   applyTheme(S.theme,{silent:true});
   applyProfUI();
   refreshAssetUI();renderOperationalSettings();
-  moneyTypeChange(); moneyRender();
+   
   updateDash();
   syncCycleUI();
   badge();

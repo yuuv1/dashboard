@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#09090b">
+  <meta name="application-name" content="Controle Financeiro">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Financeiro">
+  <meta name="description" content="Controle financeiro pessoal, simples e privado no seu aparelho.">
+  <title>Controle Financeiro</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Menu do Controle Financeiro">
+      <a class="brand" href="./" aria-label="Controle Financeiro, início">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="brand-copy"><strong>Finanças</strong><small>CONTROLE PESSOAL</small></span>
+      </a>
+
+      <div class="nav-caption">ESPACO PESSOAL</div>
+      <nav class="side-nav" aria-label="Navegacao principal">
+        <button class="nav-link active" type="button" data-view="overview" aria-current="page">
+          <span class="nav-symbol" aria-hidden="true">◫</span><span>Visao geral</span>
+        </button>
+        <button class="nav-link" type="button" data-view="statement">
+          <span class="nav-symbol" aria-hidden="true">▤</span><span>Extrato</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-apps">
+        <div class="nav-caption">APLICATIVOS</div>
+        <a class="nav-link app-link" href="../edge-print/" aria-label="Abrir Edge Print">
+          <span class="app-link-mark" aria-hidden="true">EP</span>
+          <span>Edge Print</span>
+          <span class="external-mark" aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <div class="sidebar-footer">
+        <span class="privacy-dot" aria-hidden="true"></span>
+        <span>Dados privados neste aparelho</span>
+      </div>
+    </aside>
+
+    <div class="main-column">
+      <header class="topbar">
+        <div class="topbar-title">
+          <span class="eyebrow" id="today-label">SEU RESUMO</span>
+          <strong id="topbar-page-title">Visao geral</strong>
+        </div>
+        <div class="topbar-actions">
+          <span class="local-status"><span class="privacy-dot" aria-hidden="true"></span> Offline e privado</span>
+          <button class="button button-primary top-add" id="top-add" type="button">
+            <span aria-hidden="true">＋</span> Novo lançamento
+          </button>
+          <button class="icon-button install-button" id="install-button" type="button" aria-label="Instalar Controle Financeiro" hidden>⇩</button>
+        </div>
+      </header>
+
+      <main class="main-content">
+        <section class="view" id="view-overview" aria-labelledby="overview-title">
+          <div class="page-heading">
+            <div>
+              <span class="eyebrow" id="today-label">SEU RESUMO</span>
+              <h1 id="overview-title">Visao geral</h1>
+              <p class="page-description">Um retrato simples das suas entradas e saidas.</p>
+            </div>
+            <div class="month-control" aria-label="Selecionar mes do resumo">
+              <button class="icon-button month-step" id="month-previous" type="button" aria-label="Mes anterior">‹</button>
+              <label class="month-field">
+                <span class="sr-only">Mes e ano</span>
+                <input id="month-picker" type="month" aria-label="Mes e ano">
+              </label>
+              <button class="icon-button month-step" id="month-next" type="button" aria-label="Proximo mes">›</button>
+            </div>
+          </div>
+
+          <div class="summary-grid" aria-label="Resumo do mes">
+            <article class="summary-card balance-card">
+              <div class="summary-label"><span class="summary-icon balance-icon" aria-hidden="true">↗</span> Saldo do mes</div>
+              <strong class="summary-value" id="month-balance">R$ 0,00</strong>
+              <span class="summary-hint" id="balance-hint">Entradas menos saidas</span>
+            </article>
+            <article class="summary-card">
+              <div class="summary-label"><span class="summary-icon income-icon" aria-hidden="true">＋</span> Total de entradas</div>
+              <strong class="summary-value income-text" id="month-income">R$ 0,00</strong>
+              <span class="summary-hint">No mes selecionado</span>
+            </article>
+            <article class="summary-card">
+              <div class="summary-label"><span class="summary-icon expense-icon" aria-hidden="true">−</span> Total de saidas</div>
+              <strong class="summary-value expense-text" id="month-expenses">R$ 0,00</strong>
+              <span class="summary-hint">No mes selecionado</span>
+            </article>
+          </div>
+
+          <div class="overview-grid">
+            <section class="panel category-panel" aria-labelledby="category-title">
+              <div class="panel-heading">
+                <div><h2 id="category-title">Saidas por categoria</h2><p>Como seus gastos se distribuem</p></div>
+                <span class="panel-period" id="category-period"></span>
+              </div>
+              <div class="category-chart" id="category-chart" aria-live="polite"></div>
+            </section>
+
+            <section class="panel recent-panel" aria-labelledby="recent-title">
+              <div class="panel-heading">
+                <div><h2 id="recent-title">Ultimas movimentacoes</h2><p>As cinco mais recentes do mes</p></div>
+                <button class="text-button" type="button" data-open-view="statement">Ver extrato <span aria-hidden="true">→</span></button>
+              </div>
+              <div class="transaction-list recent-list" id="recent-list" aria-live="polite"></div>
+            </section>
+          </div>
+        </section>
+
+        <section class="view" id="view-statement" aria-labelledby="statement-title" hidden>
+          <div class="page-heading statement-heading">
+            <div>
+              <span class="eyebrow">HISTORICO</span>
+              <h1 id="statement-title">Extrato</h1>
+              <p class="page-description">Encontre, edite ou remova qualquer lançamento.</p>
+            </div>
+            <button class="button button-primary statement-add" id="statement-add" type="button"><span aria-hidden="true">＋</span> Novo lançamento</button>
+          </div>
+
+          <section class="panel statement-panel" aria-label="Movimentacoes financeiras">
+            <div class="filter-toolbar">
+              <label class="search-field">
+                <span class="search-icon" aria-hidden="true">⌕</span>
+                <span class="sr-only">Buscar por texto</span>
+                <input id="search-input" type="search" placeholder="Buscar descricao ou categoria" autocomplete="off">
+                <kbd>/</kbd>
+              </label>
+              <label class="filter-field">
+                <span class="sr-only">Filtrar por tipo</span>
+                <select id="type-filter" aria-label="Filtrar por tipo">
+                  <option value="all">Todos os tipos</option>
+                  <option value="income">Entradas</option>
+                  <option value="expense">Saidas</option>
+                </select>
+              </label>
+              <label class="filter-field">
+                <span class="sr-only">Filtrar por categoria</span>
+                <select id="category-filter" aria-label="Filtrar por categoria">
+                  <option value="all">Todas as categorias</option>
+                </select>
+              </label>
+              <label class="filter-field month-filter-field">
+                <span class="sr-only">Filtrar por mes</span>
+                <select id="statement-month-filter" aria-label="Filtrar por mes">
+                  <option value="all">Todos os meses</option>
+                </select>
+              </label>
+            </div>
+            <div class="statement-summary" id="statement-summary" aria-live="polite"></div>
+            <div class="transaction-list statement-list" id="statement-list" aria-live="polite"></div>
+          </section>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <nav class="mobile-nav" aria-label="Navegacao movel">
+    <button class="mobile-nav-item active" type="button" data-view="overview" aria-current="page">
+      <span class="mobile-nav-icon" aria-hidden="true">◫</span><span>Inicio</span>
+    </button>
+    <button class="mobile-nav-item" type="button" data-view="statement">
+      <span class="mobile-nav-icon" aria-hidden="true">▤</span><span>Extrato</span>
+    </button>
+    <button class="mobile-nav-item mobile-add" id="mobile-add" type="button" aria-label="Novo lançamento">
+      <span class="mobile-add-symbol" aria-hidden="true">＋</span><span>Novo</span>
+    </button>
+    <a class="mobile-nav-item" href="../edge-print/" aria-label="Abrir Edge Print">
+      <span class="mobile-app-mark" aria-hidden="true">EP</span><span>Edge Print</span>
+    </a>
+  </nav>
+
+  <button class="fab" id="fab" type="button" aria-label="Novo lançamento">＋</button>
+
+  <dialog class="transaction-dialog" id="transaction-dialog" aria-labelledby="dialog-title">
+    <form id="transaction-form" method="dialog" novalidate>
+      <div class="dialog-heading">
+        <div><span class="eyebrow">MOVIMENTACAO</span><h2 id="dialog-title">Novo lançamento</h2></div>
+        <button class="dialog-close" id="dialog-close" type="button" aria-label="Fechar">×</button>
+      </div>
+      <input id="transaction-id" type="hidden">
+      <fieldset class="type-switch" aria-label="Tipo do lancamento">
+        <legend class="sr-only">Tipo</legend>
+        <label class="type-option selected" data-type-option="expense">
+          <input type="radio" name="transaction-type" value="expense" checked>
+          <span aria-hidden="true">−</span> Saída
+        </label>
+        <label class="type-option" data-type-option="income">
+          <input type="radio" name="transaction-type" value="income">
+          <span aria-hidden="true">＋</span> Entrada
+        </label>
+      </fieldset>
+
+      <div class="form-grid">
+        <label class="form-field amount-field">
+          <span>Valor em R$</span>
+          <div class="amount-input-wrap"><span aria-hidden="true">R$</span><input id="amount-input" type="text" inputmode="decimal" placeholder="0,00" autocomplete="off" required></div>
+          <small class="field-error" data-error-for="amountCents"></small>
+        </label>
+        <label class="form-field">
+          <span>Data</span>
+          <input id="date-input" type="date" required>
+          <small class="field-error" data-error-for="date"></small>
+        </label>
+        <label class="form-field full-field">
+          <span>Descricao curta</span>
+          <input id="description-input" type="text" maxlength="80" placeholder="Ex.: Mercado, salario, aluguel" autocomplete="off" required>
+          <small class="field-error" data-error-for="description"></small>
+        </label>
+        <label class="form-field">
+          <span>Categoria</span>
+          <select id="category-input" required></select>
+          <small class="field-error" data-error-for="category"></small>
+        </label>
+        <label class="form-field">
+          <span>Forma de pagamento</span>
+          <select id="payment-input" required>
+            <option value="Pix">Pix</option>
+            <option value="Credito">Credito</option>
+            <option value="Debito">Debito</option>
+            <option value="Dinheiro">Dinheiro</option>
+          </select>
+          <small class="field-error" data-error-for="paymentMethod"></small>
+        </label>
+      </div>
+      <p class="form-note">Os lançamentos ficam salvos neste aparelho. Não há conexão bancária.</p>
+      <div class="dialog-actions">
+        <button class="button button-quiet" id="cancel-button" type="button">Cancelar</button>
+        <button class="button button-primary" id="save-button" type="submit">Salvar lançamento</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast-region" id="toast-region" role="status" aria-live="polite"></div>
+  <script src="./core.js"></script>
+  <script src="./storage.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
