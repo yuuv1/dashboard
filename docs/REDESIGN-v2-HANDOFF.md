@@ -1,3 +1,5 @@
+> **Nota (2026-12-21):** a página Dinheiro descrita abaixo foi removida na v2.1.0 (ver `docs/VERSAO-2.1.0.md`). Este documento é apenas histórico.
+
 # HANDOFF — Redesign do EdgeControl v2 (para a próxima IA)
 
 > Última atualização: 2026-12-07 · branch `arena/993c285c-dashboard` → `main` (PR #34)
