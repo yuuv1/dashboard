@@ -8,7 +8,8 @@ Volta o repositório ao último estado que funcionava **antes** da criação do
 sistema de **Controle Financeiro** (`financeiro/`) e do app **Edge Print** separado.
 
 - Base restaurada: commit `0e72478` (merge da PR #34, 2026-12-08), que já continha
-  o redesign claro/escuro do EdgeControl v2 e a página **Dinheiro** dentro do próprio EdgeControl.
+  o redesign claro/escuro do EdgeControl v2.
+- A página **Dinheiro** (carteira pessoal que existia dentro do EdgeControl desde a PR #34) também foi **removida** nesta versão, a pedido do usuário: markup, estilos, lógica, item de menu, campo `money` do estado (descartado na migração), testes e dados padrão.
 - Testes: `npm test` passa completo (exit 0) neste estado.
 - Ficou de fora desta versão: tudo que foi criado a partir da PR #35 (2026-12-09).
 
